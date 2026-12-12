@@ -11,4 +11,4 @@ Spend: none
 - [~] 2026.12.2: beacon, guide book and strip remote left click on 26.3 and 26.4; compiled, not tried in a client, not released (w:1)
 
 ## Fabric packaging
-- [~] Combined Fabric jar holds one build per Minecraft version; loads to the title screen on 26.1.2 and 26.2, not released (w:3)
+- [~] One release jar per loader and Minecraft version; loads to the title screen on every build but Forge and NeoForge 1.19 to 1.20, not released (w:3)
