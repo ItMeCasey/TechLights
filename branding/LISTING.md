@@ -1,6 +1,6 @@
 # Tech Lights — CurseForge Listing Kit
 
-- **Project ID**: `PENDING_CURSEFORGE_PROJECT_ID`
+- **Project ID**: `867278`
 - **Name**: Tech Lights
 - **Slug**: `tech-lights`
 - **Class**: Mods
