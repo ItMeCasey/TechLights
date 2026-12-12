@@ -32,7 +32,7 @@ public abstract class AbstractV26GuideBookScreen extends Screen {
 
     @Override
     public boolean mouseClicked(MouseButtonEvent event, boolean isDoubleClick) {
-        if (event.button() == 0 && logic.mouseClicked(width, height, event.x(), event.y())) {
+        if (MouseUi.uiButton(event.button()) == 0 && logic.mouseClicked(width, height, event.x(), event.y())) {
             return true;
         }
         return super.mouseClicked(event, isDoubleClick);
