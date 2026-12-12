@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "techlights:blocks/tech_floodlight_pink",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "techlights:tech_floodlight_pink"
+        }
+      ]
+    }
+  ]
+}

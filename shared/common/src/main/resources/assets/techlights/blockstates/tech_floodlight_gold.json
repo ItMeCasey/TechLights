@@ -1,0 +1,56 @@
+{
+  "variants": {
+    "direction=up,on=true": {
+      "model": "techlights:block/tech_floodlight_gold_on"
+    },
+    "direction=up,on=false": {
+      "model": "techlights:block/tech_floodlight_gold_off"
+    },
+    "direction=down,on=true": {
+      "model": "techlights:block/tech_floodlight_gold_on",
+      "x": 180
+    },
+    "direction=down,on=false": {
+      "model": "techlights:block/tech_floodlight_gold_off",
+      "x": 180
+    },
+    "direction=north,on=true": {
+      "model": "techlights:block/tech_floodlight_gold_on",
+      "x": 90
+    },
+    "direction=north,on=false": {
+      "model": "techlights:block/tech_floodlight_gold_off",
+      "x": 90
+    },
+    "direction=south,on=true": {
+      "model": "techlights:block/tech_floodlight_gold_on",
+      "x": 90,
+      "y": 180
+    },
+    "direction=south,on=false": {
+      "model": "techlights:block/tech_floodlight_gold_off",
+      "x": 90,
+      "y": 180
+    },
+    "direction=east,on=true": {
+      "model": "techlights:block/tech_floodlight_gold_on",
+      "x": 90,
+      "y": 90
+    },
+    "direction=east,on=false": {
+      "model": "techlights:block/tech_floodlight_gold_off",
+      "x": 90,
+      "y": 90
+    },
+    "direction=west,on=true": {
+      "model": "techlights:block/tech_floodlight_gold_on",
+      "x": 90,
+      "y": 270
+    },
+    "direction=west,on=false": {
+      "model": "techlights:block/tech_floodlight_gold_off",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

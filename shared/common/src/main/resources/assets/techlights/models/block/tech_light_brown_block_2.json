@@ -1,0 +1,9 @@
+{
+  "parent": "techlights:custom/tech_light_north_brown",
+  "textures": {
+    "all": "techlights:block/brown_concrete",
+    "particle": "techlights:block/brown_concrete",
+    "0": "techlights:block/gray_concrete",
+    "1": "techlights:block/brown_concrete"
+  }
+}

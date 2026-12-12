@@ -1,0 +1,10 @@
+{
+  "parent": "techlights:block/tech_pendant_base",
+  "textures": {
+    "particle": "techlights:block/tech_lens_purple_off",
+    "housing": "techlights:block/tech_housing",
+    "trim": "techlights:block/tech_trim",
+    "hazard": "techlights:block/tech_hazard",
+    "lens": "techlights:block/tech_lens_purple_off"
+  }
+}

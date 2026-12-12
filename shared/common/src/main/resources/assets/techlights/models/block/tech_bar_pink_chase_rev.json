@@ -1,0 +1,9 @@
+{
+  "parent": "techlights:block/tech_bar_base_rev",
+  "textures": {
+    "particle": "techlights:block/tech_bar_pink_chase",
+    "housing": "techlights:block/tech_housing",
+    "trim": "techlights:block/tech_trim",
+    "lens": "techlights:block/tech_bar_pink_chase"
+  }
+}

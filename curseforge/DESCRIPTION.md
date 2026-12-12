@@ -44,6 +44,6 @@
 ![Loaders & Versions](https://raw.githubusercontent.com/ItMeCasey/TechLights/main/branding/banners/h_versions.png)
 
 - **Supported Loaders**: **Fabric**, **Forge**, and **NeoForge**
-- **Supported Versions**: **1.21.1 – 26.4** (combined multi-version JARs)
+- **Supported Versions**: **1.19.2, 1.19.4, 1.20.1, 1.21.1, 26.1.2, 26.2, 26.3, 26.4** (Fabric & Forge) and **1.21.1 – 26.4** (NeoForge)
 - **Wiki**: https://itmecasey.com/wiki/techlights/
 - **Source & Issues**: https://github.com/ItMeCasey/TechLights

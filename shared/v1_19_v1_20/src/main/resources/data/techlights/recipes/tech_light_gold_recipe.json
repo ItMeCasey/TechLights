@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:yellow_stained_glass_pane"
+    },
+    "b": {
+      "item": "minecraft:glowstone_dust"
+    },
+    "c": {
+      "item": "#c:stones"
+    },
+    "d": {
+      "item": "minecraft:redstone_torch"
+    }
+  },
+  "result": {
+    "count": 4,
+    "item": "techlights:tech_light_gold"
+  }
+}

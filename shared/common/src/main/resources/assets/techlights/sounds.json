@@ -1,0 +1,56 @@
+{
+  "flashlight_on": {
+    "subtitle": "subtitles.flashlight_on",
+    "sounds": [
+      {
+        "name": "techlights:flashlight_on",
+        "stream": false
+      }
+    ]
+  },
+  "flashlight_off": {
+    "subtitle": "subtitles.flashlight_off",
+    "sounds": [
+      {
+        "name": "techlights:flashlight_off",
+        "stream": false
+      }
+    ]
+  },
+  "tech_light_place": {
+    "subtitle": "subtitles.tech_light_place",
+    "sounds": [
+      {
+        "name": "techlights:tech_light_place",
+        "stream": false
+      }
+    ]
+  },
+  "tech_light_break": {
+    "subtitle": "subtitles.tech_light_break",
+    "sounds": [
+      {
+        "name": "techlights:tech_light_break",
+        "stream": false
+      }
+    ]
+  },
+  "switch_on": {
+    "subtitle": "subtitles.switch_on",
+    "sounds": [
+      {
+        "name": "techlights:switch_on",
+        "stream": false
+      }
+    ]
+  },
+  "switch_off": {
+    "subtitle": "subtitles.switch_off",
+    "sounds": [
+      {
+        "name": "techlights:switch_off",
+        "stream": false
+      }
+    ]
+  }
+}

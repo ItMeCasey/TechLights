@@ -1,0 +1,10 @@
+{
+  "parent": "techlights:custom/techswitchooff_north",
+  "textures": {
+    "all": "techlights:block/torch",
+    "particle": "techlights:block/white_concrete",
+    "0": "techlights:block/light_gray_concrete",
+    "1": "techlights:block/white_concrete",
+    "2": "techlights:block/red_concrete"
+  }
+}

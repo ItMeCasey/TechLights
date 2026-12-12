@@ -1,0 +1,1356 @@
+{
+  "LightBlock": [
+    {
+      "block": "techlights:tech_light_white",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bar_white",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bulkhead_white",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_panel_white",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_pendant_white",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_floodlight_white",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_corner_white",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_beacon_white",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_light_brown_block",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 96,
+        "g": 59,
+        "b": 31,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bar_brown",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 96,
+        "g": 59,
+        "b": 31,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bulkhead_brown",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 96,
+        "g": 59,
+        "b": 31,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_panel_brown",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 96,
+        "g": 59,
+        "b": 31,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_pendant_brown",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 96,
+        "g": 59,
+        "b": 31,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_floodlight_brown",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 96,
+        "g": 59,
+        "b": 31,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_corner_brown",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 96,
+        "g": 59,
+        "b": 31,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_beacon_brown",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 96,
+        "g": 59,
+        "b": 31,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_light_red_block",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 143,
+        "g": 33,
+        "b": 33,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bar_red",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 143,
+        "g": 33,
+        "b": 33,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bulkhead_red",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 143,
+        "g": 33,
+        "b": 33,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_panel_red",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 143,
+        "g": 33,
+        "b": 33,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_pendant_red",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 143,
+        "g": 33,
+        "b": 33,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_floodlight_red",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 143,
+        "g": 33,
+        "b": 33,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_corner_red",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 143,
+        "g": 33,
+        "b": 33,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_beacon_red",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 143,
+        "g": 33,
+        "b": 33,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_light_orange_block",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 223,
+        "g": 96,
+        "b": 0,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bar_orange",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 223,
+        "g": 96,
+        "b": 0,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bulkhead_orange",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 223,
+        "g": 96,
+        "b": 0,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_panel_orange",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 223,
+        "g": 96,
+        "b": 0,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_pendant_orange",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 223,
+        "g": 96,
+        "b": 0,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_floodlight_orange",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 223,
+        "g": 96,
+        "b": 0,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_corner_orange",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 223,
+        "g": 96,
+        "b": 0,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_beacon_orange",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 223,
+        "g": 96,
+        "b": 0,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_light_gold_block",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 241,
+        "g": 175,
+        "b": 21,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bar_gold",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 241,
+        "g": 175,
+        "b": 21,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bulkhead_gold",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 241,
+        "g": 175,
+        "b": 21,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_panel_gold",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 241,
+        "g": 175,
+        "b": 21,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_pendant_gold",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 241,
+        "g": 175,
+        "b": 21,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_floodlight_gold",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 241,
+        "g": 175,
+        "b": 21,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_corner_gold",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 241,
+        "g": 175,
+        "b": 21,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_beacon_gold",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 241,
+        "g": 175,
+        "b": 21,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_light_green_block",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 255,
+        "b": 85,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bar_green",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 255,
+        "b": 85,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bulkhead_green",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 255,
+        "b": 85,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_panel_green",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 255,
+        "b": 85,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_pendant_green",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 255,
+        "b": 85,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_floodlight_green",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 255,
+        "b": 85,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_corner_green",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 255,
+        "b": 85,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_beacon_green",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 255,
+        "b": 85,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_light_dark_green_block",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 0,
+        "g": 170,
+        "b": 0,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bar_dark_green",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 0,
+        "g": 170,
+        "b": 0,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bulkhead_dark_green",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 0,
+        "g": 170,
+        "b": 0,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_panel_dark_green",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 0,
+        "g": 170,
+        "b": 0,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_pendant_dark_green",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 0,
+        "g": 170,
+        "b": 0,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_floodlight_dark_green",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 0,
+        "g": 170,
+        "b": 0,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_corner_dark_green",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 0,
+        "g": 170,
+        "b": 0,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_beacon_dark_green",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 0,
+        "g": 170,
+        "b": 0,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_light_cyan_block",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bar_cyan",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bulkhead_cyan",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_panel_cyan",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_pendant_cyan",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_floodlight_cyan",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_corner_cyan",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_beacon_cyan",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_light_dark_blue_block",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 0,
+        "g": 0,
+        "b": 170,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bar_dark_blue",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 0,
+        "g": 0,
+        "b": 170,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bulkhead_dark_blue",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 0,
+        "g": 0,
+        "b": 170,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_panel_dark_blue",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 0,
+        "g": 0,
+        "b": 170,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_pendant_dark_blue",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 0,
+        "g": 0,
+        "b": 170,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_floodlight_dark_blue",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 0,
+        "g": 0,
+        "b": 170,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_corner_dark_blue",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 0,
+        "g": 0,
+        "b": 170,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_beacon_dark_blue",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 0,
+        "g": 0,
+        "b": 170,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_light_blue_block",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 85,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bar_blue",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 85,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bulkhead_blue",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 85,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_panel_blue",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 85,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_pendant_blue",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 85,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_floodlight_blue",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 85,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_corner_blue",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 85,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_beacon_blue",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 85,
+        "g": 85,
+        "b": 255,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_light_purple_block",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 101,
+        "g": 32,
+        "b": 157,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bar_purple",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 101,
+        "g": 32,
+        "b": 157,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bulkhead_purple",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 101,
+        "g": 32,
+        "b": 157,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_panel_purple",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 101,
+        "g": 32,
+        "b": 157,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_pendant_purple",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 101,
+        "g": 32,
+        "b": 157,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_floodlight_purple",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 101,
+        "g": 32,
+        "b": 157,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_corner_purple",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 101,
+        "g": 32,
+        "b": 157,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_beacon_purple",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 101,
+        "g": 32,
+        "b": 157,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_light_magenta_block",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 169,
+        "g": 48,
+        "b": 159,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bar_magenta",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 169,
+        "g": 48,
+        "b": 159,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bulkhead_magenta",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 169,
+        "g": 48,
+        "b": 159,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_panel_magenta",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 169,
+        "g": 48,
+        "b": 159,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_pendant_magenta",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 169,
+        "g": 48,
+        "b": 159,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_floodlight_magenta",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 169,
+        "g": 48,
+        "b": 159,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_corner_magenta",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 169,
+        "g": 48,
+        "b": 159,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_beacon_magenta",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 169,
+        "g": 48,
+        "b": 159,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_light_pink_block",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 215,
+        "g": 100,
+        "b": 145,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bar_pink",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 215,
+        "g": 100,
+        "b": 145,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_bulkhead_pink",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 215,
+        "g": 100,
+        "b": 145,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_panel_pink",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 215,
+        "g": 100,
+        "b": 145,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_pendant_pink",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 215,
+        "g": 100,
+        "b": 145,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_floodlight_pink",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 215,
+        "g": 100,
+        "b": 145,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_corner_pink",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 215,
+        "g": 100,
+        "b": 145,
+        "a": 255
+      },
+      "radius": 15
+    },
+    {
+      "block": "techlights:tech_beacon_pink",
+      "state": {
+        "on": true
+      },
+      "color": {
+        "r": 215,
+        "g": 100,
+        "b": 145,
+        "a": 255
+      },
+      "radius": 15
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+modLoader="javafml"
+loaderVersion="[43,)"
+license="MIT"
+
+[[mods]]
+modId="techlights"
+version="${version}"
+displayName="Tech Lights"
+displayURL="https://itmecasey.com/wiki/techlights/"
+authors="ItMeCasey"
+description='''Tech-styled, customizable colored light blocks in all 13 colors with redstone, wireless switch, and screwdriver brightness controls.'''
+
+[[dependencies.techlights]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.19.2,)"
+    ordering="NONE"
+    side="BOTH"

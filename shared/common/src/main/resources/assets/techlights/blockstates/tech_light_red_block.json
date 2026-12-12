@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "direction=up": {
+      "model": "techlights:block/tech_light_red_block_0"
+    },
+    "direction=down": {
+      "model": "techlights:block/tech_light_red_block_1"
+    },
+    "direction=north": {
+      "model": "techlights:block/tech_light_red_block_2"
+    },
+    "direction=east": {
+      "model": "techlights:block/tech_light_red_block_3"
+    },
+    "direction=south": {
+      "model": "techlights:block/tech_light_red_block_4"
+    },
+    "direction=west": {
+      "model": "techlights:block/tech_light_red_block_5"
+    }
+  }
+}

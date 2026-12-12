@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#techlights:techlights",
+    "minecraft:white_dye"
+  ],
+  "result": {
+    "id": "techlights:tech_light",
+    "count": 1
+  }
+}

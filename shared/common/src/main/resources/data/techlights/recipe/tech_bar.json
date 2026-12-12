@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "techlights:tech_light",
+    "minecraft:iron_nugget"
+  ],
+  "result": {
+    "id": "techlights:tech_bar",
+    "count": 1
+  }
+}

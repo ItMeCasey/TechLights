@@ -1,0 +1,9 @@
+{
+  "parent": "techlights:custom/tech_light_down_dark_green",
+  "textures": {
+    "all": "techlights:block/green_concrete",
+    "particle": "techlights:block/green_concrete",
+    "0": "techlights:block/gray_concrete",
+    "1": "techlights:block/green_concrete"
+  }
+}

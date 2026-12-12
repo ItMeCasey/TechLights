@@ -1,0 +1,6194 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "solid",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_on"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "strobe",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_strobe"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "pulse",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_pulse"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "white",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_chase"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "white",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_chase_rev"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "false",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_off"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "solid",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_on"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "strobe",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_strobe"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "pulse",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_pulse"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "brown",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_chase"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "brown",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_chase_rev"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "false",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_off"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "solid",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_on"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "strobe",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_strobe"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "pulse",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_pulse"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "red",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_chase"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "red",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_chase_rev"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "false",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_off"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "solid",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_on"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "strobe",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_strobe"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "pulse",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_pulse"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "orange",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_chase"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "orange",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_chase_rev"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "false",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_off"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "solid",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_on"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "strobe",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_strobe"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "pulse",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_pulse"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "gold",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_chase"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "gold",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_chase_rev"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "false",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_off"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "solid",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_on"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "strobe",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_strobe"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "pulse",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_pulse"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "green",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_chase"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "green",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_chase_rev"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "false",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_off"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "solid",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_on"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "strobe",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_strobe"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "pulse",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_pulse"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_green",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_chase"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_green",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_chase_rev"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "false",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_off"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "solid",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_on"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "strobe",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_strobe"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "pulse",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_pulse"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "cyan",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_chase"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "cyan",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_chase_rev"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "false",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_off"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "solid",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_on"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "strobe",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_strobe"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "pulse",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_pulse"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_blue",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_chase"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_blue",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_chase_rev"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "false",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_off"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "solid",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_on"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "strobe",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_strobe"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "pulse",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_pulse"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "blue",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_chase"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "blue",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_chase_rev"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "false",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_off"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "solid",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_on"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "strobe",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_strobe"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "pulse",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_pulse"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "purple",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_chase"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "purple",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_chase_rev"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "false",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_off"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "solid",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_on"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "strobe",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_strobe"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "pulse",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_pulse"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "magenta",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_chase"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "magenta",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_chase_rev"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "false",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_off"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "solid",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_on"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "strobe",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_strobe"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "pulse",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_pulse"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "pink",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_chase"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "chase",
+        "color": "pink",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_chase_rev"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "false",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_off"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "rainbow_run",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_rainbow_run"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "rainbow_run",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_rainbow_run_rev"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "on": "true",
+        "effect": "alarm"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_alarm"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "conn_left": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cap_left"
+      }
+    },
+    {
+      "when": {
+        "direction": "up",
+        "conn_right": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cap_right"
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "solid",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_on",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "strobe",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_strobe",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "pulse",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_pulse",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "white",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_chase",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "white",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_chase_rev",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "false",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_off",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "solid",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_on",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "strobe",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_strobe",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "pulse",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_pulse",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "brown",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_chase",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "brown",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_chase_rev",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "false",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_off",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "solid",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_on",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "strobe",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_strobe",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "pulse",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_pulse",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "red",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_chase",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "red",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_chase_rev",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "false",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_off",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "solid",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_on",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "strobe",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_strobe",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "pulse",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_pulse",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "orange",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_chase",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "orange",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_chase_rev",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "false",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_off",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "solid",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_on",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "strobe",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_strobe",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "pulse",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_pulse",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "gold",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_chase",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "gold",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_chase_rev",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "false",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_off",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "solid",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_on",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "strobe",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_strobe",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "pulse",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_pulse",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "green",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_chase",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "green",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_chase_rev",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "false",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_off",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "solid",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_on",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "strobe",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_strobe",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "pulse",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_pulse",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_green",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_chase",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_green",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_chase_rev",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "false",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_off",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "solid",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_on",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "strobe",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_strobe",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "pulse",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_pulse",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "cyan",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_chase",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "cyan",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_chase_rev",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "false",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_off",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "solid",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_on",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "strobe",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_strobe",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "pulse",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_pulse",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_blue",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_chase",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_blue",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_chase_rev",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "false",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_off",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "solid",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_on",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "strobe",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_strobe",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "pulse",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_pulse",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "blue",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_chase",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "blue",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_chase_rev",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "false",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_off",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "solid",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_on",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "strobe",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_strobe",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "pulse",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_pulse",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "purple",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_chase",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "purple",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_chase_rev",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "false",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_off",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "solid",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_on",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "strobe",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_strobe",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "pulse",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_pulse",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "magenta",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_chase",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "magenta",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_chase_rev",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "false",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_off",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "solid",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_on",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "strobe",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_strobe",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "pulse",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_pulse",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "pink",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_chase",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "chase",
+        "color": "pink",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_chase_rev",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "false",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_off",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "rainbow_run",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_rainbow_run",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "rainbow_run",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_rainbow_run_rev",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "on": "true",
+        "effect": "alarm"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_alarm",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "conn_left": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cap_left",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "down",
+        "conn_right": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cap_right",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "solid",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_on",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "strobe",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_strobe",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "pulse",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_pulse",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "white",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_chase",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "white",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_chase_rev",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "false",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_off",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "solid",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_on",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "strobe",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_strobe",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "pulse",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_pulse",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "brown",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_chase",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "brown",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_chase_rev",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "false",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_off",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "solid",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_on",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "strobe",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_strobe",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "pulse",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_pulse",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "red",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_chase",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "red",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_chase_rev",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "false",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_off",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "solid",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_on",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "strobe",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_strobe",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "pulse",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_pulse",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "orange",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_chase",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "orange",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_chase_rev",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "false",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_off",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "solid",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_on",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "strobe",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_strobe",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "pulse",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_pulse",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "gold",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_chase",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "gold",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_chase_rev",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "false",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_off",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "solid",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_on",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "strobe",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_strobe",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "pulse",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_pulse",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "green",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_chase",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "green",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_chase_rev",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "false",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_off",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "solid",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_on",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "strobe",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_strobe",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "pulse",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_pulse",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_green",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_chase",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_green",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_chase_rev",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "false",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_off",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "solid",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_on",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "strobe",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_strobe",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "pulse",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_pulse",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "cyan",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_chase",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "cyan",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_chase_rev",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "false",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_off",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "solid",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_on",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "strobe",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_strobe",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "pulse",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_pulse",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_blue",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_chase",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_blue",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_chase_rev",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "false",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_off",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "solid",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_on",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "strobe",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_strobe",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "pulse",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_pulse",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "blue",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_chase",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "blue",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_chase_rev",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "false",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_off",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "solid",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_on",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "strobe",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_strobe",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "pulse",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_pulse",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "purple",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_chase",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "purple",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_chase_rev",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "false",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_off",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "solid",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_on",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "strobe",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_strobe",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "pulse",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_pulse",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "magenta",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_chase",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "magenta",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_chase_rev",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "false",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_off",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "solid",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_on",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "strobe",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_strobe",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "pulse",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_pulse",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "pink",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_chase",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "chase",
+        "color": "pink",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_chase_rev",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "false",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_off",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "rainbow_run",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_rainbow_run",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "rainbow_run",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_rainbow_run_rev",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "on": "true",
+        "effect": "alarm"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_alarm",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "conn_left": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cap_left",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "north",
+        "conn_right": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cap_right",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "solid",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_on",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "strobe",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_strobe",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "pulse",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_pulse",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "white",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_chase",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "white",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_chase_rev",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "false",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_off",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "solid",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_on",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "strobe",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_strobe",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "pulse",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_pulse",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "brown",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_chase",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "brown",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_chase_rev",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "false",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_off",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "solid",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_on",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "strobe",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_strobe",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "pulse",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_pulse",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "red",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_chase",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "red",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_chase_rev",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "false",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_off",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "solid",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_on",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "strobe",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_strobe",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "pulse",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_pulse",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "orange",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_chase",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "orange",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_chase_rev",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "false",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_off",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "solid",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_on",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "strobe",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_strobe",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "pulse",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_pulse",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "gold",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_chase",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "gold",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_chase_rev",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "false",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_off",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "solid",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_on",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "strobe",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_strobe",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "pulse",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_pulse",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "green",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_chase",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "green",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_chase_rev",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "false",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_off",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "solid",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_on",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "strobe",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_strobe",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "pulse",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_pulse",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_green",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_chase",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_green",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_chase_rev",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "false",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_off",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "solid",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_on",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "strobe",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_strobe",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "pulse",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_pulse",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "cyan",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_chase",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "cyan",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_chase_rev",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "false",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_off",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "solid",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_on",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "strobe",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_strobe",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "pulse",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_pulse",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_blue",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_chase",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_blue",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_chase_rev",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "false",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_off",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "solid",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_on",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "strobe",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_strobe",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "pulse",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_pulse",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "blue",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_chase",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "blue",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_chase_rev",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "false",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_off",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "solid",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_on",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "strobe",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_strobe",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "pulse",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_pulse",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "purple",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_chase",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "purple",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_chase_rev",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "false",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_off",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "solid",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_on",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "strobe",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_strobe",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "pulse",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_pulse",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "magenta",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_chase",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "magenta",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_chase_rev",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "false",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_off",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "solid",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_on",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "strobe",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_strobe",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "pulse",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_pulse",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "pink",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_chase",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "chase",
+        "color": "pink",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_chase_rev",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "false",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_off",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "rainbow_run",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_rainbow_run",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "rainbow_run",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_rainbow_run_rev",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "on": "true",
+        "effect": "alarm"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_alarm",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "conn_left": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cap_left",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "south",
+        "conn_right": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cap_right",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "solid",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_on",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "strobe",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_strobe",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "pulse",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_pulse",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "white",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_chase",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "white",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_chase_rev",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "false",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_off",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "solid",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_on",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "strobe",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_strobe",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "pulse",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_pulse",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "brown",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_chase",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "brown",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_chase_rev",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "false",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_off",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "solid",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_on",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "strobe",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_strobe",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "pulse",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_pulse",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "red",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_chase",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "red",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_chase_rev",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "false",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_off",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "solid",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_on",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "strobe",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_strobe",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "pulse",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_pulse",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "orange",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_chase",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "orange",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_chase_rev",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "false",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_off",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "solid",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_on",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "strobe",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_strobe",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "pulse",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_pulse",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "gold",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_chase",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "gold",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_chase_rev",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "false",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_off",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "solid",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_on",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "strobe",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_strobe",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "pulse",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_pulse",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "green",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_chase",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "green",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_chase_rev",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "false",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_off",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "solid",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_on",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "strobe",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_strobe",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "pulse",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_pulse",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_green",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_chase",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_green",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_chase_rev",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "false",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_off",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "solid",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_on",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "strobe",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_strobe",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "pulse",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_pulse",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "cyan",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_chase",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "cyan",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_chase_rev",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "false",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_off",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "solid",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_on",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "strobe",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_strobe",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "pulse",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_pulse",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_blue",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_chase",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_blue",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_chase_rev",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "false",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_off",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "solid",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_on",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "strobe",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_strobe",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "pulse",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_pulse",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "blue",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_chase",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "blue",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_chase_rev",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "false",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_off",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "solid",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_on",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "strobe",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_strobe",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "pulse",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_pulse",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "purple",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_chase",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "purple",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_chase_rev",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "false",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_off",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "solid",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_on",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "strobe",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_strobe",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "pulse",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_pulse",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "magenta",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_chase",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "magenta",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_chase_rev",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "false",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_off",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "solid",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_on",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "strobe",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_strobe",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "pulse",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_pulse",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "pink",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_chase",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "chase",
+        "color": "pink",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_chase_rev",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "false",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_off",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "rainbow_run",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_rainbow_run",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "rainbow_run",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_rainbow_run_rev",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "on": "true",
+        "effect": "alarm"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_alarm",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "conn_left": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cap_left",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "east",
+        "conn_right": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cap_right",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "solid",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_on",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "strobe",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_strobe",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "pulse",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_pulse",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "white",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_chase",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "white",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_chase_rev",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "false",
+        "color": "white"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_white_off",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "solid",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_on",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "strobe",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_strobe",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "pulse",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_pulse",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "brown",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_chase",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "brown",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_chase_rev",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "false",
+        "color": "brown"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_brown_off",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "solid",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_on",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "strobe",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_strobe",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "pulse",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_pulse",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "red",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_chase",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "red",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_chase_rev",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "false",
+        "color": "red"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_red_off",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "solid",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_on",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "strobe",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_strobe",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "pulse",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_pulse",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "orange",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_chase",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "orange",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_chase_rev",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "false",
+        "color": "orange"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_orange_off",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "solid",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_on",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "strobe",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_strobe",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "pulse",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_pulse",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "gold",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_chase",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "gold",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_chase_rev",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "false",
+        "color": "gold"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_gold_off",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "solid",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_on",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "strobe",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_strobe",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "pulse",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_pulse",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "green",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_chase",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "green",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_chase_rev",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "false",
+        "color": "green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_green_off",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "solid",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_on",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "strobe",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_strobe",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "pulse",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_pulse",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_green",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_chase",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_green",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_chase_rev",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "false",
+        "color": "dark_green"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_green_off",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "solid",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_on",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "strobe",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_strobe",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "pulse",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_pulse",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "cyan",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_chase",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "cyan",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_chase_rev",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "false",
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cyan_off",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "solid",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_on",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "strobe",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_strobe",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "pulse",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_pulse",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_blue",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_chase",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "dark_blue",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_chase_rev",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "false",
+        "color": "dark_blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_dark_blue_off",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "solid",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_on",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "strobe",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_strobe",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "pulse",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_pulse",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "blue",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_chase",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "blue",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_chase_rev",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "false",
+        "color": "blue"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_blue_off",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "solid",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_on",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "strobe",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_strobe",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "pulse",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_pulse",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "purple",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_chase",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "purple",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_chase_rev",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "false",
+        "color": "purple"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_purple_off",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "solid",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_on",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "strobe",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_strobe",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "pulse",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_pulse",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "magenta",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_chase",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "magenta",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_chase_rev",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "false",
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_magenta_off",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "solid",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_on",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "strobe",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_strobe",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "pulse",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_pulse",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "pink",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_chase",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "chase",
+        "color": "pink",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_chase_rev",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "false",
+        "color": "pink"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_pink_off",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "rainbow_run",
+        "reverse": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_rainbow_run",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "rainbow_run",
+        "reverse": "true"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_rainbow_run_rev",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "on": "true",
+        "effect": "alarm"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_alarm",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "conn_left": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cap_left",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "direction": "west",
+        "conn_right": "false"
+      },
+      "apply": {
+        "model": "techlights:block/tech_bar_cap_right",
+        "x": 90,
+        "y": 270
+      }
+    }
+  ]
+}

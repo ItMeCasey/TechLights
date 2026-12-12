@@ -1,0 +1,130 @@
+package net.drakma.techlights.forge;
+
+import com.mojang.blaze3d.vertex.PoseStack;
+import net.drakma.techlights.client.ClientLightRegistry;
+import net.drakma.techlights.client.FallbackLightRenderer;
+import net.drakma.techlights.client.TechBarColorProvider;
+import net.drakma.techlights.network.BeaconControlData;
+import net.drakma.techlights.network.BeaconControlHandler;
+import net.drakma.techlights.network.BeaconControlPayload;
+import net.drakma.techlights.network.StripControlData;
+import net.drakma.techlights.network.StripControlHandler;
+import net.drakma.techlights.network.StripControlPayload;
+import net.drakma.techlights.platform.TechLightsRegistries;
+import net.drakma.techlights.platform.V26_xVersionBridge;
+import net.drakma.techlights.platform.VersionBridge;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.network.chat.Component;
+import net.minecraft.resources.Identifier;
+import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.ItemLike;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraftforge.api.distmarker.Dist;
+import net.minecraftforge.client.event.ClientPlayerNetworkEvent;
+import net.minecraftforge.client.event.RegisterColorHandlersEvent;
+import net.minecraftforge.client.event.ViewportEvent;
+import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+import net.minecraftforge.fml.loading.FMLEnvironment;
+import net.minecraftforge.network.ChannelBuilder;
+import net.minecraftforge.network.PacketDistributor;
+import net.minecraftforge.network.SimpleChannel;
+import net.minecraftforge.registries.DeferredRegister;
+
+import java.util.function.BiFunction;
+import java.util.function.Consumer;
+import java.util.function.Supplier;
+
+public final class ForgeVersionInit {
+    private static SimpleChannel channel;
+
+    private ForgeVersionInit() {
+    }
+
+    public static void init() {
+        VersionBridge.Holder.init(new V26_xVersionBridge());
+    }
+
+    public static void initNetworking() {
+        channel = ChannelBuilder.named(Identifier.fromNamespaceAndPath(TechLightsRegistries.MOD_ID, "main"))
+                .networkProtocolVersion(1)
+                .simpleChannel();
+        channel.messageBuilder(StripControlPayload.class, 0)
+                .encoder((p, buf) -> StripControlPayload.STREAM_CODEC.encode(buf, p))
+                .decoder(StripControlPayload.STREAM_CODEC::decode)
+                .consumerMainThread((p, ctx) -> {
+                    ServerPlayer sp = ctx.getSender();
+                    if (sp != null) {
+                        StripControlHandler.handle(sp, p.data());
+                    }
+                })
+                .add();
+        channel.messageBuilder(BeaconControlPayload.class, 1)
+                .encoder((p, buf) -> BeaconControlPayload.STREAM_CODEC.encode(buf, p))
+                .decoder(BeaconControlPayload.STREAM_CODEC::decode)
+                .consumerMainThread((p, ctx) -> {
+                    ServerPlayer sp = ctx.getSender();
+                    if (sp != null) {
+                        BeaconControlHandler.handle(sp, p.data());
+                    }
+                })
+                .add();
+    }
+
+    public static void sendToServer(StripControlData payload) {
+        if (channel != null) {
+            channel.send(new StripControlPayload(payload), PacketDistributor.SERVER.noArg());
+        }
+    }
+
+    public static void sendToServer(BeaconControlData payload) {
+        if (channel != null) {
+            channel.send(new BeaconControlPayload(payload), PacketDistributor.SERVER.noArg());
+        }
+    }
+
+    public static void initClient() {
+        if (FMLEnvironment.dist == Dist.CLIENT) {
+            RegisterColorHandlersEvent.Block.BUS.addListener(e ->
+                    e.register(TechBarColorProvider.createSources(), TechLightsRegistries.TECH_BAR.get()));
+            ViewportEvent.ComputeCameraAngles.BUS.addListener(e ->
+                    FallbackLightRenderer.render(new PoseStack()));
+            ClientPlayerNetworkEvent.LoggingOut.BUS.addListener(e -> ClientLightRegistry.clear());
+        }
+    }
+
+    public static BlockBehaviour.Properties applyTechLightSound(BlockBehaviour.Properties properties) {
+        return properties.sound(BlockSoundSets.METAL);
+    }
+
+    public static void registerCreativeTab(FMLJavaModLoadingContext context, String path, Supplier<ItemStack> icon, Consumer<Consumer<ItemLike>> items) {
+        DeferredRegister<CreativeModeTab> tabs = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, TechLightsRegistries.MOD_ID);
+        tabs.register(path, () -> CreativeModeTab.builder()
+                .title(Component.translatable("item_group.techlights." + path))
+                .icon(icon)
+                .displayItems((params, output) -> items.accept(output::accept))
+                .withSearchBar()
+                .build());
+        tabs.register(context.getModBusGroup());
+    }
+
+    public static void registerAll(FMLJavaModLoadingContext context, DeferredRegister<?>... registers) {
+        var bus = context.getModBusGroup();
+        for (DeferredRegister<?> register : registers) {
+            register.register(bus);
+        }
+    }
+
+    public static <T extends BlockEntity> BlockEntityType<T> createBlockEntityType(
+            BiFunction<BlockPos, BlockState, T> factory,
+            Block... blocks) {
+        return new BlockEntityType<>(factory::apply, java.util.Set.of(blocks));
+    }
+}

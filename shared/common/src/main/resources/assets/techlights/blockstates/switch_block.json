@@ -1,0 +1,40 @@
+{
+  "variants": {
+    "on=false,direction=up": {
+      "model": "techlights:block/switch_block_0"
+    },
+    "on=true,direction=up": {
+      "model": "techlights:block/switch_block_1"
+    },
+    "on=false,direction=down": {
+      "model": "techlights:block/switch_block_2"
+    },
+    "on=true,direction=down": {
+      "model": "techlights:block/switch_block_3"
+    },
+    "on=false,direction=north": {
+      "model": "techlights:block/switch_block_4"
+    },
+    "on=true,direction=north": {
+      "model": "techlights:block/switch_block_5"
+    },
+    "on=false,direction=east": {
+      "model": "techlights:block/switch_block_6"
+    },
+    "on=true,direction=east": {
+      "model": "techlights:block/switch_block_7"
+    },
+    "on=false,direction=south": {
+      "model": "techlights:block/switch_block_8"
+    },
+    "on=true,direction=south": {
+      "model": "techlights:block/switch_block_9"
+    },
+    "on=false,direction=west": {
+      "model": "techlights:block/switch_block_10"
+    },
+    "on=true,direction=west": {
+      "model": "techlights:block/switch_block_11"
+    }
+  }
+}

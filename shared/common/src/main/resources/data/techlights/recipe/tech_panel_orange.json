@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "techlights:tech_light_orange",
+    "minecraft:glass_pane"
+  ],
+  "result": {
+    "id": "techlights:tech_panel_orange",
+    "count": 1
+  }
+}

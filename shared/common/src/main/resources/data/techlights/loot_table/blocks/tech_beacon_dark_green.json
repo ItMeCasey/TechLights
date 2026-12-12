@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "techlights:blocks/tech_beacon_dark_green",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "techlights:tech_beacon_dark_green"
+        }
+      ]
+    }
+  ]
+}

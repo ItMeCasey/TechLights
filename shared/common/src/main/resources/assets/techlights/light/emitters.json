@@ -1,0 +1,1356 @@
+{
+  "emitters": {
+    "techlights:tech_light_white": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bar_white": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bulkhead_white": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_panel_white": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_pendant_white": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_floodlight_white": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_corner_white": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_beacon_white": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_light_brown_block": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.376,
+        0.231,
+        0.122
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bar_brown": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.376,
+        0.231,
+        0.122
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bulkhead_brown": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.376,
+        0.231,
+        0.122
+      ],
+      "radius": 15
+    },
+    "techlights:tech_panel_brown": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.376,
+        0.231,
+        0.122
+      ],
+      "radius": 15
+    },
+    "techlights:tech_pendant_brown": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.376,
+        0.231,
+        0.122
+      ],
+      "radius": 15
+    },
+    "techlights:tech_floodlight_brown": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.376,
+        0.231,
+        0.122
+      ],
+      "radius": 15
+    },
+    "techlights:tech_corner_brown": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.376,
+        0.231,
+        0.122
+      ],
+      "radius": 15
+    },
+    "techlights:tech_beacon_brown": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.376,
+        0.231,
+        0.122
+      ],
+      "radius": 15
+    },
+    "techlights:tech_light_red_block": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.561,
+        0.129,
+        0.129
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bar_red": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.561,
+        0.129,
+        0.129
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bulkhead_red": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.561,
+        0.129,
+        0.129
+      ],
+      "radius": 15
+    },
+    "techlights:tech_panel_red": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.561,
+        0.129,
+        0.129
+      ],
+      "radius": 15
+    },
+    "techlights:tech_pendant_red": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.561,
+        0.129,
+        0.129
+      ],
+      "radius": 15
+    },
+    "techlights:tech_floodlight_red": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.561,
+        0.129,
+        0.129
+      ],
+      "radius": 15
+    },
+    "techlights:tech_corner_red": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.561,
+        0.129,
+        0.129
+      ],
+      "radius": 15
+    },
+    "techlights:tech_beacon_red": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.561,
+        0.129,
+        0.129
+      ],
+      "radius": 15
+    },
+    "techlights:tech_light_orange_block": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.875,
+        0.376,
+        0.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bar_orange": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.875,
+        0.376,
+        0.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bulkhead_orange": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.875,
+        0.376,
+        0.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_panel_orange": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.875,
+        0.376,
+        0.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_pendant_orange": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.875,
+        0.376,
+        0.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_floodlight_orange": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.875,
+        0.376,
+        0.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_corner_orange": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.875,
+        0.376,
+        0.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_beacon_orange": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.875,
+        0.376,
+        0.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_light_gold_block": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.945,
+        0.686,
+        0.082
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bar_gold": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.945,
+        0.686,
+        0.082
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bulkhead_gold": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.945,
+        0.686,
+        0.082
+      ],
+      "radius": 15
+    },
+    "techlights:tech_panel_gold": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.945,
+        0.686,
+        0.082
+      ],
+      "radius": 15
+    },
+    "techlights:tech_pendant_gold": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.945,
+        0.686,
+        0.082
+      ],
+      "radius": 15
+    },
+    "techlights:tech_floodlight_gold": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.945,
+        0.686,
+        0.082
+      ],
+      "radius": 15
+    },
+    "techlights:tech_corner_gold": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.945,
+        0.686,
+        0.082
+      ],
+      "radius": 15
+    },
+    "techlights:tech_beacon_gold": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.945,
+        0.686,
+        0.082
+      ],
+      "radius": 15
+    },
+    "techlights:tech_light_green_block": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        1.0,
+        0.333
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bar_green": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        1.0,
+        0.333
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bulkhead_green": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        1.0,
+        0.333
+      ],
+      "radius": 15
+    },
+    "techlights:tech_panel_green": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        1.0,
+        0.333
+      ],
+      "radius": 15
+    },
+    "techlights:tech_pendant_green": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        1.0,
+        0.333
+      ],
+      "radius": 15
+    },
+    "techlights:tech_floodlight_green": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        1.0,
+        0.333
+      ],
+      "radius": 15
+    },
+    "techlights:tech_corner_green": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        1.0,
+        0.333
+      ],
+      "radius": 15
+    },
+    "techlights:tech_beacon_green": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        1.0,
+        0.333
+      ],
+      "radius": 15
+    },
+    "techlights:tech_light_dark_green_block": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.0,
+        0.667,
+        0.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bar_dark_green": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.0,
+        0.667,
+        0.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bulkhead_dark_green": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.0,
+        0.667,
+        0.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_panel_dark_green": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.0,
+        0.667,
+        0.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_pendant_dark_green": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.0,
+        0.667,
+        0.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_floodlight_dark_green": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.0,
+        0.667,
+        0.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_corner_dark_green": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.0,
+        0.667,
+        0.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_beacon_dark_green": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.0,
+        0.667,
+        0.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_light_cyan_block": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        1.0,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bar_cyan": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        1.0,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bulkhead_cyan": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        1.0,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_panel_cyan": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        1.0,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_pendant_cyan": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        1.0,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_floodlight_cyan": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        1.0,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_corner_cyan": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        1.0,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_beacon_cyan": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        1.0,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_light_dark_blue_block": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.667
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bar_dark_blue": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.667
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bulkhead_dark_blue": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.667
+      ],
+      "radius": 15
+    },
+    "techlights:tech_panel_dark_blue": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.667
+      ],
+      "radius": 15
+    },
+    "techlights:tech_pendant_dark_blue": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.667
+      ],
+      "radius": 15
+    },
+    "techlights:tech_floodlight_dark_blue": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.667
+      ],
+      "radius": 15
+    },
+    "techlights:tech_corner_dark_blue": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.667
+      ],
+      "radius": 15
+    },
+    "techlights:tech_beacon_dark_blue": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.667
+      ],
+      "radius": 15
+    },
+    "techlights:tech_light_blue_block": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        0.333,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bar_blue": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        0.333,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bulkhead_blue": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        0.333,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_panel_blue": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        0.333,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_pendant_blue": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        0.333,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_floodlight_blue": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        0.333,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_corner_blue": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        0.333,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_beacon_blue": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.333,
+        0.333,
+        1.0
+      ],
+      "radius": 15
+    },
+    "techlights:tech_light_purple_block": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.396,
+        0.125,
+        0.616
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bar_purple": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.396,
+        0.125,
+        0.616
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bulkhead_purple": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.396,
+        0.125,
+        0.616
+      ],
+      "radius": 15
+    },
+    "techlights:tech_panel_purple": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.396,
+        0.125,
+        0.616
+      ],
+      "radius": 15
+    },
+    "techlights:tech_pendant_purple": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.396,
+        0.125,
+        0.616
+      ],
+      "radius": 15
+    },
+    "techlights:tech_floodlight_purple": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.396,
+        0.125,
+        0.616
+      ],
+      "radius": 15
+    },
+    "techlights:tech_corner_purple": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.396,
+        0.125,
+        0.616
+      ],
+      "radius": 15
+    },
+    "techlights:tech_beacon_purple": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.396,
+        0.125,
+        0.616
+      ],
+      "radius": 15
+    },
+    "techlights:tech_light_magenta_block": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.663,
+        0.188,
+        0.624
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bar_magenta": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.663,
+        0.188,
+        0.624
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bulkhead_magenta": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.663,
+        0.188,
+        0.624
+      ],
+      "radius": 15
+    },
+    "techlights:tech_panel_magenta": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.663,
+        0.188,
+        0.624
+      ],
+      "radius": 15
+    },
+    "techlights:tech_pendant_magenta": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.663,
+        0.188,
+        0.624
+      ],
+      "radius": 15
+    },
+    "techlights:tech_floodlight_magenta": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.663,
+        0.188,
+        0.624
+      ],
+      "radius": 15
+    },
+    "techlights:tech_corner_magenta": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.663,
+        0.188,
+        0.624
+      ],
+      "radius": 15
+    },
+    "techlights:tech_beacon_magenta": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.663,
+        0.188,
+        0.624
+      ],
+      "radius": 15
+    },
+    "techlights:tech_light_pink_block": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.843,
+        0.392,
+        0.569
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bar_pink": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.843,
+        0.392,
+        0.569
+      ],
+      "radius": 15
+    },
+    "techlights:tech_bulkhead_pink": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.843,
+        0.392,
+        0.569
+      ],
+      "radius": 15
+    },
+    "techlights:tech_panel_pink": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.843,
+        0.392,
+        0.569
+      ],
+      "radius": 15
+    },
+    "techlights:tech_pendant_pink": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.843,
+        0.392,
+        0.569
+      ],
+      "radius": 15
+    },
+    "techlights:tech_floodlight_pink": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.843,
+        0.392,
+        0.569
+      ],
+      "radius": 15
+    },
+    "techlights:tech_corner_pink": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.843,
+        0.392,
+        0.569
+      ],
+      "radius": 15
+    },
+    "techlights:tech_beacon_pink": {
+      "states": [
+        {
+          "on": true
+        }
+      ],
+      "color": [
+        0.843,
+        0.392,
+        0.569
+      ],
+      "radius": 15
+    }
+  }
+}

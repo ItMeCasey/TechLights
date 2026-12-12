@@ -1,0 +1,139 @@
+{
+  "parent": "block/block",
+  "elements": [
+    {
+      "from": [
+        4,
+        0,
+        4
+      ],
+      "to": [
+        12,
+        1.2,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#housing"
+        },
+        "east": {
+          "texture": "#housing"
+        },
+        "south": {
+          "texture": "#housing"
+        },
+        "west": {
+          "texture": "#housing"
+        },
+        "up": {
+          "texture": "#housing"
+        },
+        "down": {
+          "texture": "#housing"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        1.2,
+        5
+      ],
+      "to": [
+        11,
+        2.7,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#lens",
+          "shade": false
+        },
+        "east": {
+          "texture": "#lens",
+          "shade": false
+        },
+        "south": {
+          "texture": "#lens",
+          "shade": false
+        },
+        "west": {
+          "texture": "#lens",
+          "shade": false
+        },
+        "up": {
+          "texture": "#lens",
+          "shade": false
+        },
+        "down": {
+          "texture": "#lens",
+          "shade": false
+        }
+      }
+    },
+    {
+      "from": [
+        4.5,
+        2.7,
+        7.6
+      ],
+      "to": [
+        11.5,
+        3.2,
+        8.4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        },
+        "east": {
+          "texture": "#trim"
+        },
+        "south": {
+          "texture": "#trim"
+        },
+        "west": {
+          "texture": "#trim"
+        },
+        "up": {
+          "texture": "#trim"
+        },
+        "down": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "from": [
+        7.6,
+        2.7,
+        4.5
+      ],
+      "to": [
+        8.4,
+        3.2,
+        11.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        },
+        "east": {
+          "texture": "#trim"
+        },
+        "south": {
+          "texture": "#trim"
+        },
+        "west": {
+          "texture": "#trim"
+        },
+        "up": {
+          "texture": "#trim"
+        },
+        "down": {
+          "texture": "#trim"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#techlights:techlights",
+    "minecraft:cyan_dye"
+  ],
+  "result": {
+    "id": "techlights:tech_light_cyan",
+    "count": 1
+  }
+}

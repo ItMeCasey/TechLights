@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "techlights:tech_light",
+    "minecraft:iron_bars"
+  ],
+  "result": {
+    "id": "techlights:tech_bulkhead_white",
+    "count": 1
+  }
+}

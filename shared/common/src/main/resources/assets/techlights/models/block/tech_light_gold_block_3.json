@@ -1,0 +1,9 @@
+{
+  "parent": "techlights:custom/tech_light_east_gold",
+  "textures": {
+    "all": "techlights:block/yellow_concrete",
+    "particle": "techlights:block/yellow_concrete",
+    "0": "techlights:block/gray_concrete",
+    "1": "techlights:block/yellow_concrete"
+  }
+}

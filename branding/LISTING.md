@@ -6,7 +6,7 @@
 - **Class**: Mods
 - **Categories**: Cosmetic, Redstone, Technology
 - **Loaders**: Fabric, Forge, NeoForge
-- **Game Versions**: 1.21.1, 26.1.2, 26.2, 26.3, 26.4
+- **Game Versions**: 1.19.2, 1.19.4, 1.20.1, 1.21.1, 26.1.2, 26.2, 26.3, 26.4 (Fabric & Forge); 1.21.1, 26.1.2, 26.2, 26.3, 26.4 (NeoForge)
 - **Environment**: Client and Server
 - **License**: MIT
 - **Wiki**: https://itmecasey.com/wiki/techlights/

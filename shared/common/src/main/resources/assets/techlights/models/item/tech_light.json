@@ -1,0 +1,8 @@
+{
+  "parent": "techlights:custom/tech_light_up",
+  "textures": {
+    "0": "techlights:block/gray_concrete",
+    "1": "techlights:block/white_concrete",
+    "particle": "techlights:item/tech_light_white"
+  }
+}

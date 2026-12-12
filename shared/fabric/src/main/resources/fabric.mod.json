@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "techlights",
+  "version": "${version}",
+  "name": "Tech Lights",
+  "description": "Tech-styled, customizable colored light blocks in all 13 colors with redstone, wireless switch, and screwdriver brightness controls.",
+  "authors": [
+    "ItMeCasey"
+  ],
+  "contact": {
+    "homepage": "https://itmecasey.com/wiki/techlights/",
+    "sources": "https://github.com/ItMeCasey/TechLights",
+    "issues": "https://github.com/ItMeCasey/TechLights/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/techlights/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.drakma.techlights.fabric.TechLightsFabric"
+    ],
+    "client": [
+      "net.drakma.techlights.fabric.TechLightsFabricClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=1.19.2",
+    "fabric-api": "*"
+  }
+}

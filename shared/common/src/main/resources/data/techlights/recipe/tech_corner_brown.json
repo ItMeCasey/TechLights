@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "techlights:tech_light_brown",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "techlights:tech_corner_brown",
+    "count": 1
+  }
+}

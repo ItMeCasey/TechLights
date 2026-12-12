@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  a",
+    " b ",
+    "b  "
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:debug_stick"
+    },
+    "b": {
+      "item": "#c:stones"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "techlights:screwdriver"
+  }
+}

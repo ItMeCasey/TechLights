@@ -1,0 +1,41 @@
+{
+  "parent": "block/block",
+  "elements": [
+    {
+      "from": [
+        0,
+        0.5,
+        6.8
+      ],
+      "to": [
+        1,
+        1.5,
+        9.2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        },
+        "east": {
+          "texture": "#trim"
+        },
+        "south": {
+          "texture": "#trim"
+        },
+        "west": {
+          "texture": "#trim"
+        },
+        "up": {
+          "texture": "#trim"
+        },
+        "down": {
+          "texture": "#trim"
+        }
+      }
+    }
+  ],
+  "textures": {
+    "trim": "techlights:block/tech_trim",
+    "particle": "techlights:block/tech_trim"
+  }
+}

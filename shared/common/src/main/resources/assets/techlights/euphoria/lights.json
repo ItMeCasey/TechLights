@@ -1,0 +1,836 @@
+{
+  "lights": {
+    "techlights:tech_light_white:on=true": {
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bar_white:on=true": {
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bulkhead_white:on=true": {
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_panel_white:on=true": {
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_pendant_white:on=true": {
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_floodlight_white:on=true": {
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_corner_white:on=true": {
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_beacon_white:on=true": {
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_light_brown_block:on=true": {
+      "color": [
+        96,
+        59,
+        31
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bar_brown:on=true": {
+      "color": [
+        96,
+        59,
+        31
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bulkhead_brown:on=true": {
+      "color": [
+        96,
+        59,
+        31
+      ],
+      "emissive": true
+    },
+    "techlights:tech_panel_brown:on=true": {
+      "color": [
+        96,
+        59,
+        31
+      ],
+      "emissive": true
+    },
+    "techlights:tech_pendant_brown:on=true": {
+      "color": [
+        96,
+        59,
+        31
+      ],
+      "emissive": true
+    },
+    "techlights:tech_floodlight_brown:on=true": {
+      "color": [
+        96,
+        59,
+        31
+      ],
+      "emissive": true
+    },
+    "techlights:tech_corner_brown:on=true": {
+      "color": [
+        96,
+        59,
+        31
+      ],
+      "emissive": true
+    },
+    "techlights:tech_beacon_brown:on=true": {
+      "color": [
+        96,
+        59,
+        31
+      ],
+      "emissive": true
+    },
+    "techlights:tech_light_red_block:on=true": {
+      "color": [
+        143,
+        33,
+        33
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bar_red:on=true": {
+      "color": [
+        143,
+        33,
+        33
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bulkhead_red:on=true": {
+      "color": [
+        143,
+        33,
+        33
+      ],
+      "emissive": true
+    },
+    "techlights:tech_panel_red:on=true": {
+      "color": [
+        143,
+        33,
+        33
+      ],
+      "emissive": true
+    },
+    "techlights:tech_pendant_red:on=true": {
+      "color": [
+        143,
+        33,
+        33
+      ],
+      "emissive": true
+    },
+    "techlights:tech_floodlight_red:on=true": {
+      "color": [
+        143,
+        33,
+        33
+      ],
+      "emissive": true
+    },
+    "techlights:tech_corner_red:on=true": {
+      "color": [
+        143,
+        33,
+        33
+      ],
+      "emissive": true
+    },
+    "techlights:tech_beacon_red:on=true": {
+      "color": [
+        143,
+        33,
+        33
+      ],
+      "emissive": true
+    },
+    "techlights:tech_light_orange_block:on=true": {
+      "color": [
+        223,
+        96,
+        0
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bar_orange:on=true": {
+      "color": [
+        223,
+        96,
+        0
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bulkhead_orange:on=true": {
+      "color": [
+        223,
+        96,
+        0
+      ],
+      "emissive": true
+    },
+    "techlights:tech_panel_orange:on=true": {
+      "color": [
+        223,
+        96,
+        0
+      ],
+      "emissive": true
+    },
+    "techlights:tech_pendant_orange:on=true": {
+      "color": [
+        223,
+        96,
+        0
+      ],
+      "emissive": true
+    },
+    "techlights:tech_floodlight_orange:on=true": {
+      "color": [
+        223,
+        96,
+        0
+      ],
+      "emissive": true
+    },
+    "techlights:tech_corner_orange:on=true": {
+      "color": [
+        223,
+        96,
+        0
+      ],
+      "emissive": true
+    },
+    "techlights:tech_beacon_orange:on=true": {
+      "color": [
+        223,
+        96,
+        0
+      ],
+      "emissive": true
+    },
+    "techlights:tech_light_gold_block:on=true": {
+      "color": [
+        241,
+        175,
+        21
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bar_gold:on=true": {
+      "color": [
+        241,
+        175,
+        21
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bulkhead_gold:on=true": {
+      "color": [
+        241,
+        175,
+        21
+      ],
+      "emissive": true
+    },
+    "techlights:tech_panel_gold:on=true": {
+      "color": [
+        241,
+        175,
+        21
+      ],
+      "emissive": true
+    },
+    "techlights:tech_pendant_gold:on=true": {
+      "color": [
+        241,
+        175,
+        21
+      ],
+      "emissive": true
+    },
+    "techlights:tech_floodlight_gold:on=true": {
+      "color": [
+        241,
+        175,
+        21
+      ],
+      "emissive": true
+    },
+    "techlights:tech_corner_gold:on=true": {
+      "color": [
+        241,
+        175,
+        21
+      ],
+      "emissive": true
+    },
+    "techlights:tech_beacon_gold:on=true": {
+      "color": [
+        241,
+        175,
+        21
+      ],
+      "emissive": true
+    },
+    "techlights:tech_light_green_block:on=true": {
+      "color": [
+        85,
+        255,
+        85
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bar_green:on=true": {
+      "color": [
+        85,
+        255,
+        85
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bulkhead_green:on=true": {
+      "color": [
+        85,
+        255,
+        85
+      ],
+      "emissive": true
+    },
+    "techlights:tech_panel_green:on=true": {
+      "color": [
+        85,
+        255,
+        85
+      ],
+      "emissive": true
+    },
+    "techlights:tech_pendant_green:on=true": {
+      "color": [
+        85,
+        255,
+        85
+      ],
+      "emissive": true
+    },
+    "techlights:tech_floodlight_green:on=true": {
+      "color": [
+        85,
+        255,
+        85
+      ],
+      "emissive": true
+    },
+    "techlights:tech_corner_green:on=true": {
+      "color": [
+        85,
+        255,
+        85
+      ],
+      "emissive": true
+    },
+    "techlights:tech_beacon_green:on=true": {
+      "color": [
+        85,
+        255,
+        85
+      ],
+      "emissive": true
+    },
+    "techlights:tech_light_dark_green_block:on=true": {
+      "color": [
+        0,
+        170,
+        0
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bar_dark_green:on=true": {
+      "color": [
+        0,
+        170,
+        0
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bulkhead_dark_green:on=true": {
+      "color": [
+        0,
+        170,
+        0
+      ],
+      "emissive": true
+    },
+    "techlights:tech_panel_dark_green:on=true": {
+      "color": [
+        0,
+        170,
+        0
+      ],
+      "emissive": true
+    },
+    "techlights:tech_pendant_dark_green:on=true": {
+      "color": [
+        0,
+        170,
+        0
+      ],
+      "emissive": true
+    },
+    "techlights:tech_floodlight_dark_green:on=true": {
+      "color": [
+        0,
+        170,
+        0
+      ],
+      "emissive": true
+    },
+    "techlights:tech_corner_dark_green:on=true": {
+      "color": [
+        0,
+        170,
+        0
+      ],
+      "emissive": true
+    },
+    "techlights:tech_beacon_dark_green:on=true": {
+      "color": [
+        0,
+        170,
+        0
+      ],
+      "emissive": true
+    },
+    "techlights:tech_light_cyan_block:on=true": {
+      "color": [
+        85,
+        255,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bar_cyan:on=true": {
+      "color": [
+        85,
+        255,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bulkhead_cyan:on=true": {
+      "color": [
+        85,
+        255,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_panel_cyan:on=true": {
+      "color": [
+        85,
+        255,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_pendant_cyan:on=true": {
+      "color": [
+        85,
+        255,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_floodlight_cyan:on=true": {
+      "color": [
+        85,
+        255,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_corner_cyan:on=true": {
+      "color": [
+        85,
+        255,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_beacon_cyan:on=true": {
+      "color": [
+        85,
+        255,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_light_dark_blue_block:on=true": {
+      "color": [
+        0,
+        0,
+        170
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bar_dark_blue:on=true": {
+      "color": [
+        0,
+        0,
+        170
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bulkhead_dark_blue:on=true": {
+      "color": [
+        0,
+        0,
+        170
+      ],
+      "emissive": true
+    },
+    "techlights:tech_panel_dark_blue:on=true": {
+      "color": [
+        0,
+        0,
+        170
+      ],
+      "emissive": true
+    },
+    "techlights:tech_pendant_dark_blue:on=true": {
+      "color": [
+        0,
+        0,
+        170
+      ],
+      "emissive": true
+    },
+    "techlights:tech_floodlight_dark_blue:on=true": {
+      "color": [
+        0,
+        0,
+        170
+      ],
+      "emissive": true
+    },
+    "techlights:tech_corner_dark_blue:on=true": {
+      "color": [
+        0,
+        0,
+        170
+      ],
+      "emissive": true
+    },
+    "techlights:tech_beacon_dark_blue:on=true": {
+      "color": [
+        0,
+        0,
+        170
+      ],
+      "emissive": true
+    },
+    "techlights:tech_light_blue_block:on=true": {
+      "color": [
+        85,
+        85,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bar_blue:on=true": {
+      "color": [
+        85,
+        85,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bulkhead_blue:on=true": {
+      "color": [
+        85,
+        85,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_panel_blue:on=true": {
+      "color": [
+        85,
+        85,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_pendant_blue:on=true": {
+      "color": [
+        85,
+        85,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_floodlight_blue:on=true": {
+      "color": [
+        85,
+        85,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_corner_blue:on=true": {
+      "color": [
+        85,
+        85,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_beacon_blue:on=true": {
+      "color": [
+        85,
+        85,
+        255
+      ],
+      "emissive": true
+    },
+    "techlights:tech_light_purple_block:on=true": {
+      "color": [
+        101,
+        32,
+        157
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bar_purple:on=true": {
+      "color": [
+        101,
+        32,
+        157
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bulkhead_purple:on=true": {
+      "color": [
+        101,
+        32,
+        157
+      ],
+      "emissive": true
+    },
+    "techlights:tech_panel_purple:on=true": {
+      "color": [
+        101,
+        32,
+        157
+      ],
+      "emissive": true
+    },
+    "techlights:tech_pendant_purple:on=true": {
+      "color": [
+        101,
+        32,
+        157
+      ],
+      "emissive": true
+    },
+    "techlights:tech_floodlight_purple:on=true": {
+      "color": [
+        101,
+        32,
+        157
+      ],
+      "emissive": true
+    },
+    "techlights:tech_corner_purple:on=true": {
+      "color": [
+        101,
+        32,
+        157
+      ],
+      "emissive": true
+    },
+    "techlights:tech_beacon_purple:on=true": {
+      "color": [
+        101,
+        32,
+        157
+      ],
+      "emissive": true
+    },
+    "techlights:tech_light_magenta_block:on=true": {
+      "color": [
+        169,
+        48,
+        159
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bar_magenta:on=true": {
+      "color": [
+        169,
+        48,
+        159
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bulkhead_magenta:on=true": {
+      "color": [
+        169,
+        48,
+        159
+      ],
+      "emissive": true
+    },
+    "techlights:tech_panel_magenta:on=true": {
+      "color": [
+        169,
+        48,
+        159
+      ],
+      "emissive": true
+    },
+    "techlights:tech_pendant_magenta:on=true": {
+      "color": [
+        169,
+        48,
+        159
+      ],
+      "emissive": true
+    },
+    "techlights:tech_floodlight_magenta:on=true": {
+      "color": [
+        169,
+        48,
+        159
+      ],
+      "emissive": true
+    },
+    "techlights:tech_corner_magenta:on=true": {
+      "color": [
+        169,
+        48,
+        159
+      ],
+      "emissive": true
+    },
+    "techlights:tech_beacon_magenta:on=true": {
+      "color": [
+        169,
+        48,
+        159
+      ],
+      "emissive": true
+    },
+    "techlights:tech_light_pink_block:on=true": {
+      "color": [
+        215,
+        100,
+        145
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bar_pink:on=true": {
+      "color": [
+        215,
+        100,
+        145
+      ],
+      "emissive": true
+    },
+    "techlights:tech_bulkhead_pink:on=true": {
+      "color": [
+        215,
+        100,
+        145
+      ],
+      "emissive": true
+    },
+    "techlights:tech_panel_pink:on=true": {
+      "color": [
+        215,
+        100,
+        145
+      ],
+      "emissive": true
+    },
+    "techlights:tech_pendant_pink:on=true": {
+      "color": [
+        215,
+        100,
+        145
+      ],
+      "emissive": true
+    },
+    "techlights:tech_floodlight_pink:on=true": {
+      "color": [
+        215,
+        100,
+        145
+      ],
+      "emissive": true
+    },
+    "techlights:tech_corner_pink:on=true": {
+      "color": [
+        215,
+        100,
+        145
+      ],
+      "emissive": true
+    },
+    "techlights:tech_beacon_pink:on=true": {
+      "color": [
+        215,
+        100,
+        145
+      ],
+      "emissive": true
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "techlights:tech_light_magenta",
+    "minecraft:iron_ingot"
+  ],
+  "result": {
+    "id": "techlights:tech_floodlight_magenta",
+    "count": 1
+  }
+}

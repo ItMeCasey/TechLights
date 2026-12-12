@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "techlights:tech_light_blue",
+    "minecraft:redstone"
+  ],
+  "result": {
+    "id": "techlights:tech_beacon_blue",
+    "count": 1
+  }
+}
