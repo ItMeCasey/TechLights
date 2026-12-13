@@ -29,3 +29,5 @@ tasks.processResources {
 dependencies {
     implementation(minecraft.dependency("net.minecraftforge:forge:${property("mc_1_21_1_forge")}"))
 }
+
+apply(from = rootProject.file("gradle/legacy-mixin.gradle"))

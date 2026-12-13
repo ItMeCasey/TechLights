@@ -1,0 +1,27 @@
+// Minecraft 1.21.1 and older: registers the mixin that speeds up loading the LED bar.
+// Build with -PnoBarMixin to leave it out, to compare loading times.
+// Declared as an input so that switching the property reruns the resource step.
+tasks.named('processResources') {
+    inputs.property('noBarMixin', project.hasProperty('noBarMixin'))
+}
+
+if (!project.hasProperty('noBarMixin')) {
+    def config = 'techlights.mixins.json'
+    if (project.name.startsWith('fabric-')) {
+        tasks.named('processResources') {
+            filesMatching('fabric.mod.json') {
+                filter { line -> line.replaceFirst(/^(\s*)"depends"/, '$1"mixins": ["' + config + '"],\n$1"depends"') }
+            }
+        }
+    } else if (project.name.startsWith('neoforge-')) {
+        tasks.named('processResources') {
+            filesMatching('META-INF/neoforge.mods.toml') {
+                filter { line -> line.startsWith('[[mods]]') ? "[[mixins]]\nconfig=\"${config}\"\n" + line : line }
+            }
+        }
+    } else {
+        tasks.named('jar') {
+            manifest.attributes('MixinConfigs': config)
+        }
+    }
+}

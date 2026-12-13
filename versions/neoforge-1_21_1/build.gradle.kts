@@ -46,3 +46,5 @@ tasks.processResources {
         expand("version" to project.version)
     }
 }
+
+apply(from = rootProject.file("gradle/legacy-mixin.gradle"))

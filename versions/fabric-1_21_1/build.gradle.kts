@@ -32,3 +32,5 @@ dependencies {
     modImplementation("net.fabricmc:fabric-loader:${property("fabric_loader_version")}")
     modImplementation("net.fabricmc.fabric-api:fabric-api:${property("mc_1_21_1_fabric_api")}")
 }
+
+apply(from = rootProject.file("gradle/legacy-mixin.gradle"))
