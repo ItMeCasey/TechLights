@@ -49,8 +49,11 @@ public final class NeoForgeVersionInit {
         if (FMLEnvironment.getDist().isClient()) {
             modEventBus.addListener((RegisterColorHandlersEvent.BlockTintSources e) ->
                     e.register(TechBarColorProvider.createSources(), TechLightsRegistries.TECH_BAR.get()));
-            NeoForge.EVENT_BUS.addListener((RenderLevelStageEvent.AfterTranslucentBlocks e) ->
-                    FallbackLightRenderer.render(e.getPoseStack()));
+            var renderHook = FallbackLightRenderer.legacyRenderHook();
+            if (renderHook != null) {
+                NeoForge.EVENT_BUS.addListener((RenderLevelStageEvent.AfterTranslucentBlocks e) ->
+                        renderHook.accept(e.getPoseStack()));
+            }
             NeoForge.EVENT_BUS.addListener((ClientPlayerNetworkEvent.LoggingOut e) -> ClientLightRegistry.clear());
             NeoForgeShowcaseHook.init();
         }

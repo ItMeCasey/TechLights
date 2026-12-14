@@ -1,4 +1,4 @@
-﻿plugins {
+plugins {
     id("net.fabricmc.fabric-loom") version "1.20.1"
 }
 
@@ -34,4 +34,4 @@ dependencies {
     implementation("net.fabricmc.fabric-api:fabric-api:${property("mc_26_4_fabric_api")}")
 }
 
-
+apply(from = rootProject.file("gradle/glow-mixin.gradle"))

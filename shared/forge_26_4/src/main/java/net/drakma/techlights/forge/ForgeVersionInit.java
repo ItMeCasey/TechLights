@@ -1,8 +1,6 @@
 package net.drakma.techlights.forge;
 
-import com.mojang.blaze3d.vertex.PoseStack;
 import net.drakma.techlights.client.ClientLightRegistry;
-import net.drakma.techlights.client.FallbackLightRenderer;
 import net.drakma.techlights.client.TechBarColorProvider;
 import net.drakma.techlights.network.BeaconControlData;
 import net.drakma.techlights.network.BeaconControlHandler;
@@ -30,7 +28,6 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.client.event.ClientPlayerNetworkEvent;
 import net.minecraftforge.client.event.RegisterColorHandlersEvent;
-import net.minecraftforge.client.event.ViewportEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.fml.loading.FMLEnvironment;
 import net.minecraftforge.network.ChannelBuilder;
@@ -94,8 +91,6 @@ public final class ForgeVersionInit {
         if (FMLEnvironment.dist == Dist.CLIENT) {
             RegisterColorHandlersEvent.Block.BUS.addListener(e ->
                     e.register(TechBarColorProvider.createSources(), TechLightsRegistries.TECH_BAR.get()));
-            ViewportEvent.ComputeCameraAngles.BUS.addListener(e ->
-                    FallbackLightRenderer.render(new PoseStack()));
             ClientPlayerNetworkEvent.LoggingOut.BUS.addListener(e -> ClientLightRegistry.clear());
         }
     }

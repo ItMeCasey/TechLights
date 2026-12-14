@@ -14,8 +14,11 @@ public class TechLightsFabricClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         BlockColorRegistry.register(TechBarColorProvider.createSources(), TechLightsRegistries.TECH_BAR.get());
-        LevelRenderEvents.AFTER_TRANSLUCENT_TERRAIN.register(context ->
-                FallbackLightRenderer.render(new PoseStack()));
+        var renderHook = FallbackLightRenderer.legacyRenderHook();
+        if (renderHook != null) {
+            LevelRenderEvents.AFTER_TRANSLUCENT_TERRAIN.register(context ->
+                    renderHook.accept(new PoseStack()));
+        }
         ClientPlayConnectionEvents.DISCONNECT.register((handler, client) -> ClientLightRegistry.clear());
     }
 }

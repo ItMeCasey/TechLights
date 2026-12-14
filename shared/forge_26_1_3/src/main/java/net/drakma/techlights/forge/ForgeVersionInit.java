@@ -95,8 +95,11 @@ public final class ForgeVersionInit {
         if (FMLEnvironment.dist == Dist.CLIENT) {
             RegisterColorHandlersEvent.Block.BUS.addListener(e ->
                     e.register(TechBarColorProvider.createSources(), TechLightsRegistries.TECH_BAR.get()));
-            ViewportEvent.ComputeCameraAngles.BUS.addListener(e ->
-                    FallbackLightRenderer.render(new PoseStack()));
+            var renderHook = FallbackLightRenderer.legacyRenderHook();
+            if (renderHook != null) {
+                ViewportEvent.ComputeCameraAngles.BUS.addListener(e ->
+                        renderHook.accept(new PoseStack()));
+            }
             ClientPlayerNetworkEvent.LoggingOut.BUS.addListener(e -> ClientLightRegistry.clear());
         }
     }

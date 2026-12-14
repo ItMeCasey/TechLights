@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.4
+
+- Restored the soft colored glow on nearby surfaces for Minecraft 26.2–26.4 on Forge, Fabric, and NeoForge, replacing the translucent boxes around lights.
+
 ## 2026.12.3
 
 - Faster game loading: the LED Light Bar no longer adds a minute or more to the loading screen.

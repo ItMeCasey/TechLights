@@ -1,4 +1,4 @@
-﻿plugins {
+plugins {
     id("net.neoforged.moddev") version "2.0.150"
 }
 
@@ -50,5 +50,4 @@ tasks.processResources {
     }
 }
 
-
-
+apply(from = rootProject.file("gradle/glow-mixin.gradle"))

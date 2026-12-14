@@ -11,6 +11,8 @@ import net.minecraft.client.renderer.rendertype.RenderTypes;
 import net.minecraft.world.phys.Vec3;
 import org.joml.Matrix4f;
 
+import java.util.function.Consumer;
+
 /**
  * MC 26.1.2 surface-projected additive colored light renderer (disabled when an Iris/Oculus shader pack is active).
  */
@@ -20,7 +22,11 @@ public final class FallbackLightRenderer {
     private FallbackLightRenderer() {
     }
 
-    public static void render(PoseStack poseStack) {
+    public static Consumer<PoseStack> legacyRenderHook() {
+        return FallbackLightRenderer::render;
+    }
+
+    private static void render(PoseStack poseStack) {
         TechLightsConfig cfg = TechLightsConfig.get();
         if (!cfg.isFallbackColoredLighting() || ShaderDetector.isShaderPackInUse()) {
             return;

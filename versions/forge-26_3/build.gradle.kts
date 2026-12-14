@@ -1,4 +1,4 @@
-﻿plugins {
+plugins {
     id("net.minecraftforge.gradle") version "7.0.42"
 }
 
@@ -32,4 +32,4 @@ dependencies {
     implementation(minecraft.dependency("net.minecraftforge:forge:${property("mc_26_3_forge")}"))
 }
 
-
+apply(from = rootProject.file("gradle/glow-mixin.gradle"))
