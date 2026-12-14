@@ -1,6 +1,7 @@
 package net.drakma.techlights.fabric;
 
 import net.drakma.techlights.network.BeaconControlData;
+import net.drakma.techlights.network.PlacementRotationData;
 import net.drakma.techlights.network.BeaconControlHandler;
 import net.drakma.techlights.network.StripControlData;
 import net.drakma.techlights.network.StripControlHandler;
@@ -42,6 +43,8 @@ import java.util.function.Supplier;
 public final class FabricVersionInit {
     private static final ResourceLocation STRIP_CHANNEL = new ResourceLocation(TechLightsRegistries.MOD_ID, "strip_control");
     private static final ResourceLocation BEACON_CHANNEL = new ResourceLocation(TechLightsRegistries.MOD_ID, "beacon_control");
+    private static final ResourceLocation PLACEMENT_ROTATION_CHANNEL = new ResourceLocation(TechLightsRegistries.MOD_ID, "placement_rotation");
+
 
     private FabricVersionInit() {
     }
@@ -79,6 +82,11 @@ public final class FabricVersionInit {
             BeaconControlData data = BeaconControlData.read(buf);
             server.execute(() -> BeaconControlHandler.handle(player, data));
         });
+
+        ServerPlayNetworking.registerGlobalReceiver(PLACEMENT_ROTATION_CHANNEL, (server, player, handler, buf, responseSender) -> {
+            PlacementRotationData data = PlacementRotationData.read(buf);
+            server.execute(() -> data.apply(player));
+        });
     }
 
     public static void sendToServer(StripControlData payload) {
@@ -91,6 +99,12 @@ public final class FabricVersionInit {
         FriendlyByteBuf buf = PacketByteBufs.create();
         payload.write(buf);
         ClientPlayNetworking.send(BEACON_CHANNEL, buf);
+    }
+
+    public static void sendToServer(PlacementRotationData payload) {
+        FriendlyByteBuf buf = PacketByteBufs.create();
+        payload.write(buf);
+        ClientPlayNetworking.send(PLACEMENT_ROTATION_CHANNEL, buf);
     }
 
     public static SoundEvent registerSound(String path, SoundEvent sound) {

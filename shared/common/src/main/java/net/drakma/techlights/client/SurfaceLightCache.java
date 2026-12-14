@@ -55,7 +55,7 @@ public final class SurfaceLightCache {
         double ly = light.pos().getY() + 0.5 - mountDir.getStepY() * 0.35;
         double lz = light.pos().getZ() + 0.5 - mountDir.getStepZ() * 0.35;
 
-        float baseAlpha = 0.88f * cfg.getFallbackLightIntensity() * lumFactor;
+        float baseAlpha = 2.2f * cfg.getFallbackLightIntensity() * lumFactor;
         float falloffBlend = cfg.getFallbackLightFalloff();
         float minFacing = cfg.getFallbackFacingBoost();
         TechLightColor color = light.color();

@@ -17,6 +17,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import net.minecraft.world.level.block.state.properties.EnumProperty;
+import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.phys.BlockHitResult;
 
 /**
@@ -58,29 +59,38 @@ public abstract class AbstractTechBarBlock extends AbstractTechLightBlock {
         builder.add(COLOR, EFFECT, CONN_LEFT, CONN_RIGHT, REVERSE);
     }
 
-    public static Direction getLeftDirection(TechLightDirection dir) {
-        return switch (dir) {
+    @Override
+    protected IntegerProperty rotationProperty() {
+        return LightOrientation.BAR_ROLL;
+    }
+
+    public static Direction getLeftDirection(BlockState state) {
+        return leftDirection(state.getValue(DIRECTION), LightOrientation.roll(state));
+    }
+
+    public static Direction leftDirection(TechLightDirection dir, int roll) {
+        Direction left = switch (dir) {
             case UP, DOWN, NORTH -> Direction.WEST;
             case SOUTH -> Direction.EAST;
             case EAST -> Direction.NORTH;
             case WEST -> Direction.SOUTH;
         };
+        return LightOrientation.turn(left, dir.toMcDirection(), roll);
     }
 
-    public static Direction getRightDirection(TechLightDirection dir) {
-        return getLeftDirection(dir).getOpposite();
+    public static boolean connects(BlockState state, BlockState neighbor) {
+        return neighbor.getBlock() instanceof AbstractTechBarBlock
+                && neighbor.getValue(DIRECTION) == state.getValue(DIRECTION)
+                && getLeftDirection(neighbor).getAxis() == getLeftDirection(state).getAxis();
     }
 
     public static BlockState withUpdatedConnections(LevelReader level, BlockPos pos, BlockState state) {
         if (!(state.getBlock() instanceof AbstractTechBarBlock)) {
             return state;
         }
-        TechLightDirection dir = state.getValue(DIRECTION);
-        BlockState left = level.getBlockState(pos.relative(getLeftDirection(dir)));
-        BlockState right = level.getBlockState(pos.relative(getRightDirection(dir)));
-        boolean connLeft = left.getBlock() instanceof AbstractTechBarBlock && left.getValue(DIRECTION) == dir;
-        boolean connRight = right.getBlock() instanceof AbstractTechBarBlock && right.getValue(DIRECTION) == dir;
-        return state.setValue(CONN_LEFT, connLeft).setValue(CONN_RIGHT, connRight);
+        Direction left = getLeftDirection(state);
+        return state.setValue(CONN_LEFT, connects(state, level.getBlockState(pos.relative(left))))
+                .setValue(CONN_RIGHT, connects(state, level.getBlockState(pos.relative(left.getOpposite()))));
     }
 
     @Override

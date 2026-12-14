@@ -70,6 +70,11 @@ public abstract class AbstractV26VersionBridge implements VersionBridge {
     }
 
     @Override
+    public boolean isClientKeyDown(int key) {
+        return ClientKeyState.isDown(key);
+    }
+
+    @Override
     public boolean isClientShiftDown() {
         return Minecraft.getInstance().hasShiftDown();
     }

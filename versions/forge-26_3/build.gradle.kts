@@ -11,6 +11,7 @@ sourceSets {
             rootProject.file("shared/forge_26_1_3/src/main/java"),
             rootProject.file("shared/v26_x/src/main/java"),
             rootProject.file("shared/v26_2_plus/src/main/java"),
+            rootProject.file("shared/v26_sdl/src/main/java"),
             rootProject.file("shared/v26_1_3/src/main/java")
         )
         resources.srcDirs(

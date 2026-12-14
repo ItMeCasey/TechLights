@@ -39,6 +39,8 @@ public interface VersionBridge {
 
     boolean isClientShiftDown();
 
+    boolean isClientKeyDown(int key);
+
     void playSound(Level level, BlockPos pos, SoundEvent sound);
 
     Level getPlayerLevel(ServerPlayer player);

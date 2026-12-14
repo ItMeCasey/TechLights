@@ -19,8 +19,10 @@ import net.drakma.techlights.item.StripRemoteItem;
 import net.drakma.techlights.item.TechLightPlacementItem;
 import net.drakma.techlights.item.TechSwitchItem;
 import net.drakma.techlights.network.BeaconControlData;
+import net.drakma.techlights.network.PlacementRotationData;
 import net.drakma.techlights.network.BeaconControlHandler;
 import net.drakma.techlights.network.BeaconControlPayload;
+import net.drakma.techlights.network.PlacementRotationPayload;
 import net.drakma.techlights.network.StripControlData;
 import net.drakma.techlights.network.StripControlHandler;
 import net.drakma.techlights.network.StripControlPayload;
@@ -192,6 +194,16 @@ public class TechLightsNeoForge {
                         }
                     })
             );
+
+            registrar.playToServer(
+                    PlacementRotationPayload.TYPE,
+                    PlacementRotationPayload.STREAM_CODEC,
+                    (payload, ctx) -> ctx.enqueueWork(() -> {
+                        if (ctx.player() instanceof ServerPlayer sp) {
+                            payload.data().apply(sp);
+                        }
+                    })
+            );
         });
 
         NeoForge.EVENT_BUS.addListener((RegisterCommandsEvent e) -> {
@@ -249,6 +261,14 @@ public class TechLightsNeoForge {
             var conn = Minecraft.getInstance().getConnection();
             if (conn != null) {
                 conn.send(new ServerboundCustomPayloadPacket(new BeaconControlPayload(payload)));
+            }
+        }
+
+        @Override
+        public void sendPlacementRotation(PlacementRotationData payload) {
+            var conn = Minecraft.getInstance().getConnection();
+            if (conn != null) {
+                conn.send(new ServerboundCustomPayloadPacket(new PlacementRotationPayload(payload)));
             }
         }
 

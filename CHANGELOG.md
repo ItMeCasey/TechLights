@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.5
+
+- Brightened the colored glow cast by lights onto nearby surfaces.
+- Added a ghost preview when placing a light. Press R to rotate it around the targeted face or Shift+R to rotate it the other way.
+- Fixed Rainbow Run so the gradient travels in the selected direction on every long face of the strip.
+
 ## 2026.12.4
 
 - Restored the soft colored glow on nearby surfaces for Minecraft 26.2–26.4 on Forge, Fabric, and NeoForge, replacing the translucent boxes around lights.

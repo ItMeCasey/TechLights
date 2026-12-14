@@ -75,6 +75,11 @@ public final class V1_21_1VersionBridge implements VersionBridge {
     }
 
     @Override
+    public boolean isClientKeyDown(int key) {
+        return com.mojang.blaze3d.platform.InputConstants.isKeyDown(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), key);
+    }
+
+    @Override
     public boolean isClientShiftDown() {
         return Screen.hasShiftDown();
     }

@@ -1,0 +1,37 @@
+import org.gradle.internal.os.OperatingSystem
+
+def generator = layout.projectDirectory.file('scripts/gen_light_rotation_models.py')
+def assetPath = 'src/main/resources/assets/techlights'
+def python = providers.environmentVariable('PYTHON').orElse(OperatingSystem.current().isWindows() ? 'python' : 'python3')
+
+def resourceTasks = ['v1_19_v1_20', 'v1_21_1', 'v26_x'].collectEntries { family ->
+    def generated = layout.buildDirectory.dir("generated/light-models/${family}")
+    def task = tasks.register("generateLightModels_${family}", Exec) {
+        inputs.file generator
+        [family, 'common'].each { source ->
+            inputs.files fileTree("shared/${source}/${assetPath}") {
+                include 'blockstates/tech_*.json', 'models/block/tech_*.json'
+            }
+        }
+        outputs.dir generated
+        commandLine python.get(), generator.asFile, family, generated.get().asFile
+    }
+    [(family): [task: task, directory: generated]]
+}
+
+subprojects.findAll { it.path.startsWith(':versions:') }.each { version ->
+    def family = version.name.contains('-26_') ? 'v26_x' :
+            version.name.endsWith('-1_21_1') ? 'v1_21_1' : 'v1_19_v1_20'
+    def generated = resourceTasks[family]
+    version.tasks.named('processResources') {
+        dependsOn generated.task
+        from generated.directory
+        eachFile { details ->
+            def replaced = details.path ==~ /assets\/techlights\/blockstates\/tech_.*\.json/ ||
+                    details.path ==~ /assets\/techlights\/models\/block\/tech_bar_rainbow_run(?:_rev)?(?:_cap_(?:left|right|both))?\.json/
+            if (replaced && !details.file.toPath().startsWith(generated.directory.get().asFile.toPath())) {
+                details.exclude()
+            }
+        }
+    }
+}

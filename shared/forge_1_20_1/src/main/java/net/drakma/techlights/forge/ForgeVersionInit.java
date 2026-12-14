@@ -5,6 +5,7 @@ import net.drakma.techlights.client.ClientLightRegistry;
 import net.drakma.techlights.client.FallbackLightRenderer;
 import net.drakma.techlights.client.TechBarColorProvider;
 import net.drakma.techlights.network.BeaconControlData;
+import net.drakma.techlights.network.PlacementRotationData;
 import net.drakma.techlights.network.BeaconControlHandler;
 import net.drakma.techlights.network.StripControlData;
 import net.drakma.techlights.network.StripControlHandler;
@@ -110,6 +111,21 @@ public final class ForgeVersionInit {
                     ctx.setPacketHandled(true);
                 })
                 .add();
+
+        channel.messageBuilder(PlacementRotationData.class, 2)
+                .encoder(PlacementRotationData::write)
+                .decoder(PlacementRotationData::read)
+                .consumerMainThread((p, ctxSupplier) -> {
+                    var ctx = ctxSupplier.get();
+                    ctx.enqueueWork(() -> {
+                        ServerPlayer sp = ctx.getSender();
+                        if (sp != null) {
+                            p.apply(sp);
+                        }
+                    });
+                    ctx.setPacketHandled(true);
+                })
+                .add();
     }
 
     public static void sendToServer(StripControlData payload) {
@@ -119,6 +135,12 @@ public final class ForgeVersionInit {
     }
 
     public static void sendToServer(BeaconControlData payload) {
+        if (channel != null) {
+            channel.sendToServer(payload);
+        }
+    }
+
+    public static void sendToServer(PlacementRotationData payload) {
         if (channel != null) {
             channel.sendToServer(payload);
         }

@@ -1,5 +1,6 @@
 package net.drakma.techlights.client;
 
+import net.drakma.techlights.block.AbstractTechBarBlock;
 import net.drakma.techlights.block.TechLightDirection;
 import net.drakma.techlights.core.LedStripEffect;
 import net.drakma.techlights.core.TechLightColor;
@@ -14,6 +15,7 @@ public final class AnimatedLightColor {
     public static int packAnimatedRgba(
             LedStripEffect effect,
             TechLightDirection direction,
+            int roll,
             TechLightColor alarmColor2,
             boolean reverseDir,
             int baseR, int baseG, int baseB,
@@ -26,12 +28,8 @@ public final class AnimatedLightColor {
         int b = baseB;
         float alpha = baseAlpha;
         double dirSign = reverseDir ? -1.0 : 1.0;
-        double axis = switch (direction) {
-            case SOUTH -> -vx;
-            case EAST -> vz;
-            case WEST -> -vz;
-            default -> vx;
-        };
+        var right = AbstractTechBarBlock.leftDirection(direction, roll).getOpposite();
+        double axis = vx * right.getStepX() + vy * right.getStepY() + vz * right.getStepZ();
 
         switch (effect) {
             case SOLID -> {

@@ -35,6 +35,7 @@ import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
 import java.util.EnumMap;
+import java.util.List;
 import java.util.Map;
 import java.util.function.BiFunction;
 
@@ -50,6 +51,9 @@ public abstract class AbstractTechLightBlock extends Block implements SimpleWate
 
     private static BiFunction<BlockPos, BlockState, BlockEntity> blockEntityFactory;
     private static final Map<TechLightStyle, Map<TechLightDirection, VoxelShape>> STYLE_SHAPES = buildAllStyleShapes();
+
+    private static final Map<TechLightStyle, Map<TechLightDirection, List<VoxelShape>>> ORIENTED_SHAPES =
+            buildOrientedShapes();
 
     private final TechLightStyle style;
     private final TechLightColor color;
@@ -68,6 +72,7 @@ public abstract class AbstractTechLightBlock extends Block implements SimpleWate
         this.style = style;
         this.color = color;
         registerDefaultBlockState();
+        registerDefaultState(defaultBlockState().setValue(rotationProperty(), 0));
     }
 
     private static BlockBehaviour.Properties initBlockIdStatic(BlockBehaviour.Properties properties, TechLightStyle style, TechLightColor color) {
@@ -125,9 +130,23 @@ public abstract class AbstractTechLightBlock extends Block implements SimpleWate
         return map;
     }
 
+    private static Map<TechLightStyle, Map<TechLightDirection, List<VoxelShape>>> buildOrientedShapes() {
+        Map<TechLightStyle, Map<TechLightDirection, List<VoxelShape>>> styles = new EnumMap<>(TechLightStyle.class);
+        STYLE_SHAPES.forEach((style, directions) -> {
+            Map<TechLightDirection, List<VoxelShape>> rotations = new EnumMap<>(TechLightDirection.class);
+            directions.forEach((direction, shape) -> {
+                Direction face = direction.toMcDirection();
+                rotations.put(direction, List.of(shape, LightOrientation.rotateShape(shape, face, 1),
+                        LightOrientation.rotateShape(shape, face, 2), LightOrientation.rotateShape(shape, face, 3)));
+            });
+            styles.put(style, rotations);
+        });
+        return styles;
+    }
+
     @Override
     public VoxelShape getShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
-        return STYLE_SHAPES.get(style).getOrDefault(state.getValue(DIRECTION), Shapes.empty());
+        return ORIENTED_SHAPES.get(style).get(state.getValue(DIRECTION)).get(LightOrientation.roll(state));
     }
 
     @Override
@@ -138,7 +157,11 @@ public abstract class AbstractTechLightBlock extends Block implements SimpleWate
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
         super.createBlockStateDefinition(builder);
-        builder.add(ON, DIRECTION, MAX_LUM, WATERLOGGED);
+        builder.add(ON, DIRECTION, MAX_LUM, WATERLOGGED, rotationProperty());
+    }
+
+    protected IntegerProperty rotationProperty() {
+        return LightOrientation.ROLL;
     }
 
     @Override

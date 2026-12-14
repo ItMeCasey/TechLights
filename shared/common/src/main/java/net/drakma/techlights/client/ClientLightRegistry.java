@@ -1,6 +1,7 @@
 package net.drakma.techlights.client;
 
 import net.drakma.techlights.block.AbstractTechBarBlock;
+import net.drakma.techlights.block.LightOrientation;
 import net.drakma.techlights.block.AbstractTechLightBlock;
 import net.drakma.techlights.block.TechLightDirection;
 import net.drakma.techlights.core.LedStripEffect;
@@ -23,6 +24,7 @@ public final class ClientLightRegistry {
             TechLightColor color,
             int maxLum,
             TechLightDirection direction,
+            int roll,
             LedStripEffect effect,
             boolean isBeacon,
             TechLightColor alarmColor2,
@@ -77,7 +79,7 @@ public final class ClientLightRegistry {
         TechLightColor c2 = alarmColor2 != null ? alarmColor2 : TechLightColor.ORANGE;
         int beams = Math.max(1, Math.min(4, beamCount));
         int speed = Math.max(1, Math.min(10, beaconSpeed));
-        ACTIVE.put(key, new ActiveLight(key, color, lum, dir, effect, isBeacon, c2, effectiveReverse, beams, speed));
+        ACTIVE.put(key, new ActiveLight(key, color, lum, dir, LightOrientation.roll(state), effect, isBeacon, c2, effectiveReverse, beams, speed));
         SurfaceLightCache.invalidate(key);
     }
 

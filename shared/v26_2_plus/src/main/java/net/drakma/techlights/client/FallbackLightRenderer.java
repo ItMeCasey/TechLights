@@ -27,6 +27,7 @@ public final class FallbackLightRenderer {
     }
 
     public static void submit(SubmitNodeCollector collector, Vec3 camPos, long clientTick) {
+        submitPlacementPreview(collector, camPos);
         TechLightsConfig cfg = TechLightsConfig.get();
         if (!cfg.isFallbackColoredLighting() || ShaderDetector.isShaderPackInUse()) {
             return;
@@ -76,15 +77,27 @@ public final class FallbackLightRenderer {
                     b3 = 0.65f * bc + 0.35f * AnimatedLightColor.computeBeaconBeamFactor(light, q.x3(), q.y3(), q.z3(), clientTick);
                     b4 = 0.65f * bc + 0.35f * AnimatedLightColor.computeBeaconBeamFactor(light, q.x4(), q.y4(), q.z4(), clientTick);
                 }
-                int c1 = AnimatedLightColor.packAnimatedRgba(light.effect(), light.direction(), light.alarmColor2(), light.reverseDir(), q.r(), q.g(), q.b(), q.a1() * b1, q.x1(), q.y1(), q.z1(), clientTick);
-                int c2 = AnimatedLightColor.packAnimatedRgba(light.effect(), light.direction(), light.alarmColor2(), light.reverseDir(), q.r(), q.g(), q.b(), q.a2() * b2, q.x2(), q.y2(), q.z2(), clientTick);
-                int c3 = AnimatedLightColor.packAnimatedRgba(light.effect(), light.direction(), light.alarmColor2(), light.reverseDir(), q.r(), q.g(), q.b(), q.a3() * b3, q.x3(), q.y3(), q.z3(), clientTick);
-                int c4 = AnimatedLightColor.packAnimatedRgba(light.effect(), light.direction(), light.alarmColor2(), light.reverseDir(), q.r(), q.g(), q.b(), q.a4() * b4, q.x4(), q.y4(), q.z4(), clientTick);
+                int c1 = AnimatedLightColor.packAnimatedRgba(light.effect(), light.direction(), light.roll(), light.alarmColor2(), light.reverseDir(), q.r(), q.g(), q.b(), q.a1() * b1, q.x1(), q.y1(), q.z1(), clientTick);
+                int c2 = AnimatedLightColor.packAnimatedRgba(light.effect(), light.direction(), light.roll(), light.alarmColor2(), light.reverseDir(), q.r(), q.g(), q.b(), q.a2() * b2, q.x2(), q.y2(), q.z2(), clientTick);
+                int c3 = AnimatedLightColor.packAnimatedRgba(light.effect(), light.direction(), light.roll(), light.alarmColor2(), light.reverseDir(), q.r(), q.g(), q.b(), q.a3() * b3, q.x3(), q.y3(), q.z3(), clientTick);
+                int c4 = AnimatedLightColor.packAnimatedRgba(light.effect(), light.direction(), light.roll(), light.alarmColor2(), light.reverseDir(), q.r(), q.g(), q.b(), q.a4() * b4, q.x4(), q.y4(), q.z4(), clientTick);
                 vc.addVertex(mat, q.x1(), q.y1(), q.z1()).setColor((c1 >> 16) & 0xFF, (c1 >> 8) & 0xFF, c1 & 0xFF, (c1 >>> 24) & 0xFF);
                 vc.addVertex(mat, q.x2(), q.y2(), q.z2()).setColor((c2 >> 16) & 0xFF, (c2 >> 8) & 0xFF, c2 & 0xFF, (c2 >>> 24) & 0xFF);
                 vc.addVertex(mat, q.x3(), q.y3(), q.z3()).setColor((c3 >> 16) & 0xFF, (c3 >> 8) & 0xFF, c3 & 0xFF, (c3 >>> 24) & 0xFF);
                 vc.addVertex(mat, q.x4(), q.y4(), q.z4()).setColor((c4 >> 16) & 0xFF, (c4 >> 8) & 0xFF, c4 & 0xFF, (c4 >>> 24) & 0xFF);
             }
         }
+    }
+
+    private static void submitPlacementPreview(SubmitNodeCollector collector, Vec3 cameraPos) {
+        var ghost = LightPlacementPreview.capture();
+        if (ghost == null) {
+            return;
+        }
+        PoseStack poses = new PoseStack();
+        poses.translate(ghost.pos().getX() - cameraPos.x, ghost.pos().getY() - cameraPos.y, ghost.pos().getZ() - cameraPos.z);
+        collector.submitCustomGeometry(poses, RenderTypes.debugQuads(), (pose, vertices) ->
+                ghost.draw((x, y, z, red, green, blue, alpha) -> vertices.addVertex(pose.pose(), x, y, z)
+                        .setColor(red, green, blue, alpha)));
     }
 }

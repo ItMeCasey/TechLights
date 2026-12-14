@@ -1,8 +1,10 @@
 package net.drakma.techlights.fabric;
 
 import net.drakma.techlights.network.BeaconControlData;
+import net.drakma.techlights.network.PlacementRotationData;
 import net.drakma.techlights.network.BeaconControlHandler;
 import net.drakma.techlights.network.BeaconControlPayload;
+import net.drakma.techlights.network.PlacementRotationPayload;
 import net.drakma.techlights.network.StripControlData;
 import net.drakma.techlights.network.StripControlHandler;
 import net.drakma.techlights.network.StripControlPayload;
@@ -48,8 +50,13 @@ public final class FabricVersionInit {
         ServerPlayNetworking.registerGlobalReceiver(StripControlPayload.TYPE, (payload, ctx) ->
                 ctx.server().execute(() -> StripControlHandler.handle(ctx.player(), payload.data())));
         PayloadTypeRegistry.serverboundPlay().register(BeaconControlPayload.TYPE, BeaconControlPayload.STREAM_CODEC);
+
+        PayloadTypeRegistry.serverboundPlay().register(PlacementRotationPayload.TYPE, PlacementRotationPayload.STREAM_CODEC);
         ServerPlayNetworking.registerGlobalReceiver(BeaconControlPayload.TYPE, (payload, ctx) ->
                 ctx.server().execute(() -> BeaconControlHandler.handle(ctx.player(), payload.data())));
+
+        ServerPlayNetworking.registerGlobalReceiver(PlacementRotationPayload.TYPE, (payload, ctx) ->
+                ctx.server().execute(() -> payload.data().apply(ctx.player())));
     }
 
     public static void sendToServer(StripControlData payload) {
@@ -58,6 +65,10 @@ public final class FabricVersionInit {
 
     public static void sendToServer(BeaconControlData payload) {
         ClientPlayNetworking.send(new BeaconControlPayload(payload));
+    }
+
+    public static void sendToServer(PlacementRotationData payload) {
+        ClientPlayNetworking.send(new PlacementRotationPayload(payload));
     }
 
     public static BlockBehaviour.Properties applyTechLightSound(BlockBehaviour.Properties properties) {

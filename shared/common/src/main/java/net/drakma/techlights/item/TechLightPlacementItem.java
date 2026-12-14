@@ -38,12 +38,16 @@ public class TechLightPlacementItem extends Item {
         return color;
     }
 
-    @Override
-    public InteractionResult useOn(UseOnContext context) {
+    public BlockState placementState() {
         Block block = style == TechLightStyle.BAR
                 ? TechLightsRegistries.TECH_BAR.get()
                 : TechLightsRegistries.getLightBlock(style, color);
-        BlockState state = block.defaultBlockState().setValue(AbstractTechLightBlock.ON, true);
+        return block.defaultBlockState().setValue(AbstractTechLightBlock.ON, true);
+    }
+
+    @Override
+    public InteractionResult useOn(UseOnContext context) {
+        BlockState state = placementState();
         BlockPos placed = TechLightHelper.placeOnClickedFace(context, state);
         return placed != null ? InteractionResult.SUCCESS : InteractionResult.PASS;
     }

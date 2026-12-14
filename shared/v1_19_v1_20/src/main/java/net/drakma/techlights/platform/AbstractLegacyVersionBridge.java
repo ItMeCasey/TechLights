@@ -54,6 +54,11 @@ public abstract class AbstractLegacyVersionBridge implements VersionBridge {
     }
 
     @Override
+    public boolean isClientKeyDown(int key) {
+        return com.mojang.blaze3d.platform.InputConstants.isKeyDown(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), key);
+    }
+
+    @Override
     public boolean isClientShiftDown() {
         return net.minecraft.client.gui.screens.Screen.hasShiftDown();
     }

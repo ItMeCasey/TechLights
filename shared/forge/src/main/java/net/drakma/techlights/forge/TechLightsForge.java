@@ -17,6 +17,7 @@ import net.drakma.techlights.item.StripRemoteItem;
 import net.drakma.techlights.item.TechLightPlacementItem;
 import net.drakma.techlights.item.TechSwitchItem;
 import net.drakma.techlights.network.BeaconControlData;
+import net.drakma.techlights.network.PlacementRotationData;
 import net.drakma.techlights.network.StripControlData;
 import net.drakma.techlights.platform.PlatformBridge;
 import net.drakma.techlights.platform.TechLightsRegistries;
@@ -179,6 +180,11 @@ public class TechLightsForge {
 
         @Override
         public void sendBeaconControl(BeaconControlData payload) {
+            ForgeVersionInit.sendToServer(payload);
+        }
+
+        @Override
+        public void sendPlacementRotation(PlacementRotationData payload) {
             ForgeVersionInit.sendToServer(payload);
         }
 

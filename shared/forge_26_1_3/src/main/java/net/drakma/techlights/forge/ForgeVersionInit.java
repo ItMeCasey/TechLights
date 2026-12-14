@@ -5,8 +5,10 @@ import net.drakma.techlights.client.ClientLightRegistry;
 import net.drakma.techlights.client.FallbackLightRenderer;
 import net.drakma.techlights.client.TechBarColorProvider;
 import net.drakma.techlights.network.BeaconControlData;
+import net.drakma.techlights.network.PlacementRotationData;
 import net.drakma.techlights.network.BeaconControlHandler;
 import net.drakma.techlights.network.BeaconControlPayload;
+import net.drakma.techlights.network.PlacementRotationPayload;
 import net.drakma.techlights.network.StripControlData;
 import net.drakma.techlights.network.StripControlHandler;
 import net.drakma.techlights.network.StripControlPayload;
@@ -77,6 +79,17 @@ public final class ForgeVersionInit {
                     }
                 })
                 .add();
+
+        channel.messageBuilder(PlacementRotationPayload.class, 2)
+                .encoder((p, buf) -> PlacementRotationPayload.STREAM_CODEC.encode(buf, p))
+                .decoder(PlacementRotationPayload.STREAM_CODEC::decode)
+                .consumerMainThread((p, ctx) -> {
+                    ServerPlayer sp = ctx.getSender();
+                    if (sp != null) {
+                        p.data().apply(sp);
+                    }
+                })
+                .add();
     }
 
     public static void sendToServer(StripControlData payload) {
@@ -88,6 +101,12 @@ public final class ForgeVersionInit {
     public static void sendToServer(BeaconControlData payload) {
         if (channel != null) {
             channel.send(new BeaconControlPayload(payload), PacketDistributor.SERVER.noArg());
+        }
+    }
+
+    public static void sendToServer(PlacementRotationData payload) {
+        if (channel != null) {
+            channel.send(new PlacementRotationPayload(payload), PacketDistributor.SERVER.noArg());
         }
     }
 

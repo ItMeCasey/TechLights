@@ -1,5 +1,6 @@
 package net.drakma.techlights.block;
 
+import net.drakma.techlights.network.PlacementRotationData;
 import net.drakma.techlights.platform.VersionBridge;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -53,20 +54,16 @@ public final class TechLightHelper {
 
     public static BlockPos placeOnClickedFace(UseOnContext context, BlockState stateToPlace) {
         Level level = context.getLevel();
-        Direction face = context.getClickedFace();
-        BlockPos targetPos = context.getClickedPos().relative(face);
-        if (!level.getBlockState(targetPos).isAir() && level.getBlockState(targetPos).getFluidState().getType() != Fluids.WATER) {
+        BlockState placed = previewPlacement(level, context.getClickedPos(), context.getClickedFace(), stateToPlace,
+                PlacementRotationData.get(context.getPlayer()));
+        if (placed == null) {
             return null;
         }
-        boolean waterlogged = level.getFluidState(targetPos).getType() == Fluids.WATER;
-        BlockState placed = stateToPlace
-                .setValue(AbstractTechLightBlock.DIRECTION, TechLightDirection.fromMcDirection(face))
-                .setValue(AbstractTechLightBlock.WATERLOGGED, waterlogged);
-        if (placed.getBlock() instanceof AbstractTechBarBlock) {
-            placed = AbstractTechBarBlock.withUpdatedConnections(level, targetPos, placed);
-        }
+        BlockPos targetPos = context.getClickedPos().relative(context.getClickedFace());
         if (!level.isClientSide()) {
-            level.setBlock(targetPos, placed, 3);
+            if (!level.setBlock(targetPos, placed, 3)) {
+                return null;
+            }
             Player player = context.getPlayer();
             ItemStack stack = context.getItemInHand();
             if (player == null || !player.getAbilities().instabuild) {
@@ -76,13 +73,24 @@ public final class TechLightHelper {
         return targetPos;
     }
 
+    public static BlockState previewPlacement(Level level, BlockPos support, Direction face, BlockState stateToPlace, int turns) {
+        BlockPos targetPos = support.relative(face);
+        if (!level.getBlockState(targetPos).isAir() && level.getBlockState(targetPos).getFluidState().getType() != Fluids.WATER) {
+            return null;
+        }
+        boolean waterlogged = level.getFluidState(targetPos).getType() == Fluids.WATER;
+        BlockState placed = stateToPlace
+                .setValue(AbstractTechLightBlock.DIRECTION, TechLightDirection.fromMcDirection(face))
+                .setValue(AbstractTechLightBlock.WATERLOGGED, waterlogged);
+        return AbstractTechBarBlock.withUpdatedConnections(level, targetPos, LightOrientation.apply(placed, turns));
+    }
+
     public static List<BlockPos> collectConnectedBars(Level level, BlockPos origin, BlockState originState) {
         List<BlockPos> result = new ArrayList<>();
         if (!(originState.getBlock() instanceof AbstractTechBarBlock)) {
             result.add(origin);
             return result;
         }
-        TechLightDirection dir = originState.getValue(AbstractTechLightBlock.DIRECTION);
         Set<BlockPos> visited = new HashSet<>();
         Queue<BlockPos> queue = new ArrayDeque<>();
         visited.add(origin);
@@ -90,12 +98,14 @@ public final class TechLightHelper {
         while (!queue.isEmpty() && result.size() < 128) {
             BlockPos cur = queue.poll();
             result.add(cur);
-            BlockPos left = cur.relative(AbstractTechBarBlock.getLeftDirection(dir));
-            BlockPos right = cur.relative(AbstractTechBarBlock.getRightDirection(dir));
+            BlockState current = level.getBlockState(cur);
+            Direction leftDirection = AbstractTechBarBlock.getLeftDirection(current);
+            BlockPos left = cur.relative(leftDirection);
+            BlockPos right = cur.relative(leftDirection.getOpposite());
             for (BlockPos next : new BlockPos[]{left, right}) {
                 if (!visited.contains(next) && level.isLoaded(next)) {
                     BlockState ns = level.getBlockState(next);
-                    if (ns.getBlock() instanceof AbstractTechBarBlock && ns.getValue(AbstractTechLightBlock.DIRECTION) == dir) {
+                    if (AbstractTechBarBlock.connects(current, ns)) {
                         visited.add(next);
                         queue.add(next);
                     }

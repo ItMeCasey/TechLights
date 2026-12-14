@@ -1,6 +1,7 @@
 package net.drakma.techlights.platform;
 
 import net.drakma.techlights.network.BeaconControlData;
+import net.drakma.techlights.network.PlacementRotationData;
 import net.drakma.techlights.network.StripControlData;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.block.Block;
@@ -27,6 +28,8 @@ public interface PlatformBridge {
     );
 
     void sendStripControl(StripControlData payload);
+
+    void sendPlacementRotation(PlacementRotationData payload);
 
     void sendBeaconControl(BeaconControlData payload);
 

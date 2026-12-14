@@ -45,4 +45,5 @@ subprojects {
 val modVersionStr = property("mod_version") as String
 
 extra["releaseName"] = "TechLights"
+apply(from = "gradle/light-models.gradle")
 apply(from = "gradle/release-jars.gradle")

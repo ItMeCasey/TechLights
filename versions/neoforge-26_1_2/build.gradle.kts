@@ -1,4 +1,4 @@
-﻿plugins {
+plugins {
     id("net.neoforged.moddev") version "2.0.150"
 }
 
@@ -36,6 +36,7 @@ sourceSets {
             rootProject.file("shared/neoforge_26_1_3/src/main/java"),
             rootProject.file("shared/v26_x/src/main/java"),
             rootProject.file("shared/v26_1_2/src/main/java"),
+            rootProject.file("shared/v26_window/src/main/java"),
             rootProject.file("shared/neoforge_26_1_2/src/main/java"),
             rootProject.file("shared/v26_1_3/src/main/java")
         )
