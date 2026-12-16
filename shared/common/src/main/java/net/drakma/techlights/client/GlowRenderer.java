@@ -24,7 +24,6 @@ import java.util.Set;
  * with a multiplying blend (surface * (1 - alpha + rgb)) and {@link #emitGlow} with an additive one.
  */
 public final class GlowRenderer {
-    private static final double MAX_DIST_SQ = 40.0 * 40.0;
     /** Block lookups per tick spent on noticing that walls around lights changed. */
     private static final int WATCH_BUDGET = 40_000;
     /** Ticks between refreshes of how much of the block light on a face comes from Tech Lights. */
@@ -106,12 +105,13 @@ public final class GlowRenderer {
             sections.clear();
             sceneTick = Long.MIN_VALUE;
         }
+        double maxDist = TechLightsConfig.get().getFallbackColorDistance();
         inRange.clear();
         for (ClientLightRegistry.ActiveLight light : ClientLightRegistry.getActiveLights(level)) {
             double dx = light.pos().getX() + 0.5 - camX;
             double dy = light.pos().getY() + 0.5 - camY;
             double dz = light.pos().getZ() + 0.5 - camZ;
-            if (dx * dx + dy * dy + dz * dz <= MAX_DIST_SQ) {
+            if (dx * dx + dy * dy + dz * dz <= maxDist * maxDist) {
                 inRange.add(light);
             }
         }

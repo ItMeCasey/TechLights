@@ -37,6 +37,12 @@ public final class TechLightsConfig {
     public static final float DEFAULT_FALLBACK_COLOR_STRENGTH = 1.8f;
     public static final float MAX_FALLBACK_COLOR_STRENGTH = 3.0f;
 
+    /** How far from the camera, in blocks, lights are still colored. */
+    public static final int DEFAULT_FALLBACK_COLOR_DISTANCE = 160;
+    public static final int MIN_FALLBACK_COLOR_DISTANCE = 16;
+    public static final int MAX_FALLBACK_COLOR_DISTANCE = 512;
+
+    private int fallbackColorDistance = DEFAULT_FALLBACK_COLOR_DISTANCE;
     private float fallbackColorStrength = DEFAULT_FALLBACK_COLOR_STRENGTH;
     private double switchRadius = DEFAULT_SWITCH_RADIUS;
     private boolean fallbackColoredLighting = true;
@@ -109,6 +115,14 @@ public final class TechLightsConfig {
                 : DEFAULT_FALLBACK_COLOR_STRENGTH;
     }
 
+    public int getFallbackColorDistance() {
+        return fallbackColorDistance;
+    }
+
+    public void setFallbackColorDistance(int blocks) {
+        this.fallbackColorDistance = Math.max(MIN_FALLBACK_COLOR_DISTANCE, Math.min(MAX_FALLBACK_COLOR_DISTANCE, blocks));
+    }
+
     public static double clampRadius(double radius) {
         if (Double.isNaN(radius) || Double.isInfinite(radius)) {
             return DEFAULT_SWITCH_RADIUS;
@@ -148,6 +162,7 @@ public final class TechLightsConfig {
                     loaded.setFallbackLightFalloff(parsed.fallbackLightFalloff);
                     loaded.setFallbackFacingBoost(parsed.fallbackFacingBoost);
                     loaded.setFallbackColorStrength(parsed.fallbackColorStrength);
+                    loaded.setFallbackColorDistance(parsed.fallbackColorDistance);
                 }
             } catch (Exception e) {
                 LOGGER.warn("Failed to read techlights.json, using defaults", e);
