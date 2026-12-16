@@ -96,7 +96,7 @@ public abstract class AbstractTechLightBlockEntity extends BlockEntity {
             if (!level.isClientSide()) {
                 level.sendBlockUpdated(worldPosition, state, state, 3);
             } else {
-                ClientLightRegistry.update(worldPosition, state, TechLightColor.values()[this.alarmColor2Ordinal], this.reverseDir, this.beamCount, this.beaconSpeed);
+                ClientLightRegistry.update(level, worldPosition, state, TechLightColor.values()[this.alarmColor2Ordinal], this.reverseDir, this.beamCount, this.beaconSpeed);
             }
         }
     }
@@ -110,7 +110,7 @@ public abstract class AbstractTechLightBlockEntity extends BlockEntity {
             if (!level.isClientSide()) {
                 level.sendBlockUpdated(worldPosition, state, state, 3);
             } else {
-                ClientLightRegistry.update(worldPosition, state, TechLightColor.values()[this.alarmColor2Ordinal], this.reverseDir, this.beamCount, this.beaconSpeed);
+                ClientLightRegistry.update(level, worldPosition, state, TechLightColor.values()[this.alarmColor2Ordinal], this.reverseDir, this.beamCount, this.beaconSpeed);
             }
         }
     }
@@ -119,7 +119,7 @@ public abstract class AbstractTechLightBlockEntity extends BlockEntity {
     public void setLevel(Level level) {
         super.setLevel(level);
         if (level != null && level.isClientSide()) {
-            ClientLightRegistry.update(worldPosition, getBlockState(), TechLightColor.values()[alarmColor2Ordinal], reverseDir, beamCount, beaconSpeed);
+            ClientLightRegistry.update(level, worldPosition, getBlockState(), TechLightColor.values()[alarmColor2Ordinal], reverseDir, beamCount, beaconSpeed);
         }
     }
 
@@ -127,14 +127,14 @@ public abstract class AbstractTechLightBlockEntity extends BlockEntity {
     public void setBlockState(BlockState state) {
         super.setBlockState(state);
         if (level != null && level.isClientSide()) {
-            ClientLightRegistry.update(worldPosition, state, TechLightColor.values()[alarmColor2Ordinal], reverseDir, beamCount, beaconSpeed);
+            ClientLightRegistry.update(level, worldPosition, state, TechLightColor.values()[alarmColor2Ordinal], reverseDir, beamCount, beaconSpeed);
         }
     }
 
     @Override
     public void setRemoved() {
         if (level != null && level.isClientSide()) {
-            ClientLightRegistry.remove(worldPosition);
+            ClientLightRegistry.remove(level, worldPosition);
         }
         super.setRemoved();
     }

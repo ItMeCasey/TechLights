@@ -1,6 +1,5 @@
 package net.drakma.techlights.forge;
 
-import com.mojang.blaze3d.vertex.PoseStack;
 import net.drakma.techlights.client.ClientLightRegistry;
 import net.drakma.techlights.client.FallbackLightRenderer;
 import net.drakma.techlights.client.TechBarColorProvider;
@@ -155,7 +154,7 @@ public final class ForgeVersionInit {
                     e.register(TechBarColorProvider::getColor, TechLightsRegistries.TECH_BAR.get()));
             MinecraftForge.EVENT_BUS.addListener((RenderLevelStageEvent e) -> {
                 if (e.getStage() == RenderLevelStageEvent.Stage.AFTER_TRANSLUCENT_BLOCKS) {
-                    FallbackLightRenderer.render(new PoseStack(), e.getCamera(), Minecraft.getInstance().renderBuffers().bufferSource());
+                    FallbackLightRenderer.render(e.getPoseStack(), e.getCamera(), Minecraft.getInstance().renderBuffers().bufferSource());
                 }
             });
             MinecraftForge.EVENT_BUS.addListener((ClientPlayerNetworkEvent.LoggingOut e) -> ClientLightRegistry.clear());

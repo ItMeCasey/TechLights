@@ -32,7 +32,7 @@ public class TechLightBlockEntity extends AbstractTechLightBlockEntity {
         }
         if (level != null && level.isClientSide()) {
             BlockState bs = getBlockState();
-            ClientLightRegistry.update(worldPosition, bs, TechLightColor.values()[getAlarmColor2Ordinal()], isReverseDir(), getBeamCount(), getBeaconSpeed());
+            ClientLightRegistry.update(level, worldPosition, bs, TechLightColor.values()[getAlarmColor2Ordinal()], isReverseDir(), getBeamCount(), getBeaconSpeed());
             level.sendBlockUpdated(worldPosition, bs, bs, 3);
         }
     }

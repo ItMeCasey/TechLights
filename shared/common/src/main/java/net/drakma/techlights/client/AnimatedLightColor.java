@@ -12,125 +12,141 @@ public final class AnimatedLightColor {
     private AnimatedLightColor() {
     }
 
-    public static int packAnimatedRgba(
-            LedStripEffect effect,
-            TechLightDirection direction,
-            int roll,
-            TechLightColor alarmColor2,
-            boolean reverseDir,
-            int baseR, int baseG, int baseB,
-            float baseAlpha,
-            float vx, float vy, float vz,
-            long clientTick
-    ) {
-        int r = baseR;
-        int g = baseG;
-        int b = baseB;
-        float alpha = baseAlpha;
-        double dirSign = reverseDir ? -1.0 : 1.0;
-        var right = AbstractTechBarBlock.leftDirection(direction, roll).getOpposite();
-        double axis = vx * right.getStepX() + vy * right.getStepY() + vz * right.getStepZ();
-
-        switch (effect) {
-            case SOLID -> {
-            }
-            case STROBE -> {
-                if ((clientTick / 3L) % 2L != 0L) {
-                    alpha = 0f;
-                }
-            }
-            case PULSE -> {
-                // Matches 8-frame frametime=3 pulse animation (24-tick cycle, trough at frame 0)
-                float wave = 0.15f + 0.85f * (0.5f - 0.5f * (float) Math.cos(clientTick * (Math.PI / 12.0)));
-                alpha *= wave;
-            }
-            case CHASE -> {
-                // Traveling wave along +U / getRightDirection (0.25 cycles/block so adjacent blocks are 90deg apart)
-                float wave = 0.20f + 0.80f * (0.5f + 0.5f * (float) Math.sin(clientTick * (Math.PI / 8.0) - dirSign * axis * (Math.PI * 0.5)));
-                alpha *= wave;
-            }
-            case ALARM -> {
-                if ((clientTick / 4L) % 2L != 0L) {
-                    TechLightColor c2 = alarmColor2 != null ? alarmColor2 : TechLightColor.ORANGE;
-                    r = c2.r();
-                    g = c2.g();
-                    b = c2.b();
-                }
-            }
-            case RAINBOW_RUN -> {
-                // Smooth spatial rainbow (0.12 cycles/block avoids opposite-hue gray interpolation on 1x1 quads)
-                float hue = (float) ((axis * 0.12 - dirSign * (clientTick * 0.025)) % 1.0);
-                if (hue < 0f) {
-                    hue += 1f;
-                }
-                int rgb = hsvToRgb(hue, 0.90f, 1.0f);
-                r = (rgb >> 16) & 0xFF;
-                g = (rgb >> 8) & 0xFF;
-                b = rgb & 0xFF;
-            }
-        }
-
-        int a = Math.max(0, Math.min(255, Math.round(alpha * 255f)));
-        return (a << 24) | (r << 16) | (g << 8) | b;
+    /** One animated light's color for one tick. Everything that is the same for all of its corners is computed once. */
+    static Frame frame(ClientLightRegistry.ActiveLight light, int range, long clientTick) {
+        return new Frame(light, range, clientTick);
     }
 
-    /**
-     * Computes a 2-opposite-sided rotating beam multiplier (0..1) for rotating beacon lights.
-     */
-    public static float computeBeaconBeamFactor(
-            ClientLightRegistry.ActiveLight light,
-            float vx, float vy, float vz,
-            long clientTick
-    ) {
-        if (!light.isBeacon()) {
-            return 1.0f;
-        }
-        double baseAngle = clientTick * (light.beaconSpeed() * 0.04);
-        double dx = vx - (light.pos().getX() + 0.5);
-        double dy = vy - (light.pos().getY() + 0.5);
-        double dz = vz - (light.pos().getZ() + 0.5);
+    static final class Frame {
+        private final float r, g, b;
+        private final boolean beacon;
+        private final int axisX, axisY, axisZ, axisMin;
+        /** Per position along the bar's axis: brightness for CHASE, packed RGB for RAINBOW_RUN. */
+        private final float[] wave;
+        private final int[] hues;
+        private final double cx, cy, cz;
+        private final int plane, beams;
+        private final double[] sin, cos;
 
-        double u, v;
-        switch (light.direction()) {
-            case UP, DOWN -> { u = dx; v = dz; }
-            case NORTH, SOUTH -> { u = dx; v = dy; }
-            default -> { u = dz; v = dy; }
-        }
-        double planeLenSq = u * u + v * v;
-        if (planeLenSq < 0.04) {
-            return 0.65f;
-        }
-        double invLen = 1.0 / Math.sqrt(planeLenSq);
-        double nu = u * invLen;
-        double nv = v * invLen;
+        Frame(ClientLightRegistry.ActiveLight light, int range, long clientTick) {
+            LedStripEffect effect = light.effect();
+            TechLightColor color = light.color();
+            float level = 1f;
+            switch (effect) {
+                case STROBE -> level = (clientTick / 3L) % 2L != 0L ? 0f : 1f;
+                // Matches 8-frame frametime=3 pulse animation (24-tick cycle, trough at frame 0)
+                case PULSE -> level = 0.15f + 0.85f * (0.5f - 0.5f * (float) Math.cos(clientTick * (Math.PI / 12.0)));
+                case ALARM -> {
+                    if ((clientTick / 4L) % 2L != 0L) {
+                        color = light.alarmColor2() != null ? light.alarmColor2() : TechLightColor.ORANGE;
+                    }
+                }
+                default -> {
+                }
+            }
+            // Full-strength hue, dimmed toward a dark (not white) surface when the effect is off.
+            float max = Math.max(1f, Math.max(color.r(), Math.max(color.g(), color.b())));
+            float shown = 0.15f + 0.85f * level;
+            r = color.r() / max * shown;
+            g = color.g() / max * shown;
+            b = color.b() / max * shown;
 
-        int beams = light.beamCount();
-        double maxDot = 0.0;
-        if (beams == 2) {
-            double dot = Math.abs(nu * Math.sin(baseAngle) + nv * Math.cos(baseAngle));
-            maxDot = dot;
-        } else if (beams == 4) {
-            double d1 = Math.abs(nu * Math.sin(baseAngle) + nv * Math.cos(baseAngle));
-            double d2 = Math.abs(nu * Math.cos(baseAngle) - nv * Math.sin(baseAngle));
-            maxDot = Math.max(d1, d2);
-        } else {
-            double step = (Math.PI * 2.0) / beams;
+            var right = AbstractTechBarBlock.leftDirection(light.direction(), light.roll()).getOpposite();
+            axisX = right.getStepX();
+            axisY = right.getStepY();
+            axisZ = right.getStepZ();
+            int origin = light.pos().getX() * axisX + light.pos().getY() * axisY + light.pos().getZ() * axisZ;
+            axisMin = origin - range - 2;
+            int steps = range * 2 + 6;
+            double dirSign = light.reverseDir() ? -1.0 : 1.0;
+            wave = effect == LedStripEffect.CHASE ? new float[steps] : null;
+            hues = effect == LedStripEffect.RAINBOW_RUN ? new int[steps] : null;
+            for (int i = 0; i < steps; i++) {
+                int axis = axisMin + i;
+                if (wave != null) {
+                    // Traveling wave along +U / getRightDirection (0.25 cycles/block so adjacent blocks are 90deg apart)
+                    wave[i] = 0.20f + 0.80f * (0.5f + 0.5f * (float) Math.sin(clientTick * (Math.PI / 8.0) - dirSign * axis * (Math.PI * 0.5)));
+                }
+                if (hues != null) {
+                    // Smooth spatial rainbow (0.12 cycles/block avoids opposite-hue gray interpolation on 1x1 quads)
+                    float hue = (float) ((axis * 0.12 - dirSign * (clientTick * 0.025)) % 1.0);
+                    if (hue < 0f) {
+                        hue += 1f;
+                    }
+                    hues[i] = hsvToRgb(hue, 0.90f, 1.0f);
+                }
+            }
+
+            beacon = light.isBeacon();
+            cx = light.pos().getX() + 0.5;
+            cy = light.pos().getY() + 0.5;
+            cz = light.pos().getZ() + 0.5;
+            plane = switch (light.direction()) {
+                case UP, DOWN -> 0;
+                case NORTH, SOUTH -> 1;
+                default -> 2;
+            };
+            beams = light.beamCount();
+            sin = new double[beams];
+            cos = new double[beams];
+            double baseAngle = clientTick * (light.beaconSpeed() * 0.04);
             for (int k = 0; k < beams; k++) {
-                double a = baseAngle + k * step;
-                double d = nu * Math.sin(a) + nv * Math.cos(a);
+                double angle = baseAngle + k * (Math.PI * 2.0) / beams;
+                sin[k] = Math.sin(angle);
+                cos[k] = Math.cos(angle);
+            }
+        }
+
+        /** Rotating beam multiplier (0..1) at a point; only meaningful for beacons. */
+        float beam(float vx, float vy, float vz) {
+            double dx = vx - cx, dy = vy - cy, dz = vz - cz;
+            double u = plane == 2 ? dz : dx;
+            double v = plane == 0 ? dz : dy;
+            double planeLenSq = u * u + v * v;
+            if (planeLenSq < 0.04) {
+                return 0.65f;
+            }
+            double invLen = 1.0 / Math.sqrt(planeLenSq);
+            double maxDot = 0.0;
+            for (int k = 0; k < beams; k++) {
+                double d = (u * sin[k] + v * cos[k]) * invLen;
+                if (beams == 2) {
+                    d = Math.abs(d);
+                }
                 if (d > maxDot) {
                     maxDot = d;
                 }
             }
+            float beam = (float) (maxDot * maxDot);
+            if (planeLenSq < 0.36) {
+                float centerBlend = (float) ((0.36 - planeLenSq) / 0.32);
+                centerBlend = Math.max(0f, Math.min(1f, centerBlend));
+                beam = beam * (1f - centerBlend) + 0.65f * centerBlend;
+            }
+            return beam;
         }
 
-        float beam = (float) (maxDot * maxDot);
-        if (planeLenSq < 0.36) {
-            float centerBlend = (float) ((0.36 - planeLenSq) / 0.32);
-            centerBlend = Math.max(0f, Math.min(1f, centerBlend));
-            beam = beam * (1f - centerBlend) + 0.65f * centerBlend;
+        /** Adds this light's contribution for one corner to {@code sum[at..at+2]}. */
+        void add(float[] sum, int at, float alpha, float centerBeam, float vx, float vy, float vz) {
+            float cr = r, cg = g, cb = b;
+            if (beacon) {
+                alpha *= 0.2f + 0.8f * (0.65f * centerBeam + 0.35f * beam(vx, vy, vz));
+            }
+            if (wave != null || hues != null) {
+                int i = Math.round(vx * axisX + vy * axisY + vz * axisZ) - axisMin;
+                if (wave != null) {
+                    alpha *= wave[Math.max(0, Math.min(wave.length - 1, i))];
+                } else {
+                    int rgb = hues[Math.max(0, Math.min(hues.length - 1, i))];
+                    cr = ((rgb >> 16) & 0xFF) / 255f;
+                    cg = ((rgb >> 8) & 0xFF) / 255f;
+                    cb = (rgb & 0xFF) / 255f;
+                }
+            }
+            sum[at] += cr * alpha;
+            sum[at + 1] += cg * alpha;
+            sum[at + 2] += cb * alpha;
         }
-        return beam;
     }
 
     private static int hsvToRgb(float h, float s, float v) {

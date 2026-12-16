@@ -1,89 +1,77 @@
 package net.drakma.techlights.client;
 
+import com.mojang.blaze3d.platform.GlStateManager;
+import com.mojang.blaze3d.systems.RenderSystem;
+import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.VertexConsumer;
-import net.drakma.techlights.core.LedStripEffect;
-import net.drakma.techlights.core.TechLightsConfig;
+import com.mojang.blaze3d.vertex.VertexFormat;
 import net.minecraft.client.Camera;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.world.phys.Vec3;
-import org.joml.Matrix4f;
 
 /**
- * MC 1.19.4 / 1.20.1 surface-projected additive colored light renderer.
+ * MC 1.20.1 surface-projected additive colored light renderer (disabled when an Iris/Oculus shader pack is active).
  */
 public final class FallbackLightRenderer {
-    private static final double MAX_RENDER_DIST_SQ = 24.0 * 24.0;
+    /** Vanilla's lightning state without the per-frame depth sort, which additive quads on block faces do not need. */
+    private static final RenderType GLOW = new RenderType("techlights_glow", DefaultVertexFormat.POSITION_COLOR,
+            VertexFormat.Mode.QUADS, 1536, false, false,
+            () -> RenderType.lightning().setupRenderState(), () -> RenderType.lightning().clearRenderState()) {
+    };
+
+    /** Multiplies the surface toward the light's color. Drawn to the main target, which is what it multiplies. */
+    private static final RenderType TINT = new RenderType("techlights_tint", DefaultVertexFormat.POSITION_COLOR,
+            VertexFormat.Mode.QUADS, 1536, false, false, () -> {
+                RenderType.lightning().setupRenderState();
+                Minecraft.getInstance().getMainRenderTarget().bindWrite(false);
+                // A shader sets its own blend the first time it is applied; get that over with so ours stays.
+                var shader = RenderSystem.getShader();
+                if (shader != null) {
+                    shader.apply();
+                    shader.clear();
+                }
+                RenderSystem.blendFuncSeparate(GlStateManager.SourceFactor.DST_COLOR, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA,
+                        GlStateManager.SourceFactor.ZERO, GlStateManager.DestFactor.ONE);
+            }, () -> RenderType.lightning().clearRenderState()) {
+    };
 
     private FallbackLightRenderer() {
     }
 
     public static void render(PoseStack poseStack, Camera camera, MultiBufferSource bufferSource) {
         renderPlacementPreview(poseStack, camera, bufferSource);
-        TechLightsConfig cfg = TechLightsConfig.get();
-        if (!cfg.isFallbackColoredLighting() || ShaderDetector.isShaderPackInUse()) {
-            return;
-        }
         Minecraft mc = Minecraft.getInstance();
-        if (mc.level == null) {
-            return;
-        }
-        var lights = ClientLightRegistry.getActiveLights();
-        if (lights.isEmpty()) {
+        if (!GlowRenderer.hasWork(mc.level)) {
             return;
         }
 
         Vec3 camPos = camera.getPosition();
+        var look = camera.getLookVector();
         poseStack.pushPose();
         poseStack.translate(-camPos.x, -camPos.y, -camPos.z);
-        Matrix4f mat = poseStack.last().pose();
-
-        VertexConsumer vc = bufferSource.getBuffer(RenderType.lightning());
-
-        long clientTick = mc.gui.getGuiTicks();
-        for (ClientLightRegistry.ActiveLight light : lights) {
-            double dx = light.pos().getX() + 0.5 - camPos.x;
-            double dy = light.pos().getY() + 0.5 - camPos.y;
-            double dz = light.pos().getZ() + 0.5 - camPos.z;
-            if (dx * dx + dy * dy + dz * dz > MAX_RENDER_DIST_SQ) {
-                continue;
-            }
-            var quads = SurfaceLightCache.getOrBuildQuads(mc.level, light);
-            boolean fastStatic = light.effect() == LedStripEffect.SOLID && !light.isBeacon();
-            for (int i = 0, n = quads.size(); i < n; i++) {
-                SurfaceLightCache.LitQuad q = quads.get(i);
-                if (fastStatic) {
-                    vc.vertex(mat, q.x1(), q.y1(), q.z1()).color(q.r(), q.g(), q.b(), q.ia1()).endVertex();
-                    vc.vertex(mat, q.x2(), q.y2(), q.z2()).color(q.r(), q.g(), q.b(), q.ia2()).endVertex();
-                    vc.vertex(mat, q.x3(), q.y3(), q.z3()).color(q.r(), q.g(), q.b(), q.ia3()).endVertex();
-                    vc.vertex(mat, q.x4(), q.y4(), q.z4()).color(q.r(), q.g(), q.b(), q.ia4()).endVertex();
-                    continue;
-                }
-                float b1 = 1.0f, b2 = 1.0f, b3 = 1.0f, b4 = 1.0f;
-                if (light.isBeacon()) {
-                    float mx = (q.x1() + q.x3()) * 0.5f;
-                    float my = (q.y1() + q.y3()) * 0.5f;
-                    float mz = (q.z1() + q.z3()) * 0.5f;
-                    float bc = AnimatedLightColor.computeBeaconBeamFactor(light, mx, my, mz, clientTick);
-                    b1 = 0.65f * bc + 0.35f * AnimatedLightColor.computeBeaconBeamFactor(light, q.x1(), q.y1(), q.z1(), clientTick);
-                    b2 = 0.65f * bc + 0.35f * AnimatedLightColor.computeBeaconBeamFactor(light, q.x2(), q.y2(), q.z2(), clientTick);
-                    b3 = 0.65f * bc + 0.35f * AnimatedLightColor.computeBeaconBeamFactor(light, q.x3(), q.y3(), q.z3(), clientTick);
-                    b4 = 0.65f * bc + 0.35f * AnimatedLightColor.computeBeaconBeamFactor(light, q.x4(), q.y4(), q.z4(), clientTick);
-                }
-                int c1 = AnimatedLightColor.packAnimatedRgba(light.effect(), light.direction(), light.roll(), light.alarmColor2(), light.reverseDir(), q.r(), q.g(), q.b(), q.a1() * b1, q.x1(), q.y1(), q.z1(), clientTick);
-                int c2 = AnimatedLightColor.packAnimatedRgba(light.effect(), light.direction(), light.roll(), light.alarmColor2(), light.reverseDir(), q.r(), q.g(), q.b(), q.a2() * b2, q.x2(), q.y2(), q.z2(), clientTick);
-                int c3 = AnimatedLightColor.packAnimatedRgba(light.effect(), light.direction(), light.roll(), light.alarmColor2(), light.reverseDir(), q.r(), q.g(), q.b(), q.a3() * b3, q.x3(), q.y3(), q.z3(), clientTick);
-                int c4 = AnimatedLightColor.packAnimatedRgba(light.effect(), light.direction(), light.roll(), light.alarmColor2(), light.reverseDir(), q.r(), q.g(), q.b(), q.a4() * b4, q.x4(), q.y4(), q.z4(), clientTick);
-                vc.vertex(mat, q.x1(), q.y1(), q.z1()).color((c1 >> 16) & 0xFF, (c1 >> 8) & 0xFF, c1 & 0xFF, (c1 >>> 24) & 0xFF).endVertex();
-                vc.vertex(mat, q.x2(), q.y2(), q.z2()).color((c2 >> 16) & 0xFF, (c2 >> 8) & 0xFF, c2 & 0xFF, (c2 >>> 24) & 0xFF).endVertex();
-                vc.vertex(mat, q.x3(), q.y3(), q.z3()).color((c3 >> 16) & 0xFF, (c3 >> 8) & 0xFF, c3 & 0xFF, (c3 >>> 24) & 0xFF).endVertex();
-                vc.vertex(mat, q.x4(), q.y4(), q.z4()).color((c4 >> 16) & 0xFF, (c4 >> 8) & 0xFF, c4 & 0xFF, (c4 >>> 24) & 0xFF).endVertex();
-            }
+        var mat = poseStack.last().pose();
+        GlowRenderer.prepare(mc.level, camPos.x, camPos.y, camPos.z, look.x, look.y, look.z, mc.gui.getGuiTicks());
+        if (GlowRenderer.tinted()) {
+            draw(bufferSource, TINT, mat, true);
         }
-
+        draw(bufferSource, GLOW, mat, false);
         poseStack.popPose();
+    }
+
+    private static void draw(MultiBufferSource bufferSource, RenderType type, org.joml.Matrix4f mat, boolean tint) {
+        VertexConsumer vertices = bufferSource.getBuffer(type);
+        LightPlacementPreview.Vertex out = (x, y, z, red, green, blue, alpha) -> vertices.vertex(mat, x, y, z).color(red, green, blue, alpha).endVertex();
+        if (tint) {
+            GlowRenderer.emitTint(out);
+        } else {
+            GlowRenderer.emitGlow(out);
+        }
+        if (bufferSource instanceof MultiBufferSource.BufferSource buffers) {
+            buffers.endBatch(type);
+        }
     }
 
     private static void renderPlacementPreview(PoseStack poses, Camera camera, MultiBufferSource buffers) {

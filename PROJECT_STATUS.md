@@ -1,7 +1,7 @@
 # Project Status
 <!-- status-format: 1 -->
-Updated: 2026-12-13
-Summary: 2026.12.3 is released as Beta with faster loading on every build.
+Updated: 2026-12-16
+Summary: 2026.12.6 (colored light rework, frame rate and glow fixes) is ready to release as Beta.
 Spend: none
 
 ## Released
@@ -18,3 +18,6 @@ Spend: none
 
 ## Loading time
 - [~] 2026.12.3: LED Light Bar loads fast on every version (multipart on 26.x, a mixin on 1.19.2 to 1.21.1); all 21 jars built; client load checked on Fabric 1.19.2 and 1.21.1 and NeoForge 1.21.1 and 26.3, not on any Forge client or in a world; released 2026-12-13 as Beta; on 26.x break particles are dark housing instead of lens color except on Forge (w:3)
+
+## Colored light
+- [~] 2026.12.6: block light colored with a round falloff and wall shadows, faster with many lights, dimension, stale-wall and Forge 1.19-1.20 glow fixes; checked in a client on NeoForge 1.21.1, NeoForge 26.3 and Forge 1.20.1; no Fabric, 26.1.2, 26.2 or 26.4 client run; not yet released (w:4)

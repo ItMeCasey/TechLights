@@ -13,6 +13,17 @@ public final class ShaderDetector {
     private ShaderDetector() {
     }
 
+    private static Boolean shimmerPresent;
+
+    /** True when Shimmer is installed, which colors Tech Lights' block light itself. */
+    public static boolean isShimmerPresent() {
+        if (shimmerPresent == null) {
+            shimmerPresent = ShaderDetector.class.getClassLoader()
+                    .getResource("com/lowdragmc/shimmer/client/light/LightManager.class") != null;
+        }
+        return shimmerPresent;
+    }
+
     public static boolean isShaderPackInUse() {
         if (!initialized) {
             initialized = true;

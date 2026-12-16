@@ -27,7 +27,7 @@ public abstract class AbstractV26TechLightBlockEntity extends AbstractTechLightB
         setBeaconSpeed(input.getIntOr(TAG_BEACON_SPEED, 4));
         if (level != null && level.isClientSide()) {
             BlockState bs = getBlockState();
-            ClientLightRegistry.update(worldPosition, bs, TechLightColor.values()[getAlarmColor2Ordinal()], isReverseDir(), getBeamCount(), getBeaconSpeed());
+            ClientLightRegistry.update(level, worldPosition, bs, TechLightColor.values()[getAlarmColor2Ordinal()], isReverseDir(), getBeamCount(), getBeaconSpeed());
             level.sendBlockUpdated(worldPosition, bs, bs, 3);
         }
     }

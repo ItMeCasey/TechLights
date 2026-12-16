@@ -33,6 +33,11 @@ public final class TechLightsConfig {
     public static final float DEFAULT_FALLBACK_FALLOFF = 0.50f;
     public static final float DEFAULT_FALLBACK_FACING_BOOST = 0.50f;
 
+    /** How strongly the glow tints surfaces with the light's color: 0 is a pale additive glow, higher is deeper color. */
+    public static final float DEFAULT_FALLBACK_COLOR_STRENGTH = 1.8f;
+    public static final float MAX_FALLBACK_COLOR_STRENGTH = 3.0f;
+
+    private float fallbackColorStrength = DEFAULT_FALLBACK_COLOR_STRENGTH;
     private double switchRadius = DEFAULT_SWITCH_RADIUS;
     private boolean fallbackColoredLighting = true;
     private int fallbackLightRadius = DEFAULT_FALLBACK_RADIUS;
@@ -94,6 +99,16 @@ public final class TechLightsConfig {
         this.fallbackFacingBoost = clampUnit(fallbackFacingBoost, DEFAULT_FALLBACK_FACING_BOOST);
     }
 
+    public float getFallbackColorStrength() {
+        return fallbackColorStrength;
+    }
+
+    public void setFallbackColorStrength(float strength) {
+        this.fallbackColorStrength = Float.isFinite(strength)
+                ? Math.max(0.0f, Math.min(MAX_FALLBACK_COLOR_STRENGTH, strength))
+                : DEFAULT_FALLBACK_COLOR_STRENGTH;
+    }
+
     public static double clampRadius(double radius) {
         if (Double.isNaN(radius) || Double.isInfinite(radius)) {
             return DEFAULT_SWITCH_RADIUS;
@@ -132,6 +147,7 @@ public final class TechLightsConfig {
                     loaded.setFallbackLightIntensity(parsed.fallbackLightIntensity);
                     loaded.setFallbackLightFalloff(parsed.fallbackLightFalloff);
                     loaded.setFallbackFacingBoost(parsed.fallbackFacingBoost);
+                    loaded.setFallbackColorStrength(parsed.fallbackColorStrength);
                 }
             } catch (Exception e) {
                 LOGGER.warn("Failed to read techlights.json, using defaults", e);
