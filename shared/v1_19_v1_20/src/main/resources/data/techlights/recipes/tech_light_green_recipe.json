@@ -13,7 +13,7 @@
       "item": "minecraft:glowstone_dust"
     },
     "c": {
-      "item": "#c:stones"
+      "item": "minecraft:stone"
     },
     "d": {
       "item": "minecraft:redstone_torch"

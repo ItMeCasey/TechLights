@@ -3,7 +3,7 @@
   "category": "misc",
   "ingredients": [
     {
-      "item": "#techlights:techlights"
+      "tag": "techlights:techlights"
     },
     {
       "item": "minecraft:red_dye"

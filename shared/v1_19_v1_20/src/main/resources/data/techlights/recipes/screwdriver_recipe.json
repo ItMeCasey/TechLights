@@ -11,7 +11,7 @@
       "item": "minecraft:debug_stick"
     },
     "b": {
-      "item": "#c:stones"
+      "item": "minecraft:stone"
     }
   },
   "result": {

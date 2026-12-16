@@ -6,6 +6,7 @@
 - Colored light no longer shows through walls; walls cast shadows.
 - New `fallbackColorStrength` setting in `config/techlights.json` sets how deep the color is (0 to 3, default 1.8).
 - Much better frame rate with many lights placed.
+- Fixed: worlds would not open with the mod installed on 1.19.2 and 1.19.4, and the color-changing recipes did not work on 1.20.1.
 - Fixed: no colored light at all on Forge 1.19.2, 1.19.4 and 1.20.1.
 - Fixed: colored light from the Overworld followed you into other dimensions.
 - Fixed: colored light stayed behind when a wall was broken, and was missing from a wall built next to a light.
