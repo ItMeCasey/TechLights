@@ -1,5 +1,7 @@
 ![Tech Lights Banner](https://raw.githubusercontent.com/ItMeCasey/TechLights/main/branding/banners/banner.png)
 
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/bzb7usrTBd) [![Wiki](https://img.shields.io/badge/Wiki-Read-2ea44f)](https://itmecasey.com/wiki/techlights/)
+
 **Tech Lights** brings modern, customizable colored lighting to Minecraft in **8 architectural fixture styles** and **13 vibrant colors**, complete with wireless switches, seamless connected LED Light Bars, an RGBA Strip Remote GUI, configurable rotating Hazard Beacons, shader LabPBR support, and a built-in colored lighting shader.
 
 ![Light Styles](https://raw.githubusercontent.com/ItMeCasey/TechLights/main/branding/banners/h_styles.png)
