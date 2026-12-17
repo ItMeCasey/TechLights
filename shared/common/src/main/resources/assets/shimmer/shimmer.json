@@ -14,9 +14,10 @@
       "radius": 15
     },
     {
-      "block": "techlights:tech_bar_white",
+      "block": "techlights:tech_bar",
       "state": {
-        "on": true
+        "on": true,
+        "color": "WHITE"
       },
       "color": {
         "r": 255,
@@ -118,9 +119,10 @@
       "radius": 15
     },
     {
-      "block": "techlights:tech_bar_brown",
+      "block": "techlights:tech_bar",
       "state": {
-        "on": true
+        "on": true,
+        "color": "BROWN"
       },
       "color": {
         "r": 96,
@@ -222,9 +224,10 @@
       "radius": 15
     },
     {
-      "block": "techlights:tech_bar_red",
+      "block": "techlights:tech_bar",
       "state": {
-        "on": true
+        "on": true,
+        "color": "RED"
       },
       "color": {
         "r": 143,
@@ -326,9 +329,10 @@
       "radius": 15
     },
     {
-      "block": "techlights:tech_bar_orange",
+      "block": "techlights:tech_bar",
       "state": {
-        "on": true
+        "on": true,
+        "color": "ORANGE"
       },
       "color": {
         "r": 223,
@@ -430,9 +434,10 @@
       "radius": 15
     },
     {
-      "block": "techlights:tech_bar_gold",
+      "block": "techlights:tech_bar",
       "state": {
-        "on": true
+        "on": true,
+        "color": "GOLD"
       },
       "color": {
         "r": 241,
@@ -534,9 +539,10 @@
       "radius": 15
     },
     {
-      "block": "techlights:tech_bar_green",
+      "block": "techlights:tech_bar",
       "state": {
-        "on": true
+        "on": true,
+        "color": "GREEN"
       },
       "color": {
         "r": 85,
@@ -638,9 +644,10 @@
       "radius": 15
     },
     {
-      "block": "techlights:tech_bar_dark_green",
+      "block": "techlights:tech_bar",
       "state": {
-        "on": true
+        "on": true,
+        "color": "DARK_GREEN"
       },
       "color": {
         "r": 0,
@@ -742,9 +749,10 @@
       "radius": 15
     },
     {
-      "block": "techlights:tech_bar_cyan",
+      "block": "techlights:tech_bar",
       "state": {
-        "on": true
+        "on": true,
+        "color": "CYAN"
       },
       "color": {
         "r": 85,
@@ -846,9 +854,10 @@
       "radius": 15
     },
     {
-      "block": "techlights:tech_bar_dark_blue",
+      "block": "techlights:tech_bar",
       "state": {
-        "on": true
+        "on": true,
+        "color": "DARK_BLUE"
       },
       "color": {
         "r": 0,
@@ -950,9 +959,10 @@
       "radius": 15
     },
     {
-      "block": "techlights:tech_bar_blue",
+      "block": "techlights:tech_bar",
       "state": {
-        "on": true
+        "on": true,
+        "color": "BLUE"
       },
       "color": {
         "r": 85,
@@ -1054,9 +1064,10 @@
       "radius": 15
     },
     {
-      "block": "techlights:tech_bar_purple",
+      "block": "techlights:tech_bar",
       "state": {
-        "on": true
+        "on": true,
+        "color": "PURPLE"
       },
       "color": {
         "r": 101,
@@ -1158,9 +1169,10 @@
       "radius": 15
     },
     {
-      "block": "techlights:tech_bar_magenta",
+      "block": "techlights:tech_bar",
       "state": {
-        "on": true
+        "on": true,
+        "color": "MAGENTA"
       },
       "color": {
         "r": 169,
@@ -1262,9 +1274,10 @@
       "radius": 15
     },
     {
-      "block": "techlights:tech_bar_pink",
+      "block": "techlights:tech_bar",
       "state": {
-        "on": true
+        "on": true,
+        "color": "PINK"
       },
       "color": {
         "r": 215,

@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Fixed: the built-in colored light drew on top of OptiFine shader packs. It now turns itself off like it does for Iris and Oculus.
+- Fixed: LED light bars had no colored light with Shimmer installed.
+
 ## 2026.12.6
 
 - Lights now color everything they light up, not just a small patch around the lamp, with a smooth round falloff.

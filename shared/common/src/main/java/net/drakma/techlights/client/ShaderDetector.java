@@ -1,14 +1,16 @@
 package net.drakma.techlights.client;
 
+import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 
 /**
- * Reflection-based detection for active Iris / Oculus shader packs.
+ * Reflection-based detection for active Iris / Oculus / OptiFine shader packs.
  */
 public final class ShaderDetector {
     private static boolean initialized = false;
     private static Object irisApiInstance;
     private static Method irisIsInUseMethod;
+    private static Field optifineShaderPackLoaded;
 
     private ShaderDetector() {
     }
@@ -27,19 +29,19 @@ public final class ShaderDetector {
     public static boolean isShaderPackInUse() {
         if (!initialized) {
             initialized = true;
+            // Oculus ships the Iris API under the same name.
             initApi("net.irisshaders.iris.api.v0.IrisApi");
-            if (irisApiInstance == null) {
-                initApi("net.irisshaders.oculus.api.OculusApi");
-            }
+            initOptifine();
         }
-        if (irisApiInstance != null && irisIsInUseMethod != null) {
-            try {
-                Object result = irisIsInUseMethod.invoke(irisApiInstance);
-                return result instanceof Boolean b && b;
-            } catch (Throwable ignored) {
+        try {
+            if (irisApiInstance != null && irisIsInUseMethod != null
+                    && Boolean.TRUE.equals(irisIsInUseMethod.invoke(irisApiInstance))) {
+                return true;
             }
+            return optifineShaderPackLoaded != null && optifineShaderPackLoaded.getBoolean(null);
+        } catch (Throwable ignored) {
+            return false;
         }
-        return false;
     }
 
     private static void initApi(String className) {
@@ -51,6 +53,16 @@ public final class ShaderDetector {
         } catch (Throwable ignored) {
             irisApiInstance = null;
             irisIsInUseMethod = null;
+        }
+    }
+
+    private static void initOptifine() {
+        try {
+            Field field = Class.forName("net.optifine.shaders.Shaders").getDeclaredField("shaderPackLoaded");
+            field.setAccessible(true);
+            optifineShaderPackLoaded = field;
+        } catch (Throwable ignored) {
+            optifineShaderPackLoaded = null;
         }
     }
 }
