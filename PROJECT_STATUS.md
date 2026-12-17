@@ -1,7 +1,7 @@
 # Project Status
 <!-- status-format: 1 -->
 Updated: 2026-12-16
-Summary: 2026.12.6 (colored light rework, frame rate and glow fixes) is released as Beta on CurseForge.
+Summary: 2026.12.7 (OptiFine shader detection, LED bar colors with Shimmer) is released as Beta on CurseForge.
 Spend: none
 
 ## Released
@@ -22,3 +22,5 @@ Spend: none
 ## Colored light
 - [x] 2026.12.6: block light colored with a round falloff and wall shadows, faster with many lights, dimension, stale-wall and Forge 1.19-1.20 glow fixes; checked in a client on NeoForge 1.21.1, NeoForge 26.3 and Forge 1.20.1; no Fabric, 26.1.2, 26.2 or 26.4 client run (w:4)
 - [x] 2026.12.6 live: tag pushed, GitHub prerelease and 21 jars uploaded to CurseForge as Beta (file ids 10368405-10368426) (w:1)
+- [~] 2026.12.7: OptiFine shader packs turn the built-in color off, LED bars have color with Shimmer, block.properties for Complementary; compiled and checked against upstream sources, not tried in a client with OptiFine, Shimmer or a shader pack (w:2)
+- [x] 2026.12.7 live: tag pushed, GitHub prerelease and 21 jars uploaded to CurseForge as Beta (file ids 10370581-10370606) (w:1)
