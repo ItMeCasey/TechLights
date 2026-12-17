@@ -1,52 +1,31 @@
-![Tech Lights Banner](https://raw.githubusercontent.com/ItMeCasey/TechLights/main/branding/banners/banner.png)
+![Tech Lights](https://raw.githubusercontent.com/ItMeCasey/TechLights/main/branding/banners/banner.png)
 
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/bzb7usrTBd) [![Wiki](https://img.shields.io/badge/Wiki-Read-2ea44f)](https://itmecasey.com/wiki/techlights/)
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/bzb7usrTBd) [![Wiki](https://img.shields.io/badge/Wiki-Read-2ea44f)](https://itmecasey.com/wiki/techlights/) [![GitHub](https://img.shields.io/badge/GitHub-Source-181717?logo=github&logoColor=white)](https://github.com/ItMeCasey/TechLights)
 
-**Tech Lights** brings modern, customizable colored lighting to Minecraft in **8 architectural fixture styles** and **13 vibrant colors**, complete with wireless switches, seamless connected LED Light Bars, an RGBA Strip Remote GUI, configurable rotating Hazard Beacons, shader LabPBR support, and a built-in colored lighting shader.
+**Colored lights in eight styles, with wireless switches, animated LED strips and hazard beacons.**
 
-![Light Styles](https://raw.githubusercontent.com/ItMeCasey/TechLights/main/branding/banners/h_styles.png)
-
-![All 8 Light Styles](https://raw.githubusercontent.com/ItMeCasey/TechLights/main/branding/banners/styles.png)
-
-- **Compact Tech Light** — Sleek low-profile 4×4 puck fixture for walls, floors, and ceilings.
-- **LED Light Bar** — Seamless connected strip light with automatic end-cap removal and 6 animated effects (**Solid**, **Strobe**, **Pulse**, **Rainbow Run**, **Chase**, and **Dual-Color Alarm**).
-- **Industrial Bulkhead** — Caged circular fixture built for bunkers, hallways, and engine rooms.
-- **Ceiling Panel** — Full-block recessed studio panel for clean, even room illumination.
-- **Pendant Fixture** — Suspended hanging bar light for workshops, labs, and hangars.
-- **Floodlight** — Directional high-output spotlight fixture for yards and exteriors.
-- **Corner Strip** — Angled cove and edge trim fixture for architectural accents.
-- **Hazard Beacon** — Rotating emitter beacon with configurable **1–4 beams** and **rotation speed (1–10)**.
+Light a base the way you want it: thirteen colors, on any surface, with real colored light on the blocks around them.
 
 ![Features](https://raw.githubusercontent.com/ItMeCasey/TechLights/main/branding/banners/h_features.png)
 
-- **13 Vibrant Colors**: White, Brown, Red, Orange, Gold, Green, Dark Green, Cyan, Dark Blue, Blue, Purple, Magenta, and Pink.
-- **Any Surface Placement**: Mounts on floors, ceilings, and walls, with full waterlogging and redstone support.
-- **Wireless Tech Switches**: Link any number of lights—or entire connected LED Light Bar runs—to a Tech Switch using the **Screwdriver**, toggling all linked lights within the configured radius (`32` blocks by default).
-- **Modern RGBA Strip Remote**: Pair with any **LED Light Bar** to control Power, Color 1, Alarm 2nd Color, Effect, Motion Direction (`Forward` / `Reverse`), Brightness (`1–15`), and Single vs. Connected Run.
-- **In-Game Tech Lights Guide**: Craft a **Screwdriver + Book** (keeps your Screwdriver!) for a 5-chapter interactive manual in-game.
+- **Eight fixtures:** pucks, LED bars, bulkheads, ceiling panels, pendants, floodlights, corner strips and hazard beacons.
+- **LED bars** that join up, with six effects and a remote.
+- **Wireless switches** that control any number of lights.
+- **Built-in colored lighting,** no shader pack needed.
+- **An in-game guide book.**
 
-![Controls & Remote](https://raw.githubusercontent.com/ItMeCasey/TechLights/main/branding/banners/h_controls.png)
+![Compatibility](https://raw.githubusercontent.com/ItMeCasey/TechLights/main/branding/banners/h_compat.png)
 
-| Action | Control |
-|---|---|
-| Toggle Light / Switch | **Right-Click** (empty hand) |
-| Cycle LED Bar Effect | **Shift + Right-Click** LED Light Bar (empty hand) |
-| Switch Screwdriver Mode | **Shift + Right-Click** air with **Screwdriver** (*Connect* / *Disconnect*) |
-| Link / Unlink Light to Switch | **Right-Click** Switch, then **Right-Click** Light with **Screwdriver** |
-| Adjust Brightness (1–15) | **Shift + Right-Click** Light or Switch with **Screwdriver** |
-| Configure Beacon Beams & Speed | **Ctrl + Right-Click** Hazard Beacon with **Screwdriver** |
-| Open LED Strip Remote GUI | **Right-Click** LED Light Bar (or air once paired) with **Strip Remote** |
+- Iris, Complementary and Euphoria Patches
+- Shimmer
+- LabPBR shader packs
 
-![Shaders & Config](https://raw.githubusercontent.com/ItMeCasey/TechLights/main/branding/banners/h_shaders.png)
+![FAQ](https://raw.githubusercontent.com/ItMeCasey/TechLights/main/branding/banners/h_faq.png)
 
-- **Shader Pack Ready**: Includes LabPBR `*_s.png` emissive/specular maps plus Iris, Complementary Reimagined/Unbound, Euphoria Patches, and Shimmer compatibility.
-- **Built-In Colored Lighting Shader**: Tech Lights colors the light on the blocks around it with no other mods or shader packs needed, including round falloff, shadows behind walls, rotating beacon beams and animated LED bar effects. It turns itself off when a shader pack is active.
-- **Want better performance?** The built-in shader is a lightweight stand-in. For big builds with a lot of lights, we recommend a *real* colored lighting shader, which does this work on your graphics card.
-- **Live Config**: Tune `switchRadius`, `fallbackColoredLighting`, `fallbackColorStrength`, `fallbackColorDistance` and `fallbackLightRadius` in `config/techlights.json`, and apply changes live with `/techlights reload`.
+**Do I need shaders?** No. For big builds with a lot of lights, a real colored lighting shader will perform better.
 
-![Loaders & Versions](https://raw.githubusercontent.com/ItMeCasey/TechLights/main/branding/banners/h_versions.png)
+**Can I use it in my modpack?** Yes.
 
-- **Supported Loaders**: **Fabric**, **Forge**, and **NeoForge**
-- **Supported Versions**: **1.19.2, 1.19.4, 1.20.1, 1.21.1, 26.1.2, 26.2, 26.3, 26.4** (Fabric & Forge) and **1.21.1 – 26.4** (NeoForge)
-- **Wiki**: https://itmecasey.com/wiki/techlights/
-- **Source & Issues**: https://github.com/ItMeCasey/TechLights
+![More ItMeCasey mods](https://raw.githubusercontent.com/ItMeCasey/TechLights/main/branding/banners/h_more.png)
+
+<a href="https://www.curseforge.com/minecraft/mc-mods/torches-remastered"><img src="https://raw.githubusercontent.com/ItMeCasey/Torches-Remastered/main/branding/thumbnail/thumbnail.png" alt="Torches Remastered" width="230"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.curseforge.com/minecraft/mc-mods/slab-anything"><img src="https://raw.githubusercontent.com/ItMeCasey/SlabAnything/main/branding/thumbnail/thumbnail.png" alt="Slab Anything" width="230"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.curseforge.com/minecraft/mc-mods/hollow-crust-mining-dimension"><img src="https://raw.githubusercontent.com/ItMeCasey/HollowCrustMiningDimension/main/branding/thumbnail/thumbnail.png" alt="Hollow Crust Mining Dimension" width="230"></a>

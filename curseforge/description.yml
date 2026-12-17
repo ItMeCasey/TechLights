@@ -1,0 +1,35 @@
+folder: TechLights
+name: Tech Lights
+discord: https://discord.gg/bzb7usrTBd
+summary: Colored lights in eight styles, with wireless switches, animated LED strips and hazard beacons.
+intro: 'Light a base the way you want it: thirteen colors, on any surface, with real colored light on the blocks around them.'
+sections:
+- header: features
+  title: Features
+  text: '- **Eight fixtures:** pucks, LED bars, bulkheads, ceiling panels, pendants, floodlights, corner strips and hazard beacons.
+
+    - **LED bars** that join up, with six effects and a remote.
+
+    - **Wireless switches** that control any number of lights.
+
+    - **Built-in colored lighting,** no shader pack needed.
+
+    - **An in-game guide book.**'
+- header: compat
+  title: Compatibility
+  text: '- Iris, Complementary and Euphoria Patches
+
+    - Shimmer
+
+    - LabPBR shader packs'
+faq:
+- - Do I need shaders?
+  - No. For big builds with a lot of lights, a real colored lighting shader will perform better.
+- - Can I use it in my modpack?
+  - Yes.
+series: ItMeCasey
+related:
+- Torches-Remastered
+- SlabAnything
+- HollowCrustMiningDimension
+wiki: https://itmecasey.com/wiki/techlights/
