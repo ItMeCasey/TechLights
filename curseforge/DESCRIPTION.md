@@ -1,6 +1,6 @@
 ![Tech Lights Banner](https://raw.githubusercontent.com/ItMeCasey/TechLights/main/branding/banners/banner.png)
 
-**Tech Lights** brings modern, customizable colored lighting to Minecraft in **8 architectural fixture styles** and **13 vibrant colors**, complete with wireless switches, seamless connected LED Light Bars, an RGBA Strip Remote GUI, configurable rotating Hazard Beacons, shader LabPBR support, and built-in colored surface lighting.
+**Tech Lights** brings modern, customizable colored lighting to Minecraft in **8 architectural fixture styles** and **13 vibrant colors**, complete with wireless switches, seamless connected LED Light Bars, an RGBA Strip Remote GUI, configurable rotating Hazard Beacons, shader LabPBR support, and a built-in colored lighting shader.
 
 ![Light Styles](https://raw.githubusercontent.com/ItMeCasey/TechLights/main/branding/banners/h_styles.png)
 
@@ -38,8 +38,9 @@
 ![Shaders & Config](https://raw.githubusercontent.com/ItMeCasey/TechLights/main/branding/banners/h_shaders.png)
 
 - **Shader Pack Ready**: Includes LabPBR `*_s.png` emissive/specular maps plus Iris, Complementary Reimagined/Unbound, Euphoria Patches, and Shimmer compatibility.
-- **Built-In Colored Lighting**: When no external shader pack is active, Tech Lights projects smooth additive colored light onto surrounding surfaces—including rotating beacon beams and animated LED bar effects.
-- **Live Config**: Tune `switchRadius`, `fallbackColoredLighting`, `fallbackLightRadius`, `fallbackLightIntensity`, `fallbackLightFalloff`, and `fallbackFacingBoost` in `config/techlights.json`, and apply changes live with `/techlights reload`.
+- **Built-In Colored Lighting Shader**: Tech Lights colors the light on the blocks around it with no other mods or shader packs needed, including round falloff, shadows behind walls, rotating beacon beams and animated LED bar effects. It turns itself off when a shader pack is active.
+- **Want better performance?** The built-in shader is a lightweight stand-in. For big builds with a lot of lights, we recommend a *real* colored lighting shader, which does this work on your graphics card.
+- **Live Config**: Tune `switchRadius`, `fallbackColoredLighting`, `fallbackColorStrength`, `fallbackColorDistance` and `fallbackLightRadius` in `config/techlights.json`, and apply changes live with `/techlights reload`.
 
 ![Loaders & Versions](https://raw.githubusercontent.com/ItMeCasey/TechLights/main/branding/banners/h_versions.png)
 
