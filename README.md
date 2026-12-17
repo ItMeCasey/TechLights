@@ -1,5 +1,7 @@
 # Tech Lights
 
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/bzb7usrTBd) [![Wiki](https://img.shields.io/badge/Wiki-Read-2ea44f)](https://itmecasey.com/wiki/techlights/)
+
 ![Tech Lights Banner](https://raw.githubusercontent.com/ItMeCasey/TechLights/main/branding/banners/banner.png)
 
 Tech-styled, customizable colored light blocks in all 13 colors with redstone, wireless switch, and screwdriver brightness controls.
