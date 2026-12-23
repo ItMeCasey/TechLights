@@ -2,6 +2,7 @@ package net.drakma.techlights.neoforge;
 
 import net.drakma.techlights.client.ClientLightRegistry;
 import net.drakma.techlights.client.FallbackLightRenderer;
+import net.drakma.techlights.client.RotateKey;
 import net.drakma.techlights.client.TechBarColorProvider;
 import net.drakma.techlights.client.NeoForgeShowcaseHook;
 import net.drakma.techlights.item.ScrewdriverItem;
@@ -22,6 +23,7 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
 import net.neoforged.neoforge.client.event.RegisterColorHandlersEvent;
+import net.neoforged.neoforge.client.event.RegisterKeyMappingsEvent;
 import net.neoforged.neoforge.client.event.RenderLevelStageEvent;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.common.util.DeferredSoundType;
@@ -49,6 +51,10 @@ public final class NeoForgeVersionInit {
         if (FMLEnvironment.getDist().isClient()) {
             modEventBus.addListener((RegisterColorHandlersEvent.BlockTintSources e) ->
                     e.register(TechBarColorProvider.createSources(), TechLightsRegistries.TECH_BAR.get()));
+            modEventBus.addListener((RegisterKeyMappingsEvent e) -> {
+                e.registerCategory(RotateKey.CATEGORY);
+                e.register(RotateKey.MAPPING);
+            });
             var renderHook = FallbackLightRenderer.legacyRenderHook();
             if (renderHook != null) {
                 NeoForge.EVENT_BUS.addListener((RenderLevelStageEvent.AfterTranslucentBlocks e) ->

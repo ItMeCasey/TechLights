@@ -16,6 +16,8 @@ import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.EntityBlock;
+import net.minecraft.world.level.block.Mirror;
+import net.minecraft.world.level.block.Rotation;
 import net.minecraft.world.level.block.SimpleWaterloggedBlock;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -89,6 +91,20 @@ public abstract class AbstractSwitchBlock extends Block implements SimpleWaterlo
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
         super.createBlockStateDefinition(builder);
         builder.add(ON, DIRECTION, WATERLOGGED);
+    }
+
+    @Override
+    @SuppressWarnings("deprecation")
+    public BlockState rotate(BlockState state, Rotation rotation) {
+        return state.setValue(DIRECTION, TechLightDirection.fromMcDirection(
+                rotation.rotate(state.getValue(DIRECTION).toMcDirection())));
+    }
+
+    @Override
+    @SuppressWarnings("deprecation")
+    public BlockState mirror(BlockState state, Mirror mirror) {
+        return state.setValue(DIRECTION, TechLightDirection.fromMcDirection(
+                mirror.mirror(state.getValue(DIRECTION).toMcDirection())));
     }
 
     @Override

@@ -41,6 +41,8 @@ public interface PlatformBridge {
 
     boolean isControlDown();
 
+    boolean isRotateKeyDown();
+
     static PlatformBridge get() {
         return Holder.INSTANCE;
     }

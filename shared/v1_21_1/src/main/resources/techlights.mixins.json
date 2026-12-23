@@ -3,6 +3,7 @@
   "minVersion": "0.8",
   "package": "net.drakma.techlights.mixin",
   "compatibilityLevel": "JAVA_21",
+  "mixins": ["BarStateMixin"],
   "client": ["BarVariantMixin"],
   "injectors": {
     "defaultRequire": 0

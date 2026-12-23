@@ -1,13 +1,9 @@
 package net.drakma.techlights.neoforge;
 
-import net.drakma.techlights.client.ClientLightRegistry;
-import net.drakma.techlights.client.FallbackLightRenderer;
-import net.drakma.techlights.client.TechBarColorProvider;
 import net.drakma.techlights.item.ScrewdriverItem;
 import net.drakma.techlights.platform.TechLightsRegistries;
 import net.drakma.techlights.platform.V1_21_1VersionBridge;
 import net.drakma.techlights.platform.VersionBridge;
-import net.minecraft.client.Minecraft;
 import net.minecraft.core.BlockPos;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.item.Item;
@@ -18,10 +14,6 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.loading.FMLEnvironment;
-import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
-import net.neoforged.neoforge.client.event.RegisterColorHandlersEvent;
-import net.neoforged.neoforge.client.event.RenderLevelStageEvent;
-import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.common.util.DeferredSoundType;
 
 import java.util.function.BiFunction;
@@ -40,14 +32,7 @@ public final class NeoForgeVersionInit {
 
     public static void initClient(IEventBus modEventBus) {
         if (FMLEnvironment.dist.isClient()) {
-            modEventBus.addListener((RegisterColorHandlersEvent.Block e) ->
-                    e.register(TechBarColorProvider::getColor, TechLightsRegistries.TECH_BAR.get()));
-            NeoForge.EVENT_BUS.addListener((RenderLevelStageEvent e) -> {
-                if (e.getStage() == RenderLevelStageEvent.Stage.AFTER_TRANSLUCENT_BLOCKS) {
-                    FallbackLightRenderer.render(e.getPoseStack(), e.getCamera(), Minecraft.getInstance().renderBuffers().bufferSource());
-                }
-            });
-            NeoForge.EVENT_BUS.addListener((ClientPlayerNetworkEvent.LoggingOut e) -> ClientLightRegistry.clear());
+            NeoForgeClientInit.init(modEventBus);
         }
     }
 

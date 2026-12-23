@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026.12.8
+
+- Placed lights can be turned: hold a Screwdriver, look at the light and press R, or Shift+R for the other way. Works on every style, including LED light bars.
+- The placement ghost now has an arrow showing which way the light points.
+- The rotate key can be changed in Controls.
+- Lights and switches turn with structures that are rotated or mirrored.
+- Fixed: the outline of corner strips and floodlights on ceilings was on the wrong side.
+- Much faster startup and lower memory use on Minecraft 1.19.2 to 1.21.1.
+- Fixed: Forge 1.19.2 to 1.21.1 and NeoForge 1.21.1 dedicated servers crashed on startup.
+- Fixed: none of the crafting recipes worked on Minecraft 1.21.1.
+
 ## 2026.12.7
 
 - Fixed: the built-in colored light drew on top of OptiFine shader packs. It now turns itself off like it does for Iris and Oculus.

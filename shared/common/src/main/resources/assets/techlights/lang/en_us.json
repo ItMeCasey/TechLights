@@ -1,4 +1,7 @@
 {
+  "key.techlights.rotate": "Rotate Light",
+  "key.categories.techlights": "Tech Lights",
+  "key.category.techlights.main": "Tech Lights",
   "block.tech_lights.green_tech_light_north": "Tech Light (Lime)",
   "block.tech_lights.purple_tech_light_south": "Tech Light (Purple)",
   "block.tech_lights.dark_green_tech_light_west": "Tech Light (Dark Green)",

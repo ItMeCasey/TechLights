@@ -1,6 +1,6 @@
 # Project Status
 <!-- status-format: 1 -->
-Updated: 2026-12-16
+Updated: 2026-12-23
 Summary: 2026.12.7 (OptiFine shader detection, LED bar colors with Shimmer) is released as Beta on CurseForge.
 Spend: none
 
@@ -24,3 +24,12 @@ Spend: none
 - [x] 2026.12.6 live: tag pushed, GitHub prerelease and 21 jars uploaded to CurseForge as Beta (file ids 10368405-10368426) (w:1)
 - [~] 2026.12.7: OptiFine shader packs turn the built-in color off, LED bars have color with Shimmer, block.properties for Complementary; compiled and checked against upstream sources, not tried in a client with OptiFine, Shimmer or a shader pack (w:2)
 - [x] 2026.12.7 live: tag pushed, GitHub prerelease and 21 jars uploaded to CurseForge as Beta (file ids 10370581-10370606) (w:1)
+
+## Rotation (issue 1)
+- [x] 2026.12.8: turn placed lights with the Screwdriver and the rotate key, forward arrow on the ghost, rebindable key, structure rotate and mirror, guide book text; all 21 jars built, checked in a client on NeoForge 26.3, key registration also on Fabric 1.20.1 and 26.3 and Forge 26.3 (w:3)
+- [x] 2026.12.8: LED bar state tables worked out on demand on 1.19.2 to 1.21.1; in Fabric, Forge and NeoForge 1.19.2 to 1.21.1 test servers the bar step went from 49-116 s to 2-7 s; 60 saved bars read back identical on Fabric 1.19.2/1.20.1; real FerriteCore checked on NeoForge 1.21.1, Fabric 1.20.1 and installed Forge 1.19.2 and 1.20.1 servers (w:4)
+- [x] 2026.12.8: NeoForge 1.21.1 dedicated server no longer crashes at startup (w:2)
+- [x] 2026.12.8: all 108 recipes load on 1.21.1 (NeoForge and Fabric servers; Forge jar checked by contents) (w:2)
+- [x] 2026.12.8: Forge 1.19.2 to 1.21.1 dedicated servers no longer crash at startup; saved bars identical on Forge 1.19.2/1.20.1 (w:2)
+- [ ] Wiki controls page: rotation while placing and on placed lights, rebindable key; publish with the release (w:1)
+- [ ] 2026.12.8 released (w:1)

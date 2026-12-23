@@ -7,7 +7,9 @@ import net.drakma.techlights.block.TechLightBarBlock;
 import net.drakma.techlights.block.TechLightBlock;
 import net.drakma.techlights.block.entity.SwitchBlockEntity;
 import net.drakma.techlights.block.entity.TechLightBlockEntity;
+import net.drakma.techlights.client.BoundKey;
 import net.drakma.techlights.client.ClientGuiHelper;
+import net.drakma.techlights.client.RotateKey;
 import net.drakma.techlights.core.TechLightColor;
 import net.drakma.techlights.core.TechLightStyle;
 import net.drakma.techlights.core.TechLightsConfig;
@@ -207,6 +209,11 @@ public class TechLightsFabric implements ModInitializer {
         @Override
         public boolean isControlDown() {
             return ClientGuiHelper.isControlDown();
+        }
+
+        @Override
+        public boolean isRotateKeyDown() {
+            return BoundKey.isDown(RotateKey.MAPPING);
         }
     }
 }

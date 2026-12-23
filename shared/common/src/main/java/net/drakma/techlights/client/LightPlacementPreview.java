@@ -1,11 +1,12 @@
 package net.drakma.techlights.client;
 
-import com.mojang.blaze3d.platform.InputConstants;
-import net.drakma.techlights.block.AbstractTechBarBlock;
+import net.drakma.techlights.block.AbstractTechLightBlock;
+import net.drakma.techlights.block.LightOrientation;
 import net.drakma.techlights.block.TechLightHelper;
 import net.drakma.techlights.item.TechLightPlacementItem;
 import net.drakma.techlights.network.PlacementRotationData;
 import net.drakma.techlights.platform.PlatformBridge;
+import net.drakma.techlights.platform.TechLightsRegistries;
 import net.drakma.techlights.platform.VersionBridge;
 import net.minecraft.client.Minecraft;
 import net.minecraft.core.BlockPos;
@@ -24,14 +25,33 @@ public final class LightPlacementPreview {
     private LightPlacementPreview() {
     }
 
-    public record Ghost(BlockPos pos, List<AABB> boxes, AABB tip, int red, int green, int blue) {
+    public record Ghost(BlockPos pos, List<AABB> boxes, Direction face, Direction forward, float height,
+                        int red, int green, int blue) {
         public void draw(Vertex vertex) {
             for (AABB box : boxes) {
                 drawBox(vertex, box, red, green, blue, 112);
             }
-            if (tip != null) {
-                drawBox(vertex, tip, 255, 245, 190, 200);
+            FaceVertex arrow = (x, y, z) -> vertex.add(x, y, z, 255, 245, 190, 230);
+            arrowQuad(arrow, -0.3f, 0.05f, 0.05f, 0.05f);
+            arrowQuad(arrow, 0.05f, 0.17f, 0.32f, 0);
+        }
+
+        /** A flat piece of the arrow, from one half width to another, drawn so it shows from both sides. */
+        private void arrowQuad(FaceVertex vertex, float from, float fromHalf, float to, float toHalf) {
+            float[][] corners = {{from, -fromHalf}, {to, -toHalf}, {to, toHalf}, {from, fromHalf}};
+            for (float[] corner : corners) {
+                arrowPoint(vertex, corner[0], corner[1]);
             }
+            for (int i = corners.length - 1; i >= 0; i--) {
+                arrowPoint(vertex, corners[i][0], corners[i][1]);
+            }
+        }
+
+        private void arrowPoint(FaceVertex vertex, float along, float across) {
+            Direction side = LightOrientation.turn(forward, face, 1);
+            vertex.add(0.5f + forward.getStepX() * along + side.getStepX() * across + face.getStepX() * height,
+                    0.5f + forward.getStepY() * along + side.getStepY() * across + face.getStepY() * height,
+                    0.5f + forward.getStepZ() * along + side.getStepZ() * across + face.getStepZ() * height);
         }
 
         private static void drawBox(Vertex vertex, AABB box, int red, int green, int blue, int alpha) {
@@ -67,7 +87,7 @@ public final class LightPlacementPreview {
 
     public static Ghost capture() {
         Minecraft mc = Minecraft.getInstance();
-        boolean down = VersionBridge.get().isClientKeyDown(InputConstants.KEY_R);
+        boolean down = PlatformBridge.get().isRotateKeyDown();
         boolean rotate = down && !rotationHeld;
         rotationHeld = down;
         if (!mc.mouseHandler.isMouseGrabbed() || !mc.isWindowActive() || mc.player == null || mc.level == null
@@ -75,6 +95,14 @@ public final class LightPlacementPreview {
             return null;
         }
         ItemStack stack = mc.player.getMainHandItem();
+        int step = VersionBridge.get().isClientShiftDown() ? 3 : 1;
+        if (stack.getItem() == TechLightsRegistries.SCREWDRIVER.get()) {
+            if (rotate && mc.hitResult instanceof BlockHitResult hit && hit.getType() == HitResult.Type.BLOCK
+                    && mc.level.getBlockState(hit.getBlockPos()).getBlock() instanceof AbstractTechLightBlock) {
+                PlatformBridge.get().sendPlacementRotation(new PlacementRotationData(step, hit.getBlockPos()));
+            }
+            return null;
+        }
         if (!(stack.getItem() instanceof TechLightPlacementItem)) {
             stack = mc.player.getOffhandItem();
             if (!mc.player.getMainHandItem().isEmpty()) {
@@ -86,7 +114,7 @@ public final class LightPlacementPreview {
         }
         int turns = PlacementRotationData.get(mc.player);
         if (rotate) {
-            turns = Math.floorMod(turns + (VersionBridge.get().isClientShiftDown() ? -1 : 1), 4);
+            turns = (turns + step) % 4;
             var data = new PlacementRotationData(turns);
             data.apply(mc.player);
             PlatformBridge.get().sendPlacementRotation(data);
@@ -105,19 +133,16 @@ public final class LightPlacementPreview {
         }
         var color = light.getColor();
         var shape = state.getShape(mc.level, pos, CollisionContext.of(mc.player));
-        AABB tip = null;
-        if (state.getBlock() instanceof AbstractTechBarBlock) {
-            Direction heading = AbstractTechBarBlock.getLeftDirection(state);
-            if (!state.getValue(AbstractTechBarBlock.REVERSE)) {
-                heading = heading.getOpposite();
-            }
-            var center = shape.bounds().getCenter();
-            double x = center.x + heading.getStepX() * 0.42 + face.getStepX() * 0.075;
-            double y = center.y + heading.getStepY() * 0.42 + face.getStepY() * 0.075;
-            double z = center.z + heading.getStepZ() * 0.42 + face.getStepZ() * 0.075;
-            tip = new AABB(x - 0.035, y - 0.035, z - 0.035, x + 0.035, y + 0.035, z + 0.035);
-        }
-        return new Ghost(pos, shape.toAabbs(), tip,
+        AABB bounds = shape.bounds();
+        double top = switch (face) {
+            case UP -> bounds.maxY - 0.5;
+            case DOWN -> 0.5 - bounds.minY;
+            case SOUTH -> bounds.maxZ - 0.5;
+            case NORTH -> 0.5 - bounds.minZ;
+            case EAST -> bounds.maxX - 0.5;
+            case WEST -> 0.5 - bounds.minX;
+        };
+        return new Ghost(pos, shape.toAabbs(), face, LightOrientation.forward(state), (float) top + 0.02f,
                 72 + color.r() * 183 / 255, 72 + color.g() * 183 / 255, 72 + color.b() * 183 / 255);
     }
 }

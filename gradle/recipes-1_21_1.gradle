@@ -1,0 +1,51 @@
+// The recipes are written for Minecraft 26.x, where an ingredient is a plain string. Minecraft 1.21.1 only reads
+// {"item": ...} or {"tag": ...}, so those builds get converted copies.
+import groovy.json.JsonOutput
+import groovy.json.JsonSlurper
+
+def source = layout.projectDirectory.dir('shared/common/src/main/resources/data/techlights/recipe')
+def generated = layout.buildDirectory.dir('generated/recipes-1_21_1')
+
+def convert
+convert = { value ->
+    if (value instanceof List) {
+        return value.collect { convert(it) }
+    }
+    if (value instanceof String) {
+        return value.startsWith('#') ? [tag: value.substring(1)] : [item: value]
+    }
+    return value
+}
+
+def generate = tasks.register('generateRecipes_1_21_1') {
+    inputs.dir source
+    outputs.dir generated
+    doLast {
+        def target = generated.get().dir('data/techlights/recipe').asFile
+        project.delete(target)
+        target.mkdirs()
+        source.asFile.listFiles().each { file ->
+            def recipe = new JsonSlurper().parse(file, 'UTF-8')
+            if (recipe.ingredients != null) {
+                recipe.ingredients = recipe.ingredients.collect { convert(it) }
+            }
+            if (recipe.key != null) {
+                recipe.key = recipe.key.collectEntries { symbol, value -> [(symbol): convert(value)] }
+            }
+            new File(target, file.name).setText(JsonOutput.prettyPrint(JsonOutput.toJson(recipe)) + '\n', 'UTF-8')
+        }
+    }
+}
+
+subprojects.findAll { it.path.startsWith(':versions:') && it.name.endsWith('-1_21_1') }.each { version ->
+    version.tasks.named('processResources') {
+        dependsOn generate
+        from generated
+        eachFile { details ->
+            if (details.path.startsWith('data/techlights/recipe/') &&
+                    !details.file.toPath().startsWith(generated.get().asFile.toPath())) {
+                details.exclude()
+            }
+        }
+    }
+}

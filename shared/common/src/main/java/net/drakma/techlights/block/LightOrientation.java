@@ -7,6 +7,8 @@ import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
+import java.util.function.UnaryOperator;
+
 /** Quarter turns about the outward normal of the mounting face. */
 public final class LightOrientation {
     public static final IntegerProperty ROLL = IntegerProperty.create("roll", 0, 3);
@@ -25,6 +27,44 @@ public final class LightOrientation {
             return state.setValue(BAR_ROLL, turns % 2).setValue(AbstractTechBarBlock.REVERSE, turns >= 2);
         }
         return state.hasProperty(ROLL) ? state.setValue(ROLL, turns) : state;
+    }
+
+    /** The rotation that {@link #apply} would need to give this state. */
+    public static int turns(BlockState state) {
+        if (state.hasProperty(BAR_ROLL)) {
+            return state.getValue(BAR_ROLL) + (state.getValue(AbstractTechBarBlock.REVERSE) ? 2 : 0);
+        }
+        return state.hasProperty(ROLL) ? state.getValue(ROLL) : 0;
+    }
+
+    /** Where the light points along its mounting face: the effect's travel on a bar, the lens side on the others. */
+    public static Direction forward(BlockState state) {
+        if (state.getBlock() instanceof AbstractTechBarBlock) {
+            Direction left = AbstractTechBarBlock.getLeftDirection(state);
+            return state.getValue(AbstractTechBarBlock.REVERSE) ? left : left.getOpposite();
+        }
+        TechLightDirection direction = state.getValue(AbstractTechLightBlock.DIRECTION);
+        Direction base = switch (direction) {
+            case UP -> Direction.SOUTH;
+            case DOWN -> Direction.NORTH;
+            default -> Direction.UP;
+        };
+        return turn(base, direction.toMcDirection(), roll(state));
+    }
+
+    /** Moves the mounting face and the forward direction together, for rotated and mirrored structures. */
+    static BlockState transform(BlockState state, UnaryOperator<Direction> map) {
+        Direction face = map.apply(state.getValue(AbstractTechLightBlock.DIRECTION).toMcDirection());
+        Direction forward = map.apply(forward(state));
+        BlockState moved = state.setValue(AbstractTechLightBlock.DIRECTION, TechLightDirection.fromMcDirection(face));
+        for (int turns = 0; turns < 4; turns++) {
+            BlockState turned = apply(moved, turns);
+            if (forward(turned) == forward) {
+                return state.getBlock() instanceof AbstractTechBarBlock
+                        ? AbstractTechBarBlock.withMovedConnections(state, turned, map) : turned;
+            }
+        }
+        return moved;
     }
 
     public static Direction turn(Direction direction, Direction face, int turns) {

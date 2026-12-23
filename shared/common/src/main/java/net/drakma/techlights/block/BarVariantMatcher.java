@@ -18,7 +18,7 @@ import java.util.function.Predicate;
  * A much cheaper way to apply the LED bar's blockstate variants, used on Minecraft 1.21.1 and older.
  *
  * <p>The game runs each variant's test against every state of the block. The bar has 2808 variants and
- * 239,616 states, and even walking the states that often takes a long time. This works out each variant's
+ * 479,232 states, and even walking the states that often takes a long time. This works out each variant's
  * states directly, and the mixin hands those to the game in place of the filtered walk.</p>
  */
 public final class BarVariantMatcher {

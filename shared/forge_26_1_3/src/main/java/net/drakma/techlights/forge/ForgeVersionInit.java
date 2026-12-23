@@ -3,6 +3,7 @@ package net.drakma.techlights.forge;
 import com.mojang.blaze3d.vertex.PoseStack;
 import net.drakma.techlights.client.ClientLightRegistry;
 import net.drakma.techlights.client.FallbackLightRenderer;
+import net.drakma.techlights.client.RotateKey;
 import net.drakma.techlights.client.TechBarColorProvider;
 import net.drakma.techlights.network.BeaconControlData;
 import net.drakma.techlights.network.PlacementRotationData;
@@ -15,6 +16,7 @@ import net.drakma.techlights.network.StripControlPayload;
 import net.drakma.techlights.platform.TechLightsRegistries;
 import net.drakma.techlights.platform.V26_xVersionBridge;
 import net.drakma.techlights.platform.VersionBridge;
+import net.minecraft.client.KeyMapping;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -32,6 +34,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.client.event.ClientPlayerNetworkEvent;
 import net.minecraftforge.client.event.RegisterColorHandlersEvent;
+import net.minecraftforge.client.event.RegisterKeyMappingsEvent;
 import net.minecraftforge.client.event.ViewportEvent;
 import net.minecraftforge.common.util.ForgeSoundType;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
@@ -114,6 +117,10 @@ public final class ForgeVersionInit {
         if (FMLEnvironment.dist == Dist.CLIENT) {
             RegisterColorHandlersEvent.Block.BUS.addListener(e ->
                     e.register(TechBarColorProvider.createSources(), TechLightsRegistries.TECH_BAR.get()));
+            RegisterKeyMappingsEvent.BUS.addListener(e -> {
+                KeyMapping.Category.register(RotateKey.CATEGORY_ID);
+                e.register(RotateKey.MAPPING);
+            });
             var renderHook = FallbackLightRenderer.legacyRenderHook();
             if (renderHook != null) {
                 ViewportEvent.ComputeCameraAngles.BUS.addListener(e ->

@@ -18,6 +18,8 @@ import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.EntityBlock;
+import net.minecraft.world.level.block.Mirror;
+import net.minecraft.world.level.block.Rotation;
 import net.minecraft.world.level.block.SimpleWaterloggedBlock;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -122,7 +124,7 @@ public abstract class AbstractTechLightBlock extends Block implements SimpleWate
     private static Map<TechLightDirection, VoxelShape> buildDirectionalShapes(double x1, double y1, double z1, double x2, double y2, double z2) {
         Map<TechLightDirection, VoxelShape> map = new EnumMap<>(TechLightDirection.class);
         map.put(TechLightDirection.UP, box(x1, y1, z1, x2, y2, z2));
-        map.put(TechLightDirection.DOWN, box(x1, 16 - y2, z1, x2, 16 - y1, z2));
+        map.put(TechLightDirection.DOWN, box(x1, 16 - y2, 16 - z2, x2, 16 - y1, 16 - z1));
         map.put(TechLightDirection.NORTH, box(x1, z1, 16 - y2, x2, z2, 16 - y1));
         map.put(TechLightDirection.SOUTH, box(x1, z1, y1, x2, z2, y2));
         map.put(TechLightDirection.EAST, box(y1, z1, x1, y2, z2, x2));
@@ -162,6 +164,18 @@ public abstract class AbstractTechLightBlock extends Block implements SimpleWate
 
     protected IntegerProperty rotationProperty() {
         return LightOrientation.ROLL;
+    }
+
+    @Override
+    @SuppressWarnings("deprecation")
+    public BlockState rotate(BlockState state, Rotation rotation) {
+        return LightOrientation.transform(state, rotation::rotate);
+    }
+
+    @Override
+    @SuppressWarnings("deprecation")
+    public BlockState mirror(BlockState state, Mirror mirror) {
+        return LightOrientation.transform(state, mirror::mirror);
     }
 
     @Override

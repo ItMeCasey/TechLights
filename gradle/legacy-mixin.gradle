@@ -1,4 +1,4 @@
-// Minecraft 1.21.1 and older: registers the mixin that speeds up loading the LED bar.
+// Minecraft 1.21.1 and older: registers the mixins that speed up loading the LED bar.
 // Build with -PnoBarMixin to leave it out, to compare loading times.
 // Declared as an input so that switching the property reruns the resource step.
 tasks.named('processResources') {

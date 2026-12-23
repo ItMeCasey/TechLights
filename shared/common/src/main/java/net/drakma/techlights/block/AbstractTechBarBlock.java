@@ -20,6 +20,8 @@ import net.minecraft.world.level.block.state.properties.EnumProperty;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.phys.BlockHitResult;
 
+import java.util.function.UnaryOperator;
+
 /**
  * LED Light Bar block with connected end-caps and animated visual effects.
  */
@@ -91,6 +93,14 @@ public abstract class AbstractTechBarBlock extends AbstractTechLightBlock {
         Direction left = getLeftDirection(state);
         return state.setValue(CONN_LEFT, connects(state, level.getBlockState(pos.relative(left))))
                 .setValue(CONN_RIGHT, connects(state, level.getBlockState(pos.relative(left.getOpposite()))));
+    }
+
+    /** A bar's left end can become its right end when the bar is moved, so the end caps swap with it. */
+    static BlockState withMovedConnections(BlockState before, BlockState after, UnaryOperator<Direction> map) {
+        if (getLeftDirection(after) == map.apply(getLeftDirection(before))) {
+            return after;
+        }
+        return after.setValue(CONN_LEFT, before.getValue(CONN_RIGHT)).setValue(CONN_RIGHT, before.getValue(CONN_LEFT));
     }
 
     @Override

@@ -9,6 +9,7 @@ import net.drakma.techlights.block.TechLightBlock;
 import net.drakma.techlights.block.entity.SwitchBlockEntity;
 import net.drakma.techlights.block.entity.TechLightBlockEntity;
 import net.drakma.techlights.client.ClientGuiHelper;
+import net.drakma.techlights.client.RotateKey;
 import net.drakma.techlights.client.SurfaceLightCache;
 import net.drakma.techlights.core.TechLightColor;
 import net.drakma.techlights.core.TechLightStyle;
@@ -290,6 +291,11 @@ public class TechLightsNeoForge {
         @Override
         public boolean isControlDown() {
             return ClientGuiHelper.isControlDown();
+        }
+
+        @Override
+        public boolean isRotateKeyDown() {
+            return RotateKey.MAPPING.isDown();
         }
     }
 }

@@ -1,9 +1,5 @@
 package net.drakma.techlights.forge;
 
-import com.mojang.blaze3d.vertex.PoseStack;
-import net.drakma.techlights.client.ClientLightRegistry;
-import net.drakma.techlights.client.FallbackLightRenderer;
-import net.drakma.techlights.client.TechBarColorProvider;
 import net.drakma.techlights.network.BeaconControlData;
 import net.drakma.techlights.network.PlacementRotationData;
 import net.drakma.techlights.network.BeaconControlHandler;
@@ -15,7 +11,6 @@ import net.drakma.techlights.network.StripControlPayload;
 import net.drakma.techlights.platform.TechLightsRegistries;
 import net.drakma.techlights.platform.V1_21_1VersionBridge;
 import net.drakma.techlights.platform.VersionBridge;
-import net.minecraft.client.Minecraft;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -31,11 +26,6 @@ import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraftforge.api.distmarker.Dist;
-import net.minecraftforge.client.event.ClientPlayerNetworkEvent;
-import net.minecraftforge.client.event.RegisterColorHandlersEvent;
-import net.minecraftforge.client.event.RenderLevelStageEvent;
-import net.minecraftforge.common.MinecraftForge;
-import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.common.util.ForgeSoundType;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
@@ -116,14 +106,7 @@ public final class ForgeVersionInit {
 
     public static void initClient() {
         if (FMLEnvironment.dist == Dist.CLIENT) {
-            FMLJavaModLoadingContext.get().getModEventBus().addListener((RegisterColorHandlersEvent.Block e) ->
-                    e.register(TechBarColorProvider::getColor, TechLightsRegistries.TECH_BAR.get()));
-            MinecraftForge.EVENT_BUS.addListener((RenderLevelStageEvent e) -> {
-                if (e.getStage() == RenderLevelStageEvent.Stage.AFTER_TRANSLUCENT_BLOCKS) {
-                    FallbackLightRenderer.render(new PoseStack(), e.getCamera(), Minecraft.getInstance().renderBuffers().bufferSource());
-                }
-            });
-            MinecraftForge.EVENT_BUS.addListener((ClientPlayerNetworkEvent.LoggingOut e) -> ClientLightRegistry.clear());
+            ForgeClientInit.init();
         }
     }
 
