@@ -31,5 +31,6 @@ Spend: none
 - [x] 2026.12.8: NeoForge 1.21.1 dedicated server no longer crashes at startup (w:2)
 - [x] 2026.12.8: all 108 recipes load on 1.21.1 (NeoForge and Fabric servers; Forge jar checked by contents) (w:2)
 - [x] 2026.12.8: Forge 1.19.2 to 1.21.1 dedicated servers no longer crash at startup; saved bars identical on Forge 1.19.2/1.20.1 (w:2)
-- [ ] Wiki controls page: rotation while placing and on placed lights, rebindable key; publish with the release (w:1)
-- [ ] 2026.12.8 released (w:1)
+- [x] Wiki controls page: rotation while placing and on placed lights, rebindable key; live (w:1)
+- [x] 2026.12.8 released: GitHub release (Latest) and 21 CurseForge uploads as Release; issue 1 answered (w:1)
+- [ ] 2026.12.8 files approved and listed on CurseForge (w:1)
