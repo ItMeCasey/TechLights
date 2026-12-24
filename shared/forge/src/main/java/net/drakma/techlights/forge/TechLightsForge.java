@@ -153,7 +153,7 @@ public class TechLightsForge {
 
         ForgeVersionInit.registerAll(context, SOUNDS, BLOCKS, ITEMS, BLOCK_ENTITIES);
         ForgeVersionInit.initNetworking();
-        ForgeVersionInit.initClient();
+        ForgeVersionInit.initClient(context);
     }
 
     private static final class ForgePlatformBridge implements PlatformBridge {

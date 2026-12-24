@@ -331,5 +331,6 @@
   "item.techlights.tech_beacon_pink": "Pink Hazard Beacon",
   "block.techlights.tech_bar": "LED Light Bar",
   "item.techlights.tech_bar": "LED Light Bar",
-  "item.techlights.lighting_guide": "Tech Lights Guide"
+  "item.techlights.lighting_guide": "Tech Lights Guide",
+  "tag.item.techlights.techlights": "Tech Lights"
 }

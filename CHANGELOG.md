@@ -1,9 +1,12 @@
 # Changelog
 
-## Unreleased
+## 2026.12.9 (every build except fabric-1.21.1 and neoforge-1.21.1)
 
 - Much lower memory use on Minecraft 26.1.2 to 26.4: the LED Light Bar had 479,232 block states and now has 19,968. Bars already placed keep their color, effect and direction.
 - On those versions a bar's effect is part of its block entity data, so `/setblock` and `/fill` set it with `techlights:tech_bar[color=cyan]{effect:"pulse"}`. `[effect=pulse]` and `[conn_left=true]` no longer work there.
+- Fixed: on Minecraft 1.19.2, 1.19.4 and 1.20.1, the recipes that recolor a light did not work.
+- On Forge 26.1.2 and later, the mod's messages use Forge's current network registration.
+- Replaced calls that Forge has deprecated.
 
 ## 2026.12.8
 

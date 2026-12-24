@@ -73,6 +73,6 @@ public abstract class AbstractLegacyVersionBridge implements VersionBridge {
     }
 
     protected static ResourceLocation id(String namespace, String path) {
-        return new ResourceLocation(namespace, path);
+        return ResourceLocation.tryBuild(namespace, path);
     }
 }

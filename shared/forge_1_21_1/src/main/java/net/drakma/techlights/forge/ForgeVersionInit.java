@@ -104,9 +104,9 @@ public final class ForgeVersionInit {
         }
     }
 
-    public static void initClient() {
+    public static void initClient(FMLJavaModLoadingContext context) {
         if (FMLEnvironment.dist == Dist.CLIENT) {
-            ForgeClientInit.init();
+            ForgeClientInit.init(context);
         }
     }
 

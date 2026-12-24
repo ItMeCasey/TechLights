@@ -70,7 +70,7 @@ public final class ForgeVersionInit {
 
     public static void initNetworking() {
         channel = NetworkRegistry.newSimpleChannel(
-                new ResourceLocation(TechLightsRegistries.MOD_ID, "main"),
+                ResourceLocation.tryBuild(TechLightsRegistries.MOD_ID, "main"),
                 () -> "1",
                 "1"::equals,
                 "1"::equals
@@ -139,16 +139,16 @@ public final class ForgeVersionInit {
     }
 
     @SuppressWarnings("removal")
-    public static void initClient() {
+    public static void initClient(FMLJavaModLoadingContext context) {
         if (FMLEnvironment.dist == Dist.CLIENT) {
-            ForgeClientInit.init();
+            ForgeClientInit.init(context);
         }
     }
 
     @SuppressWarnings("removal")
     public static void registerCreativeTab(FMLJavaModLoadingContext context, String path, Supplier<ItemStack> icon, Consumer<Consumer<ItemLike>> items) {
         context.getModEventBus().addListener((CreativeModeTabEvent.Register e) ->
-                e.registerCreativeModeTab(new ResourceLocation(TechLightsRegistries.MOD_ID, path), builder ->
+                e.registerCreativeModeTab(ResourceLocation.tryBuild(TechLightsRegistries.MOD_ID, path), builder ->
                         builder.title(Component.translatable("item_group.techlights." + path))
                                 .icon(icon)
                                 .displayItems((params, output) -> items.accept(output::accept))));

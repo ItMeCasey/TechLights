@@ -57,38 +57,28 @@ public final class ForgeVersionInit {
     public static void initNetworking() {
         channel = ChannelBuilder.named(Identifier.fromNamespaceAndPath(TechLightsRegistries.MOD_ID, "main"))
                 .networkProtocolVersion(1)
-                .simpleChannel();
-        channel.messageBuilder(StripControlPayload.class, 0)
-                .encoder((p, buf) -> StripControlPayload.STREAM_CODEC.encode(buf, p))
-                .decoder(StripControlPayload.STREAM_CODEC::decode)
-                .consumerMainThread((p, ctx) -> {
+                .simpleChannel()
+                .play()
+                .serverbound()
+                .addMain(StripControlPayload.class, StripControlPayload.STREAM_CODEC.cast(), (p, ctx) -> {
                     ServerPlayer sp = ctx.getSender();
                     if (sp != null) {
                         StripControlHandler.handle(sp, p.data());
                     }
                 })
-                .add();
-        channel.messageBuilder(BeaconControlPayload.class, 1)
-                .encoder((p, buf) -> BeaconControlPayload.STREAM_CODEC.encode(buf, p))
-                .decoder(BeaconControlPayload.STREAM_CODEC::decode)
-                .consumerMainThread((p, ctx) -> {
+                .addMain(BeaconControlPayload.class, BeaconControlPayload.STREAM_CODEC.cast(), (p, ctx) -> {
                     ServerPlayer sp = ctx.getSender();
                     if (sp != null) {
                         BeaconControlHandler.handle(sp, p.data());
                     }
                 })
-                .add();
-
-        channel.messageBuilder(PlacementRotationPayload.class, 2)
-                .encoder((p, buf) -> PlacementRotationPayload.STREAM_CODEC.encode(buf, p))
-                .decoder(PlacementRotationPayload.STREAM_CODEC::decode)
-                .consumerMainThread((p, ctx) -> {
+                .addMain(PlacementRotationPayload.class, PlacementRotationPayload.STREAM_CODEC.cast(), (p, ctx) -> {
                     ServerPlayer sp = ctx.getSender();
                     if (sp != null) {
                         p.data().apply(sp);
                     }
                 })
-                .add();
+                .build();
     }
 
     public static void sendToServer(StripControlData payload) {
@@ -109,7 +99,7 @@ public final class ForgeVersionInit {
         }
     }
 
-    public static void initClient() {
+    public static void initClient(FMLJavaModLoadingContext context) {
         if (FMLEnvironment.dist == Dist.CLIENT) {
             RegisterColorHandlersEvent.Block.BUS.addListener(e ->
                     e.register(TechBarColorProvider.createSources(), TechLightsRegistries.TECH_BAR.get()));
