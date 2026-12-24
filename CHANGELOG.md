@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.9 (fabric-1.19.2, fabric-1.19.4, fabric-1.20.1, forge-1.19.2, forge-1.19.4, forge-1.20.1)
+
+- Fixed: the recipes that recolor a light did not work.
+
 ## 2026.12.8
 
 - Placed lights can be turned: hold a Screwdriver, look at the light and press R, or Shift+R for the other way. Works on every style, including LED light bars.

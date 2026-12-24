@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "techlights:tech_light_brown",
+    "techlights:tech_light_orange",
+    "techlights:tech_light_cyan",
+    "techlights:tech_light_gold",
+    "techlights:tech_light_green",
+    "techlights:tech_light_blue",
+    "techlights:tech_light",
+    "techlights:tech_light_pink",
+    "techlights:tech_light_magenta",
+    "techlights:tech_light_dark_green",
+    "techlights:tech_light_dark_blue",
+    "techlights:tech_light_purple",
+    "techlights:tech_light_red"
+  ]
+}
