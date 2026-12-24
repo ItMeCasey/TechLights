@@ -1,7 +1,7 @@
 # Project Status
 <!-- status-format: 1 -->
 Updated: 2026-12-24
-Summary: 2026.12.7 (OptiFine shader detection, LED bar colors with Shimmer) is released as Beta on CurseForge.
+Summary: 2026.12.9 (LED bar memory use on 26.x, recolor recipes on 1.19.2 to 1.20.1, Forge 26.2 server crash) is released on GitHub and CurseForge.
 Spend: none
 
 ## Released
@@ -33,7 +33,8 @@ Spend: none
 - [x] 2026.12.8: Forge 1.19.2 to 1.21.1 dedicated servers no longer crash at startup; saved bars identical on Forge 1.19.2/1.20.1 (w:2)
 - [x] LED bar on 26.x: effect in the block entity, end caps worked out while drawing, 479,232 states to 19,968; 573 MB to 367 MB in the same client scene on Forge 26.1.2; bars from a 2026.12.8 world right on server and client in all 12 builds; pictures identical to 2026.12.8 on Forge 26.1.2 (w:4)
 - [x] gate-fixes merged: Forge 26.2 on 65.1.10 (65.1.7 crashes servers), recolor recipes on 1.19.2 to 1.20.1, deprecated Forge calls; server start and client join checked on Forge 26.2 (w:2)
-- [ ] Release 2026.12.9: every build except Fabric and NeoForge 1.21.1 (w:1)
+- [x] 2026.12.9 released: GitHub release (Latest) and 19 CurseForge uploads as Release; Fabric and NeoForge 1.21.1 stay at 2026.12.8 (w:1)
+- [ ] 2026.12.9 files approved and listed on CurseForge (w:1)
 - [x] Wiki controls page: rotation while placing and on placed lights, rebindable key; live (w:1)
 - [x] 2026.12.8 released: GitHub release (Latest) and 21 CurseForge uploads as Release; issue 1 answered (w:1)
 - [x] 2026.12.8 files approved and listed on CurseForge (w:1)
