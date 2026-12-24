@@ -12,6 +12,7 @@ import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.ScheduledTickAccess;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.level.redstone.Orientation;
 import net.minecraft.world.phys.BlockHitResult;
@@ -24,6 +25,11 @@ public class TechLightBarBlock extends AbstractTechBarBlock {
 
     public TechLightBarBlock(Properties properties) {
         super(properties);
+    }
+
+    /** This game keeps every state in memory: the effect is in the block entity and the end caps follow from the neighbors. */
+    @Override
+    protected void addLookProperties(StateDefinition.Builder<Block, BlockState> builder) {
     }
 
     @Override
@@ -52,8 +58,7 @@ public class TechLightBarBlock extends AbstractTechBarBlock {
         if (state.getValue(WATERLOGGED)) {
             scheduledTickAccess.scheduleTick(pos, Fluids.WATER, Fluids.WATER.getTickDelay(level));
         }
-        BlockState updated = AbstractTechBarBlock.withUpdatedConnections(level, pos, state);
-        return super.updateShape(updated, level, scheduledTickAccess, pos, direction, neighborPos, neighborState, random);
+        return super.updateShape(state, level, scheduledTickAccess, pos, direction, neighborPos, neighborState, random);
     }
 
     @Override

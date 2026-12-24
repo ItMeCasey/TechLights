@@ -1,5 +1,6 @@
 package net.drakma.techlights.block;
 
+import net.drakma.techlights.block.entity.AbstractTechLightBlockEntity;
 import net.drakma.techlights.core.TechLightColor;
 import net.drakma.techlights.core.TechLightStyle;
 import net.drakma.techlights.platform.TechLightsRegistries;
@@ -12,6 +13,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
@@ -43,22 +45,42 @@ public abstract class AbstractTechBarBlock extends AbstractTechLightBlock {
 
     @Override
     protected void registerDefaultBlockState() {
-        this.registerDefaultState(this.stateDefinition.any()
+        BlockState state = this.stateDefinition.any()
                 .setValue(ON, false)
                 .setValue(DIRECTION, TechLightDirection.UP)
                 .setValue(MAX_LUM, 15)
                 .setValue(WATERLOGGED, false)
                 .setValue(COLOR, TechLightColorProperty.WHITE)
-                .setValue(EFFECT, LedEffectProperty.SOLID)
-                .setValue(CONN_LEFT, false)
-                .setValue(CONN_RIGHT, false)
-                .setValue(REVERSE, false));
+                .setValue(REVERSE, false);
+        this.registerDefaultState(withEffect(withConnections(state, false, false), LedEffectProperty.SOLID));
+    }
+
+    /** 26.x keeps the effect in the block entity and works the connections out when it draws; both are left alone there. */
+    private static BlockState withConnections(BlockState state, boolean left, boolean right) {
+        return state.hasProperty(CONN_LEFT) ? state.setValue(CONN_LEFT, left).setValue(CONN_RIGHT, right) : state;
+    }
+
+    public static BlockState withEffect(BlockState state, LedEffectProperty effect) {
+        return state.hasProperty(EFFECT) ? state.setValue(EFFECT, effect) : state;
+    }
+
+    public static LedEffectProperty effect(BlockState state, BlockEntity blockEntity) {
+        if (state.hasProperty(EFFECT)) {
+            return state.getValue(EFFECT);
+        }
+        return blockEntity instanceof AbstractTechLightBlockEntity light ? light.getEffect() : LedEffectProperty.SOLID;
     }
 
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
         super.createBlockStateDefinition(builder);
-        builder.add(COLOR, EFFECT, CONN_LEFT, CONN_RIGHT, REVERSE);
+        builder.add(COLOR, REVERSE);
+        addLookProperties(builder);
+    }
+
+    /** Only for drawing. Together they make 24 times as many states. */
+    protected void addLookProperties(StateDefinition.Builder<Block, BlockState> builder) {
+        builder.add(EFFECT, CONN_LEFT, CONN_RIGHT);
     }
 
     @Override
@@ -87,17 +109,17 @@ public abstract class AbstractTechBarBlock extends AbstractTechLightBlock {
     }
 
     public static BlockState withUpdatedConnections(LevelReader level, BlockPos pos, BlockState state) {
-        if (!(state.getBlock() instanceof AbstractTechBarBlock)) {
+        if (!(state.getBlock() instanceof AbstractTechBarBlock) || !state.hasProperty(CONN_LEFT)) {
             return state;
         }
         Direction left = getLeftDirection(state);
-        return state.setValue(CONN_LEFT, connects(state, level.getBlockState(pos.relative(left))))
-                .setValue(CONN_RIGHT, connects(state, level.getBlockState(pos.relative(left.getOpposite()))));
+        return withConnections(state, connects(state, level.getBlockState(pos.relative(left))),
+                connects(state, level.getBlockState(pos.relative(left.getOpposite()))));
     }
 
     /** A bar's left end can become its right end when the bar is moved, so the end caps swap with it. */
     static BlockState withMovedConnections(BlockState before, BlockState after, UnaryOperator<Direction> map) {
-        if (getLeftDirection(after) == map.apply(getLeftDirection(before))) {
+        if (!after.hasProperty(CONN_LEFT) || getLeftDirection(after) == map.apply(getLeftDirection(before))) {
             return after;
         }
         return after.setValue(CONN_LEFT, before.getValue(CONN_RIGHT)).setValue(CONN_RIGHT, before.getValue(CONN_LEFT));
@@ -112,8 +134,13 @@ public abstract class AbstractTechBarBlock extends AbstractTechLightBlock {
         }
         if (player.isShiftKeyDown()) {
             if (!level.isClientSide()) {
-                LedEffectProperty next = state.getValue(EFFECT).next();
-                level.setBlock(pos, state.setValue(EFFECT, next), 3);
+                BlockEntity blockEntity = level.getBlockEntity(pos);
+                LedEffectProperty next = effect(state, blockEntity).next();
+                if (state.hasProperty(EFFECT)) {
+                    level.setBlock(pos, withEffect(state, next), 3);
+                } else if (blockEntity instanceof AbstractTechLightBlockEntity light) {
+                    light.applyEffect(next);
+                }
                 TechLightHelper.sendActionBar(player, "§7Effect: §b" + next.displayName());
             }
             return InteractionResult.SUCCESS;

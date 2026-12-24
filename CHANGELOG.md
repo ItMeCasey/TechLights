@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Much lower memory use on Minecraft 26.1.2 to 26.4: the LED Light Bar had 479,232 block states and now has 19,968. Bars already placed keep their color, effect and direction.
+- On those versions a bar's effect is part of its block entity data, so `/setblock` and `/fill` set it with `techlights:tech_bar[color=cyan]{effect:"pulse"}`. `[effect=pulse]` and `[conn_left=true]` no longer work there.
+
 ## 2026.12.8
 
 - Placed lights can be turned: hold a Screwdriver, look at the light and press R, or Shift+R for the other way. Works on every style, including LED light bars.

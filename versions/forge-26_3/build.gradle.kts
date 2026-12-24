@@ -34,4 +34,4 @@ dependencies {
     implementation(minecraft.dependency("net.minecraftforge:forge:${property("mc_26_3_forge")}"))
 }
 
-apply(from = rootProject.file("gradle/glow-mixin.gradle"))
+apply(from = rootProject.file("gradle/mixins-26.gradle"))

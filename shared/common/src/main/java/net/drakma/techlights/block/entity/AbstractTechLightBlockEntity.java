@@ -1,5 +1,6 @@
 package net.drakma.techlights.block.entity;
 
+import net.drakma.techlights.block.LedEffectProperty;
 import net.drakma.techlights.client.ClientLightRegistry;
 import net.drakma.techlights.core.TechLightColor;
 import net.drakma.techlights.platform.TechLightsRegistries;
@@ -19,12 +20,15 @@ public abstract class AbstractTechLightBlockEntity extends BlockEntity {
     public static final String TAG_REVERSE_DIR = "reverse_dir";
     public static final String TAG_BEAM_COUNT = "beam_count";
     public static final String TAG_BEACON_SPEED = "beacon_speed";
+    public static final String TAG_EFFECT = "effect";
     private String switchId = "";
     private boolean wasPowered = false;
     private int alarmColor2Ordinal = TechLightColor.ORANGE.ordinal();
     private boolean reverseDir = false;
     private int beamCount = 2;
     private int beaconSpeed = 4;
+    /** Used on 26.x only; older versions have it in the block state. */
+    private LedEffectProperty effect = LedEffectProperty.SOLID;
 
     protected AbstractTechLightBlockEntity(BlockPos pos, BlockState state) {
         super(TechLightsRegistries.TECH_LIGHT_BLOCK_ENTITY.get(), pos, state);
@@ -71,6 +75,28 @@ public abstract class AbstractTechLightBlockEntity extends BlockEntity {
         this.reverseDir = reverseDir;
     }
 
+    public LedEffectProperty getEffect() {
+        return effect;
+    }
+
+    public void setEffect(LedEffectProperty effect) {
+        this.effect = effect;
+    }
+
+    public void setEffect(String name) {
+        this.effect = LedEffectProperty.SOLID;
+        for (LedEffectProperty value : LedEffectProperty.values()) {
+            if (value.getSerializedName().equals(name)) {
+                this.effect = value;
+            }
+        }
+    }
+
+    public void applyEffect(LedEffectProperty effect) {
+        setEffect(effect);
+        applyStripOptions(alarmColor2Ordinal, reverseDir);
+    }
+
     public int getBeamCount() {
         return beamCount;
     }
@@ -96,7 +122,7 @@ public abstract class AbstractTechLightBlockEntity extends BlockEntity {
             if (!level.isClientSide()) {
                 level.sendBlockUpdated(worldPosition, state, state, 3);
             } else {
-                ClientLightRegistry.update(level, worldPosition, state, TechLightColor.values()[this.alarmColor2Ordinal], this.reverseDir, this.beamCount, this.beaconSpeed);
+                ClientLightRegistry.update(level, worldPosition, state, TechLightColor.values()[this.alarmColor2Ordinal], this.reverseDir, this.beamCount, this.beaconSpeed, this.effect);
             }
         }
     }
@@ -110,7 +136,7 @@ public abstract class AbstractTechLightBlockEntity extends BlockEntity {
             if (!level.isClientSide()) {
                 level.sendBlockUpdated(worldPosition, state, state, 3);
             } else {
-                ClientLightRegistry.update(level, worldPosition, state, TechLightColor.values()[this.alarmColor2Ordinal], this.reverseDir, this.beamCount, this.beaconSpeed);
+                ClientLightRegistry.update(level, worldPosition, state, TechLightColor.values()[this.alarmColor2Ordinal], this.reverseDir, this.beamCount, this.beaconSpeed, this.effect);
             }
         }
     }
@@ -119,7 +145,7 @@ public abstract class AbstractTechLightBlockEntity extends BlockEntity {
     public void setLevel(Level level) {
         super.setLevel(level);
         if (level != null && level.isClientSide()) {
-            ClientLightRegistry.update(level, worldPosition, getBlockState(), TechLightColor.values()[alarmColor2Ordinal], reverseDir, beamCount, beaconSpeed);
+            ClientLightRegistry.update(level, worldPosition, getBlockState(), TechLightColor.values()[alarmColor2Ordinal], reverseDir, beamCount, beaconSpeed, effect);
         }
     }
 
@@ -127,7 +153,7 @@ public abstract class AbstractTechLightBlockEntity extends BlockEntity {
     public void setBlockState(BlockState state) {
         super.setBlockState(state);
         if (level != null && level.isClientSide()) {
-            ClientLightRegistry.update(level, worldPosition, state, TechLightColor.values()[alarmColor2Ordinal], reverseDir, beamCount, beaconSpeed);
+            ClientLightRegistry.update(level, worldPosition, state, TechLightColor.values()[alarmColor2Ordinal], reverseDir, beamCount, beaconSpeed, effect);
         }
     }
 

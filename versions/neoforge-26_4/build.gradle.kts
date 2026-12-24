@@ -51,4 +51,4 @@ tasks.processResources {
     }
 }
 
-apply(from = rootProject.file("gradle/glow-mixin.gradle"))
+apply(from = rootProject.file("gradle/mixins-26.gradle"))

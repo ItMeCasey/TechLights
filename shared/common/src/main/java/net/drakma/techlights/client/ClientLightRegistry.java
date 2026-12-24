@@ -1,6 +1,7 @@
 package net.drakma.techlights.client;
 
 import net.drakma.techlights.block.AbstractTechBarBlock;
+import net.drakma.techlights.block.LedEffectProperty;
 import net.drakma.techlights.block.LightOrientation;
 import net.drakma.techlights.block.AbstractTechLightBlock;
 import net.drakma.techlights.block.TechLightDirection;
@@ -47,7 +48,7 @@ public final class ClientLightRegistry {
     private ClientLightRegistry() {
     }
 
-    public static void update(Level level, BlockPos pos, BlockState state, TechLightColor alarmColor2, boolean reverseDir, int beamCount, int beaconSpeed) {
+    public static void update(Level level, BlockPos pos, BlockState state, TechLightColor alarmColor2, boolean reverseDir, int beamCount, int beaconSpeed, LedEffectProperty blockEntityEffect) {
         if (!(state.getBlock() instanceof AbstractTechLightBlock lightBlock)) {
             of(level).remove(pos);
             return;
@@ -64,9 +65,8 @@ public final class ClientLightRegistry {
         TechLightDirection dir = state.hasProperty(AbstractTechLightBlock.DIRECTION)
                 ? state.getValue(AbstractTechLightBlock.DIRECTION)
                 : TechLightDirection.UP;
-        LedStripEffect effect = state.hasProperty(AbstractTechBarBlock.EFFECT)
-                ? state.getValue(AbstractTechBarBlock.EFFECT).toCore()
-                : LedStripEffect.SOLID;
+        LedStripEffect effect = (state.hasProperty(AbstractTechBarBlock.EFFECT)
+                ? state.getValue(AbstractTechBarBlock.EFFECT) : blockEntityEffect).toCore();
         TechLightColor color = state.hasProperty(AbstractTechBarBlock.COLOR)
                 ? state.getValue(AbstractTechBarBlock.COLOR).toCore()
                 : lightBlock.getColor();

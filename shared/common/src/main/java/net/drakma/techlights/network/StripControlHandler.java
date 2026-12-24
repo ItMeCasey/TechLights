@@ -57,11 +57,11 @@ public final class StripControlHandler {
             BlockState nextState = oldState
                     .setValue(AbstractTechLightBlock.ON, payload.powerOn())
                     .setValue(AbstractTechBarBlock.COLOR, targetColor)
-                    .setValue(AbstractTechBarBlock.EFFECT, targetEffect)
                     .setValue(AbstractTechLightBlock.MAX_LUM, targetLum)
                     .setValue(AbstractTechBarBlock.REVERSE, payload.reverseDir());
-            level.setBlock(pos, nextState, 3);
+            level.setBlock(pos, AbstractTechBarBlock.withEffect(nextState, targetEffect), 3);
             if (level.getBlockEntity(pos) instanceof AbstractTechLightBlockEntity lightBe) {
+                lightBe.setEffect(targetEffect);
                 lightBe.applyStripOptions(payload.alarmColor2Ordinal(), payload.reverseDir());
             }
         }

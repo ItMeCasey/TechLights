@@ -93,7 +93,7 @@ public abstract class AbstractStripRemoteItem extends Item {
                 state.getValue(AbstractTechLightBlock.ON),
                 state.getValue(AbstractTechBarBlock.COLOR).ordinal(),
                 alarm2,
-                state.getValue(AbstractTechBarBlock.EFFECT).ordinal(),
+                AbstractTechBarBlock.effect(state, level.getBlockEntity(pos)).ordinal(),
                 state.getValue(AbstractTechLightBlock.MAX_LUM),
                 reverse
         );

@@ -36,4 +36,4 @@ dependencies {
     implementation("net.fabricmc.fabric-api:fabric-api:${property("mc_26_3_fabric_api")}")
 }
 
-apply(from = rootProject.file("gradle/glow-mixin.gradle"))
+apply(from = rootProject.file("gradle/mixins-26.gradle"))

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Writes blockstates/tech_bar.json and the two end cap models.
 
-The bar stays multipart: vanilla tests every `variants` key against every one of the
-block's 239,616 states, which took about a minute with the 2808 keys this replaces.
+The bar stays multipart: vanilla tests every `variants` key against every state it
+reads the file with (the 14,976 in BarLooks), and there would be 2808 keys.
 Each part adds load time, so keep the number of parts low.
 
 26.x only. Minecraft 1.21.1 and older bake every part again for every state, which runs out of

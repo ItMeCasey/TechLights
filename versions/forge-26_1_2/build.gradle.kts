@@ -33,4 +33,4 @@ dependencies {
     implementation(minecraft.dependency("net.minecraftforge:forge:${property("mc_26_1_2_forge")}"))
 }
 
-
+apply(from = rootProject.file("gradle/mixins-26.gradle"))

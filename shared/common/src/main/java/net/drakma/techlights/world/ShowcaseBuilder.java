@@ -98,9 +98,12 @@ public final class ShowcaseBuilder {
                     .setValue(AbstractTechLightBlock.ON, true)
                     .setValue(AbstractTechLightBlock.MAX_LUM, 15)
                     .setValue(AbstractTechLightBlock.DIRECTION, TechLightDirection.WEST)
-                    .setValue(AbstractTechBarBlock.COLOR, TechLightColorProperty.CYAN)
-                    .setValue(AbstractTechBarBlock.EFFECT, effects[i]);
-            level.setBlock(new BlockPos(effWallX, oy + 2, z), barState, 3);
+                    .setValue(AbstractTechBarBlock.COLOR, TechLightColorProperty.CYAN);
+            BlockPos barPos = new BlockPos(effWallX, oy + 2, z);
+            level.setBlock(barPos, AbstractTechBarBlock.withEffect(barState, effects[i]), 3);
+            if (level.getBlockEntity(barPos) instanceof AbstractTechLightBlockEntity lightBe) {
+                lightBe.applyEffect(effects[i]);
+            }
         }
 
         // 4. Pre-linked Tech Switch + 5 linked lights along the west wall

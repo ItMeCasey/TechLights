@@ -1,0 +1,28 @@
+// Minecraft 26.x: registers the mixins of the LED bar and, from 26.2, of the colored light, and adds the bar model of this loader.
+def configs = ['techlights.bar.mixins.json']
+if (!project.name.endsWith('-26_1_2')) {
+    configs += 'techlights.glow.mixins.json'
+    sourceSets.main.resources.srcDir(rootProject.file('shared/v26_2_plus/src/main/resources'))
+}
+// Forge passed models its own data object until 26.4, which hands them the level like NeoForge does.
+def model = project.name.startsWith('fabric-') ? 'fabric'
+        : project.name.startsWith('forge-') && !project.name.endsWith('-26_4') ? 'forge' : 'level'
+sourceSets.main.java.srcDir(rootProject.file("shared/bar_model_${model}/src/main/java"))
+
+if (project.name.startsWith('fabric-')) {
+    tasks.named('processResources') {
+        filesMatching('fabric.mod.json') {
+            filter { line -> line.replaceFirst(/^(\s*)"depends"/, '$1"mixins": [' + configs.collect { "\"${it}\"" }.join(', ') + '],\n$1"depends"') }
+        }
+    }
+} else if (project.name.startsWith('neoforge-')) {
+    tasks.named('processResources') {
+        filesMatching('META-INF/neoforge.mods.toml') {
+            filter { line -> line.startsWith('[[mods]]') ? configs.collect { "[[mixins]]\nconfig=\"${it}\"\n" }.join('') + line : line }
+        }
+    }
+} else {
+    tasks.named('jar') {
+        manifest.attributes('MixinConfigs': configs.join(','))
+    }
+}

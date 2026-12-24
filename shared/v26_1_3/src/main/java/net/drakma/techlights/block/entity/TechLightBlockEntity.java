@@ -18,6 +18,7 @@ public class TechLightBlockEntity extends AbstractV26TechLightBlockEntity {
         tag.putBoolean(TAG_REVERSE_DIR, isReverseDir());
         tag.putInt(TAG_BEAM_COUNT, getBeamCount());
         tag.putInt(TAG_BEACON_SPEED, getBeaconSpeed());
+        tag.putString(TAG_EFFECT, getEffect().getSerializedName());
         return tag;
     }
 }
