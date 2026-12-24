@@ -25,4 +25,8 @@ if (project.name.startsWith('fabric-')) {
     tasks.named('jar') {
         manifest.attributes('MixinConfigs': configs.join(','))
     }
+    // A game started from Gradle runs the classes, not the jar, and does not see the manifest.
+    minecraft.runs.configureEach { run ->
+        configs.each { run.args "--mixin.config=${it}" }
+    }
 }
