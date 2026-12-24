@@ -71,7 +71,7 @@ public final class ForgeVersionInit {
 
     public static void initNetworking() {
         channel = NetworkRegistry.newSimpleChannel(
-                new ResourceLocation(TechLightsRegistries.MOD_ID, "main"),
+                ResourceLocation.tryBuild(TechLightsRegistries.MOD_ID, "main"),
                 () -> "1",
                 "1"::equals,
                 "1"::equals
@@ -140,9 +140,9 @@ public final class ForgeVersionInit {
     }
 
     @SuppressWarnings("removal")
-    public static void initClient() {
+    public static void initClient(FMLJavaModLoadingContext context) {
         if (FMLEnvironment.dist == Dist.CLIENT) {
-            ForgeClientInit.init();
+            ForgeClientInit.init(context);
         }
     }
 

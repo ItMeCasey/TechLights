@@ -18,10 +18,10 @@ final class ForgeClientInit {
     private ForgeClientInit() {
     }
 
-    static void init() {
-        FMLJavaModLoadingContext.get().getModEventBus().addListener((RegisterColorHandlersEvent.Block e) ->
+    static void init(FMLJavaModLoadingContext context) {
+        context.getModEventBus().addListener((RegisterColorHandlersEvent.Block e) ->
                 e.register(TechBarColorProvider::getColor, TechLightsRegistries.TECH_BAR.get()));
-        FMLJavaModLoadingContext.get().getModEventBus().addListener((RegisterKeyMappingsEvent e) ->
+        context.getModEventBus().addListener((RegisterKeyMappingsEvent e) ->
                 e.register(RotateKey.MAPPING));
         MinecraftForge.EVENT_BUS.addListener((RenderLevelStageEvent e) -> {
             if (e.getStage() == RenderLevelStageEvent.Stage.AFTER_TRANSLUCENT_BLOCKS) {

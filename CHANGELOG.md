@@ -1,9 +1,10 @@
 # Changelog
 
-## 2026.12.9 (fabric-1.19.2, fabric-1.19.4, fabric-1.20.1, forge-1.19.2, forge-1.19.4, forge-1.20.1, forge-26.1.2, forge-26.2, forge-26.3, forge-26.4)
+## 2026.12.9 (fabric-1.19.2, fabric-1.19.4, fabric-1.20.1, forge-1.19.2, forge-1.19.4, forge-1.20.1, forge-1.21.1, forge-26.1.2, forge-26.2, forge-26.3, forge-26.4)
 
 - Fixed: on Minecraft 1.19.2, 1.19.4 and 1.20.1, the recipes that recolor a light did not work.
 - On Forge 26.1.2 and later, the mod's messages use Forge's current network registration.
+- Replaced calls that Forge has deprecated.
 
 ## 2026.12.8
 

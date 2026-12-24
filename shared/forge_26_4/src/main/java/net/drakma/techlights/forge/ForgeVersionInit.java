@@ -99,7 +99,7 @@ public final class ForgeVersionInit {
         }
     }
 
-    public static void initClient() {
+    public static void initClient(FMLJavaModLoadingContext context) {
         if (FMLEnvironment.dist == Dist.CLIENT) {
             RegisterColorHandlersEvent.Block.BUS.addListener(e ->
                     e.register(TechBarColorProvider.createSources(), TechLightsRegistries.TECH_BAR.get()));
